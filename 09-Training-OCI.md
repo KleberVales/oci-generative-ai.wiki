@@ -100,65 +100,6 @@ OCI supports two techniques:
 
 **Result:** A fast, low-cost fine-tuning solution.
 
-# 4. How to Choose Which Technique to Use
-
-Think in terms of two axes:
-
-- **Horizontal Axis — Context Optimization**
-  - Does the model need external knowledge?
-  - If yes → **RAG**
-
-- **Vertical Axis — LLM Optimization**
-  - Does the model need to behave differently or learn new tasks?
-  - If yes → **Fine-Tuning**
-
-## Start Simple
-The recommended process:
-
-1. **Start with prompt engineering**
-   - Create baseline evaluation
-   - Add few-shot examples
-   - Improve performance
-
-2. **Add simple retriever (RAG)**
-   - Give model access to enterprise data
-
-3. **If formatting/tone is not ideal → Fine-tune**
-   - Optimize retrieval if needed
-
-**Most real applications combine all three techniques.**
-
-# 5. Typical Customization Journey
-
-1. Start with a prompt
-2. Build an evaluation framework
-3. Add few-shot examples
-4. Implement RAG to include enterprise data
-5. Fine-tune for style, tone, or structured output
-6. Optimize RAG + fine-tuning iteratively
-
-This results in a robust system that:
-- Uses enterprise data
-- Follows preferred style
-- Reduces hallucinations
-- Performs consistently
-
-# 6. Summary
-
-- Training LLMs from scratch is **expensive and complex**
-- Use three practical methods to customize models:
-  1. Few-shot prompting
-  2. Fine-tuning
-  3. RAG
-
-- Each technique solves different problems:
-  - **Prompting** → simple teaching
-  - **Fine-tuning** → model learns new behavior
-  - **RAG** → model accesses private or updated data
-
-- **In real systems, all techniques are often used together**
-
-
 # Inference 
 
 ## Inference
