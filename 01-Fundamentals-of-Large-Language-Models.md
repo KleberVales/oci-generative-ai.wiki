@@ -29,6 +29,18 @@ LLMs (Large Language Models) are not fundamentally different from regular langua
 - There is no strict threshold that defines when a model becomes “large.”
 - For example, models like BERT are sometimes referred to as LLMs, even though they are smaller compared to GPT-type models.
 
+## 4. ⚙️ What Can LLMs Do?
+
+When given a sequence of words (a prefix), an LLM:
+
+- Computes a distribution over the next possible words.
+- Generates text probabilistically based on that distribution.
+
+The key questions we explore are:
+
+- Can we influence this distribution?
+- What mechanisms exist to control or change it?
+- How do we generate text from these probabilities?
 
 
 
