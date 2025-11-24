@@ -18,7 +18,7 @@ Dedicated AI Clusters are **GPU-based compute environments** used for **fine-tun
 
 ---
 
-# 1. Cluster Unit Types
+# Cluster Unit Types
 
 OCI Generative AI provides four dedicated AI cluster unit types, each tied to specific model families.
 
@@ -59,7 +59,7 @@ OCI Generative AI provides four dedicated AI cluster unit types, each tied to sp
   - `dedicated-unit-embed-cohere-count`
   - `dedicated-unit-large-meta-count`
 
-# 2. Cluster Sizing Requirements
+# Cluster Sizing Requirements
 
 Below is how many units each model type requires for fine-tuning and hosting.
 
@@ -80,7 +80,7 @@ Below is how many units each model type requires for fine-tuning and hosting.
 - **Fine-tuning:** ❌ Not supported
 - **Hosting:** 1 × Embed Cohere unit
 
-# 3. Sizing Example
+# Sizing Example
 
 **Goal:**
 Fine-tune and host a Cohere Command R (08-2024) custom model.
@@ -97,7 +97,7 @@ dedicated-unit-small-cohere-count = 9
 
 ```
 
-# 4. Pricing Model
+# Pricing Model
 
 OCI charges based on **unit-hour consumption**.
 
@@ -110,7 +110,7 @@ OCI charges based on **unit-hour consumption**.
   - Must run for the entire month
   - 1 month = 744 hours
 
-# 5. Pricing Example
+# Pricing Example
 
 **Scenario:**
 Bob wants to:
@@ -165,7 +165,7 @@ Total monthly cost = 904 × $6.50
 
 So Bob spends around **$6,000 per month**.
 
-# 6. Key Takeaways
+# Key Takeaways
 
 - OCI provides single-tenant GPU clusters with guaranteed throughput
 - You must choose the correct unit type for your model family
