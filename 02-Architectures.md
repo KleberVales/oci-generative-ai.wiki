@@ -65,16 +65,6 @@ It determines **how words are selected** during generation and **shapes the fina
 Decoders are designed for text generation.\
 They take a sequence of tokens and predict the next token based on the probability distribution of the vocabulary.
 
-
-## How It Works
-
-- The model receives an input sequence.
-- It generates the next token.
-- The generated token is appended to the input sequence.
-- Steps 1–3 are repeated until the full output is generated.
-
-⚙️ A decoder produces one token at a time, making text generation computationally expensive for large models.
-
 ## 2. 🔄 How Decoding Works
 
 -  **Step-by-Step Generation**  
