@@ -2,15 +2,15 @@
 
 Training an LLM from scratch with your own data is **not recommended**, for three major reasons:
 
-## 1.1 Extremely High Cost
+## Extremely High Cost
 - Training a 10B parameter model costs around **$1M**
 - Requires massive datasets (e.g., LLaMA-2 trained on 2 trillion tokens ≈ 1 billion legal briefs)
 
-## 1.2 Need for Huge Labeled/Annotated Datasets
+## Need for Huge Labeled/Annotated Datasets
 - Annotation requires categorized, tagged, and high-quality data
 - Very time-consuming and expensive
 
-## 1.3 Requires Deep Expertise
+## Requires Deep Expertise
 - Must understand model performance, hardware failures, monitoring, and limitations
 - Pre-training is extremely complex
 
@@ -18,22 +18,12 @@ Training an LLM from scratch with your own data is **not recommended**, for thre
 
 Instead of training from scratch, there are three practical techniques to customize LLMs with your data:
 
-## 2.1 In-Context Learning (ICL) / Few-Shot Prompting
+1. In-Context Learning (ICL) / Few-Shot Prompting
+2. Fine-Tuning
+3. Retrieval Augmented Generation (RAG)
 
-**What it is:**
-- You include examples within the prompt to teach the model how to perform a task
 
-**Examples:**
-- Translation examples
-- Demonstrations of classification
-- Input/output pairs for style or formatting
-
-**Limitations:**
-- Context window length (many models: ~4k tokens)
-- Latency increases because prompts become longer
-- Does not modify the model — only conditions it temporarily
-
-# 2.2 Fine-Tuning
+# Fine-Tuning
 
 - **Fine-tuning** = Taking a pre-trained foundational model and providing additional training using your own custom dataset
 - You adjust the model so it learns:
@@ -50,7 +40,7 @@ Instead of training from scratch, there are three practical techniques to custom
 - Your prompt is too long and hits the context window limit
 - You need a specific formatting, tone, or style consistently
 
-## 2. Fine-Tuning Workflow in OCI Generative AI
+## Fine-Tuning Workflow in OCI Generative AI
 
 ### Before the workflow:
 **Definition — Custom Model**
@@ -68,18 +58,18 @@ Instead of training from scratch, there are three practical techniques to custom
    - The output is your custom model
    - This will later be shown in the OCI Console demo
 
-## 5. Fine-Tuning Techniques in OCI Generative AI
+## Fine-Tuning Techniques in OCI Generative AI
 
 OCI supports two techniques:
 
-### 5.1 Vanilla Fine-Tuning
+### Vanilla Fine-Tuning
 - Updates all or most model weights
 - Requires:
   - Longer training time
   - Higher cost
   - More GPU resources
 
-### 5.2 T-Few Fine-Tuning (Recommended)
+### T-Few Fine-Tuning (Recommended)
 - **T-Few** = Few-Shot Parameter Efficient Fine-Tuning (PEFT)
 
 **What T-Few Does:**
@@ -95,7 +85,7 @@ OCI supports two techniques:
 - Good performance with a small training dataset
 - Still retains original model knowledge
 
-## 6. How T-Few Fine-Tuning Works (Simplified)
+## How T-Few Fine-Tuning Works (Simplified)
 
 **Start with:**
 - Base model weights
@@ -109,43 +99,6 @@ OCI supports two techniques:
 3. Model learns the new task while retaining its general knowledge
 
 **Result:** A fast, low-cost fine-tuning solution.
-
-
-
-## 2.3 Retrieval Augmented Generation (RAG)
-
-**What it is:**
-- Connecting the LLM to an external knowledge base (DB, wiki, vector store) so it can use private or frequently updated data
-
-**What "grounded responses" means:**
-- Output is supported by retrieved documents
-- Reduces hallucination
-- Ensures answers reflect the latest enterprise data
-
-**Example Use Case:**
-- **User:** "Can I return the dress I purchased?"
-- **The chatbot:**
-  - Retrieves the return policy
-  - Retrieves purchase details
-  - Determines if the item was on sale
-
-**Advantages:**
-- Always uses latest data
-- No fine-tuning required
-- Reduces hallucinations by grounding responses
-
-**Disadvantages:**
-- More complex architecture
-- Requires compatible data sources
-- Requires embedding + vector retrieval pipeline
-
-# 3. Comparing the Three Techniques
-
-| Technique | When to Use | Advantages | Disadvantages |
-|-----------|-------------|------------|---------------|
-| **Few-Shot Prompting** | Model already understands the topic | Simple, zero cost | Adds latency; limited by context window |
-| **Fine-Tuning** | Model fails at task; need new skills or style | High performance, efficient, no latency impact | Requires labeled data; labor intensive |
-| **RAG** | Data changes often; need enterprise grounding | Latest data, no fine-tuning, reduces hallucination | Complex setup; requires data sources + vector DB |
 
 # 4. How to Choose Which Technique to Use
 
