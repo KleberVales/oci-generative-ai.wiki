@@ -56,16 +56,15 @@ Example: Semantic Search
 
 # 5. Decoders
 
+## 1. Overview
+Decoding is the process by which **Large Language Models (LLMs)** generate text from probability distributions over vocabulary words.  
+It determines **how words are selected** during generation and **shapes the final text output**.
+
 ## Purpose
 
 Decoders are designed for text generation.\
 They take a sequence of tokens and predict the next token based on the probability distribution of the vocabulary.
 
-## Examples
-
-- GPT-4
-- LLaMA
-- Cohere Command Model
 
 ## How It Works
 
@@ -76,16 +75,78 @@ They take a sequence of tokens and predict the next token based on the probabili
 
 ⚙️ A decoder produces one token at a time, making text generation computationally expensive for large models.
 
-## Capabilities
+## 2. 🔄 How Decoding Works
 
-Decoders can:
+-  **Step-by-Step Generation**  
+   - LLMs generate text **one word (token) at a time**.  
+   - Each step produces a **probability distribution** over all vocabulary words.  
+   - The chosen word is **appended to the input**, and the process repeats.  
+   - The model stops when it selects the **EOS (End Of Sequence)** token.
 
-- Generate fluent text
-- Answer questions
-- Engage in dialogue
-- Perform reasoning and summarization
+-  **Key Idea**  
+   - Text generation is **iterative and sequential**, not simultaneous.  
+   - Models don’t produce full sentences at once — each word depends on the previous context.
 
-Note: Decoders are not typically used for embeddings — that’s the job of encoders.
+---
+
+## 3. 🧩 Decoding Strategies
+
+### **Greedy Decoding**
+- Selects the **highest probability** word at each step.  
+- Deterministic — always produces the same output for the same input.  
+- Example:  
+
+```yaml
+
+Input: I wrote to the zoo to send me a pet. They sent me a—
+Output: I wrote to the zoo to send me a pet. They sent me a dog.
+
+```
+
+- Produces **safe and factual outputs**, but can be repetitive or lack creativity.
+
+---
+
+### **Sampling-Based Decoding (Non-Deterministic)**
+- Instead of always picking the most likely word, **randomly samples** from the probability distribution.  
+- Introduces **diversity and creativity** in the generated text.  
+- Example output:  
+
+```yaml
+
+I wrote to the zoo to send me a pet. They sent me a small red panda.
+
+```
+
+
+---
+
+## 4. 🌡️ Temperature Parameter
+
+The **temperature** controls the randomness of sampling-based decoding.
+
+| Temperature | Effect | Behavior |
+|--------------|---------|-----------|
+| ↓ Low | Peaks the distribution around high-probability words | Output becomes more deterministic (closer to greedy decoding) |
+| ↑ High | Flattens the distribution (more even probabilities) | Output becomes more diverse and creative |
+
+**Key Point:**  
+- Temperature changes the *spread* of probabilities, **not the ranking**.  
+- The most likely word remains the most likely, but less likely words get higher weight as temperature increases.
+
+---
+
+## 5. 🧮 Common Decoding Methods
+
+| Method | Description | Use Case |
+|--------|--------------|----------|
+| **Greedy Decoding** | Always pick the word with the highest probability. | Factual, deterministic responses. |
+| **Nucleus Sampling (Top-p)** | Samples only from a subset of words that make up the top portion *p* of total probability mass. | Balanced creativity and coherence. |
+| **Beam Search** | Generates multiple sequences simultaneously and prunes low-probability ones. | Produces high-probability, well-formed sequences (used in translation, summarization). |
+
+---
+
+
 
 # 6. Encoder-Decoder Models
 
@@ -116,6 +177,7 @@ They are primarily used for sequence-to-sequence tasks, such as machine translat
 | Translation (Seq2Seq)        | ❌ No    | ✅ Yes (Limited) | ✅ Yes |
 | Semantic Search              | ✅ Yes   | ❌ No    | ✅ Yes |
 
+---
 
 
 
