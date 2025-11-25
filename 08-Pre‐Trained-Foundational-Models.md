@@ -224,7 +224,12 @@ Encoders in LLM architectures:
 
 Because embeddings are numeric vectors, we can measure similarity using:
 - **Cosine Similarity**
+
+A measure that assesses how similar two vectors are by the angle between them, ignoring their size (magnitude).
+
 - **Dot Product Similarity**
+
+The dot product between two vectors measures a combination of direction and magnitude.
 
 **Key concept:**
 - Numerically similar embeddings are semantically similar
