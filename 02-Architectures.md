@@ -17,7 +17,7 @@ Both encoders and decoders are built upon a fundamental component called the Tra
 All modern LLMs are based on the Transformer architecture.\
 It revolutionized Natural Language Processing (NLP) by introducing the concept of attention, which allows models to focus on relevant parts of the input sequence.
 
-🔹 Transformers are the backbone of encoders, decoders, and encoder-decoder models.
+- Transformers are the backbone of encoders, decoders, and encoder-decoder models.
 
 # Model Size
 
@@ -56,7 +56,7 @@ Example: Semantic Search
 
 # Decoders
 
-## 1. Overview
+## Overview
 Decoding is the process by which **Large Language Models (LLMs)** generate text from probability distributions over vocabulary words.  
 It determines **how words are selected** during generation and **shapes the final text output**.
 
@@ -107,8 +107,6 @@ Output: I wrote to the zoo to send me a pet. They sent me a dog.
 I wrote to the zoo to send me a pet. They sent me a small red panda.
 
 ```
-
-
 ---
 
 ## Temperature Parameter
@@ -135,8 +133,6 @@ The **temperature** controls the randomness of sampling-based decoding.
 | **Beam Search** | Generates multiple sequences simultaneously and prunes low-probability ones. | Produces high-probability, well-formed sequences (used in translation, summarization). |
 
 ---
-
-
 
 # Encoder-Decoder Models
 
