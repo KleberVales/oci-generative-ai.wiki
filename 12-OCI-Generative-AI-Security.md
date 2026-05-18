@@ -1,6 +1,6 @@
 This lesson explains how OCI ensures security, data privacy, and isolation for Generative AI workloads. The architecture combines dedicated GPU clusters, network isolation, and OCI security services.
 
-# 1. Security as a Core Design Principle
+# Security as a Core Design Principle
 
 OCI Generative AI is built with security and privacy as foundational design pillars. The platform ensures that:
 
@@ -8,60 +8,63 @@ OCI Generative AI is built with security and privacy as foundational design pill
 - Models and data are never shared across customers
 - Access to models is tightly controlled using OCI's identity and security services
 
-# 2. Dedicated AI Clusters
+# Dedicated AI Clusters
 
 OCI provides dedicated GPU clusters for each customer.
 
-## 2.1 GPU Isolation
+### GPU Isolation
 - GPUs assigned to a customer are not shared with others
 - Ensures isolation of:
   - Base models
   - Fine-tuned models
   - Customer data
 
-## 2.2 Dedicated RDMA Network
+### Dedicated RDMA Network
 - Each customer's GPU pool operates in a dedicated RDMA network for:
   - Low-latency communication
   - High-performance distributed training
   - Secure isolation from other customers
 
-# 3. Model and Data Isolation
+# Model and Data Isolation
 
 Each customer receives a fully isolated AI environment.
 
-## 3.1 Model Isolation
+### Model Isolation
+
 - Base model endpoints and fine-tuned model endpoints run only within the customer's AI cluster
 - Custom models from Customer A cannot be accessed by Customer B
 
-## 3.2 Data Access Isolation
+### Data Access Isolation
+
 - Customer data remains restricted to the customer's own tenancy
 - Only the customer's applications can access:
   - Their own base models
   - Their own custom model endpoints
 
-**Example Scenario:**
-- Customer 1 runs models X and Y in their cluster
-- Customer 2 runs model Z in a separate cluster
-- Customer 2's application cannot access models X or Y
-- Strict separation ensures privacy and compliance
+- Example Scenario:
+   - Customer 1 runs models X and Y in their cluster
+   - Customer 2 runs model Z in a separate cluster
+   - Customer 2's application cannot access models X or Y
+   - Strict separation ensures privacy and compliance
 
 # 4. Integration with OCI Security Services
 
 OCI Generative AI leverages core OCI security services to enforce additional protection layers.
 
-## 4.1 OCI Identity and Access Management (IAM)
-**Used for:**
-- Authentication (who can call the models)
-- Authorization (what models each app/user can use)
+### 4.1 OCI Identity and Access Management (IAM)
 
-**Example:**
-- Application X can access Custom Model X
-- Application Y may only access a base model
+- Used for:
+    - Authentication (who can call the models)
+    - Authorization (what models each app/user can use)
 
-**IAM controls:**
-- Access policies
-- User permissions
-- Service principals
+Example:
+Application X can access Custom Model X\
+Application Y may only access a base model
+
+- IAM controls:
+   - Access policies
+   - User permissions
+   - Service principals
 
 ## 4.2 OCI Key Management
 **Used to securely store and manage keys for encryption.**
