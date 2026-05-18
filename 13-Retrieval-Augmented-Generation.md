@@ -34,72 +34,69 @@
 
 ---
 
-# 🎯 Key Takeaways
+# Key Takeaways
 - RAG supplements generative models with **specific, external information** not present in training data.
 - It improves **accuracy, relevance, and efficiency** of responses.
 - Particularly effective in scenarios requiring **up-to-date knowledge** or **domain-specific context**.
 
 ---
 
-# 📌 Summary
-Retrieval Augmented Generation (RAG) combines:
-1. **Ingestion** → Load, chunk, embed, and index documents.  
-2. **Retrieval** → Search and select top K relevant chunks.  
-3. **Generation** → Use retrieved context to produce accurate responses.  
-
-This architecture ensures LLMs remain **current, balanced, and scalable**.
-
-
 # Process Documents
 
-## 📖 Introduction
+### Introduction
+
 In the RAG pipeline, the **Ingestion phase** is the first step.  
 It involves loading documents, splitting them into smaller chunks, and preparing them for retrieval and generation.
 
 ---
 
-## 📂 Loading Documents
+### Loading Documents
+
 - Documents can come from **various sources** and formats:
   - PDF, CSV, HTML, JSON, and many others.
+
 - Most LLM frameworks (e.g., **LangChain**) provide **loader classes**:
   - Load a single document.
   - Load all documents in a directory.
 
 ---
 
-## ✂️ Splitting Documents into Chunks
+### Splitting Documents into Chunks
+
 Splitting documents into smaller pieces (chunks) is essential for fitting into the LLM’s context window.
 
-### Key Considerations
-1. **Chunk Size**
+- Key Considerations
+
+1. Chunk Size
    - Limited by the **context window** of the LLM.
    - Small chunks → fit easily but may lose semantic meaning.
    - Large chunks → more semantic detail but risk exceeding context limits.
 
-2. **Chunk Overlap**
+2. Chunk Overlap
    - Include part of the preceding chunk in the next chunk.
    - Ensures **continuity of context** across chunks.
 
-3. **Semantic Meaning**
+3. Semantic Meaning
    - Text splitters aim to preserve semantic structure:
      - Prefer splitting by **paragraphs**, then **sentences**, then **words**.
    - Goal: create chunks that are both **size-appropriate** and **semantically rich**.
 
 ---
 
-## 🛠️ Example: Loading and Splitting a PDF
-### Steps
-1. Use a **PDF reader class** to read the document.
+### Example: Loading and Splitting a PDF
+
+- Steps
+1. Use a PDF reader class to read the document.
 2. Extract text from all pages → store in a `text` variable.
-3. Create a **Text Splitter object**:
+3. Create a Text Splitter object:
    - Pass in `chunk_size` and `chunk_overlap` parameters.
 4. Call the `split_text` method on the text splitter to generate chunks.
 
-## Pseudocode
+### Pseudocode
 
-### python
+- python
 
-#### Step 1: Load PDF
+Step 1: Load PDF
 
 ```py
 
@@ -108,7 +105,7 @@ text = reader.read_all_pages()
 
 ```
 
-#### Step 2: Create Text Splitter
+Step 2: Create Text Splitter
 
 ```py
 
@@ -116,7 +113,7 @@ splitter = TextSplitter(chunk_size=500, chunk_overlap=50)
 
 ```
 
-#### Step 3: Split Text into Chunks
+Step 3: Split Text into Chunks
 
 ```py
 
@@ -129,41 +126,47 @@ chunks = splitter.split_text(text)
 
 # Embed and Store Documents
 
-## 📖 Introduction
+### Introduction
 After loading and splitting documents into chunks, the next step in the RAG pipeline is to **embed** these chunks and store them for retrieval.  
 Embeddings allow machines to understand semantic similarity between words, sentences, or documents.
 
 ---
 
-## 🧩 What Are Embeddings?
-- **Definition:** Embeddings are numerical representations of text that capture semantic meaning.
-- **Example:**
-  - Groups: *animals, fruits, places*.
-  - Word: *tiger* → semantically closer to *animals* group.
-- **Properties:**
+### What Are Embeddings?
+
+- Definition: Embeddings are numerical representations of text that capture semantic meaning.
+
+- Example:
+  - Groups: animals, fruits, places.
+  - Word: tiger → semantically closer to animals group.
+
+- Properties:
   - Similar words/sentences/documents → embeddings are close in multidimensional space.
   - Achieved by training embedding models.
-  - Can represent **words, sentences, paragraphs, or entire documents**.
+  - Can represent words, sentences, paragraphs, or entire documents.
 
-### Visualization
-- In 2D space, embeddings of semantically similar words cluster together.
-- Example: *Tiger* is closer to *lion* and *elephant* than to *apple* or *Paris*.
+- Visualization
+    - In 2D space, embeddings of semantically similar words cluster together.
+    - Example: *Tiger* is closer to *lion* and *elephant* than to *apple* or *Paris*.
 
 ---
 
-## ⚙️ Generating Embeddings
-- **Embedding Models:**
-  - Oracle 23ai supports embedding models **inside or outside the database**.
+### Generating Embeddings
+
+- Embedding Models:
+  - Oracle 23ai supports embedding models inside or outside the database.
   - External: third-party embedding models.
   - Internal: import ONNX-format embedding models into Oracle 23ai.
-- **Process:**
+
+- Process:
   - Chunks created during ingestion are passed to the embedding model.
   - Embeddings are generated and prepared for storage.
 
 ---
 
-## 💾 Storing Embeddings
-- Oracle 23ai introduced a **new data type: `VECTOR`**.
+### Storing Embeddings
+
+- Oracle 23ai introduced a new data type: `VECTOR`.
 - Embeddings can be stored in a database column of type `VECTOR`.
 - Storage uses standard SQL operations:
   - `INSERT` or `UPDATE` statements with vector data type.
@@ -171,26 +174,31 @@ Embeddings allow machines to understand semantic similarity between words, sente
 
 ---
 
-## 🛠️ Example Workflow: Embedding and Storing Chunks
-### Steps
-1. **Database Connection**
+### Example Workflow: Embedding and Storing Chunks
+
+- Steps
+1. Database Connection
    - Use `username`, `password`, and `data source name` with Oracle DB connect method.
-2. **Convert Chunks to Documents**
+
+2. Convert Chunks to Documents
    - Iterate through chunks.
    - Extract page number and text content.
    - Create dictionary with `ID`, `link`, and `text`.
    - Wrap into document objects with metadata and page content.
-3. **Create Embedding Model**
+
+3. Create Embedding Model
    - Use OCI Generative AI service.
    - Parameters: `model name`, `service endpoint`, `compartment name`, `authtype`.
-4. **Create Vector Store**
+
+4. Create Vector Store
    - Use `OracleVS` class and `from_documents` method.
    - Inputs: list of documents, embedding model, DB connection, table name, distance strategy.
 
-## Pseudocode
+### Pseudocode
 
 python
-### Step 1: Connect to Database
+
+Step 1: Connect to Database
 
 ```py
 
@@ -198,7 +206,7 @@ conn = OracleDB.connect(username="user", password="pwd", dsn="datasource")
 
 ```
 
-### Step 2: Convert Chunks to Documents
+Step 2: Convert Chunks to Documents
 
 ```py
 
@@ -210,7 +218,7 @@ for chunk in chunks:
 
 ``
 
-### Step 3: Create Embedding Model
+Step 3: Create Embedding Model
 
 ```py
 
@@ -223,7 +231,7 @@ embedding_model = OCIGenAIEmbedding(
 
 ```
 
-### Step 4: Create Vector Store
+Step 4: Create Vector Store
 
 ```py
 vector_store = OracleVS.from_documents(
@@ -238,85 +246,88 @@ vector_store = OracleVS.from_documents(
 
 # Retrieval and Generation
 
-## 📖 Introduction
+### Introduction
 After ingestion and embedding, the next step in the RAG pipeline is **retrieval**.  
 This phase ensures that relevant chunks are fetched from the database to provide context for the LLM when answering user queries.
 
 ---
 
-## 🔍 Retrieval Process
-1. **User Query Encoding**
-   - The query is encoded using the **same embedding model** used for chunks.
+### Retrieval Process
+
+1. User Query Encoding
+   - The query is encoded using the same embedding model used for chunks.
    - This ensures consistency when comparing query embeddings with stored embeddings.
 
-2. **Vector Search**
+2. Vector Search
    - The encoded query is compared against stored chunk embeddings.
    - Returns the most relevant chunks to provide additional context.
    - Typically limited to **Top K results** (e.g., 3) to keep context short and relevant.
 
 ---
 
-## 📐 Similarity Measures
+### Similarity Measures
+
 Vector search uses similarity measures to compare embeddings:
 
-- **Dot Product**
+- Dot Product
   - Measures magnitude and angle between vectors.
   - Considers both **magnitude** (semantic richness) and **direction** (similarity).
-- **Cosine Similarity**
+- Cosine Similarity
   - Considers only the **angle** between vectors.
   - Ignores magnitude, focusing purely on semantic closeness.
 
-### NLP Context
-- Larger magnitude → semantically richer content.  
-- Smaller angle → higher similarity.
+- NLP Context
+   - Larger magnitude → semantically richer content.  
+   - Smaller angle → higher similarity.
 
 ---
 
-## 📑 Indexing for Efficient Retrieval
+### Indexing for Efficient Retrieval
+
 - As the number of chunks grows, searching becomes computationally expensive.
-- **Indexes** act like a table of contents for embeddings, enabling fast similarity searches.
+- Indexes act like a table of contents for embeddings, enabling fast similarity searches.
 - Techniques include:
-  - **Clustering**
-  - **Partitioning**
-  - **Neighbor Graphs**
+  - Clustering
+  - Partitioning
+  - Neighbor Graphs
 
 ### Common Index Types
-- **HNSW (Hierarchical Navigable Small-World Graph)**
+- HNSW (Hierarchical Navigable Small-World Graph)
   - In-memory neighbor graph index.
   - Efficient for approximate similarity search.
-- **IVF (Inverted File Flat)**
+- IVF (Inverted File Flat)
   - Partition-based index.
   - Narrows search area by grouping embeddings into clusters.
 
 ---
 
-## 🛠️ Example Workflow: Retrieval Code
+### Example Workflow: Retrieval Code
 
-### Steps
-1. **Import Classes**
+- Steps
+1. Import Classes
    - `RetrievalQA`, `ChatOCIGenAI`, `OracleVS`.
-2. **Create Vector Store**
+2. Create Vector Store
    - Use `OracleVS` class.
    - Pass embedding model, DB connection, table name, distance strategy.
-3. **Create Retriever**
+3. Create Retriever
    - Search type: `similarity`.
    - Search kwargs: `k=3` (returns top 3 results).
-4. **Create LLM**
+4. Create LLM
    - Use `ChatOCIGenAI`.
    - Parameters: `model_id`, `service_endpoint`, `compartment_id`, `auth`.
-5. **Create Chain**
+5. Create Chain
    - Use `RetrievalQA` class.
    - Pass LLM and retriever.
    - Set `return_source_documents=True` to include source chunks.
-6. **Invoke Chain**
+6. Invoke Chain
    - Pass user query.
    - Get response with relevant context.
 
-## Pseudocode
+### Pseudocode
 
 python
 
-### Step 1: Import Classes
+Step 1: Import Classes
 
 ```py
 
@@ -324,7 +335,7 @@ from oracle_genai import RetrievalQA, ChatOCIGenAI, OracleVS
 
 ```
 
-### Step 2: Create Vector Store
+Step 2: Create Vector Store
 
 ```py
 
@@ -337,7 +348,7 @@ vector_store = OracleVS(
 
 ```
 
-### Step 3: Create Retriever
+Step 3: Create Retriever
 
 ```py
 
@@ -348,7 +359,7 @@ retriever = vector_store.as_retriever(
 
 ```
 
-### Step 4: Create LLM
+Step 4: Create LLM
 
 ```py
 
@@ -361,7 +372,7 @@ llm = ChatOCIGenAI(
 
 ```
 
-### Step 5: Create Chain
+Step 5: Create Chain
 
 ```py
 
@@ -373,7 +384,7 @@ qa_chain = RetrievalQA.from_chain_type(
 
 ```
 
-### Step 6: Invoke Chain
+Step 6: Invoke Chain
 
 ```py
 
