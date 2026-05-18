@@ -1,3 +1,13 @@
+**Pre‐Trained Foundational Models** Significa: o modelo já foi treinado antes; usando enormes datasets; internet, livros, artigos, código etc.
+
+Ele aprende:
+
+linguagem
+padrões
+raciocínio estatístico
+relações entre conceitos
+
+
 
 The service provides **two main types of models**:
 
