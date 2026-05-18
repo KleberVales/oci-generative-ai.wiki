@@ -1,4 +1,4 @@
-# 1. Overview
+# Overview
 
 In this lesson, we explore two major architectures for large language models (LLMs):
 
@@ -12,21 +12,21 @@ These architectures correspond to two core capabilities of language models:
 
 Both encoders and decoders are built upon a fundamental component called the Transformer, introduced in the landmark paper "Attention Is All You Need" (2017).
 
-# 2. Transformer Architecture
+# Transformer Architecture
 
 All modern LLMs are based on the Transformer architecture.\
 It revolutionized Natural Language Processing (NLP) by introducing the concept of attention, which allows models to focus on relevant parts of the input sequence.
 
 🔹 Transformers are the backbone of encoders, decoders, and encoder-decoder models.
 
-# 3. Model Size
+# Model Size
 
 - The size of a model refers to the number of trainable parameters.
 - Model size increases by orders of magnitude, not linearly.
 - Decoder models tend to be much larger than encoders.
 - Large models generally perform better at text generation, while encoders are efficient and sufficient for embedding tasks.
 
-# 4. Encoders
+# Encoders
 
 ## Purpose
 
@@ -54,7 +54,7 @@ Example: Semantic Search
 - Encode an input query.
 - Compare embeddings to find the most similar documents.
 
-# 5. Decoders
+# Decoders
 
 ## 1. Overview
 Decoding is the process by which **Large Language Models (LLMs)** generate text from probability distributions over vocabulary words.  
@@ -65,7 +65,7 @@ It determines **how words are selected** during generation and **shapes the fina
 Decoders are designed for text generation.\
 They take a sequence of tokens and predict the next token based on the probability distribution of the vocabulary.
 
-## 2. 🔄 How Decoding Works
+## How Decoding Works
 
 -  **Step-by-Step Generation**  
    - LLMs generate text **one word (token) at a time**.  
@@ -79,7 +79,7 @@ They take a sequence of tokens and predict the next token based on the probabili
 
 ---
 
-## 3. 🧩 Decoding Strategies
+## Decoding Strategies
 
 ### **Greedy Decoding**
 - Selects the **highest probability** word at each step.  
@@ -111,7 +111,7 @@ I wrote to the zoo to send me a pet. They sent me a small red panda.
 
 ---
 
-## 4. 🌡️ Temperature Parameter
+## Temperature Parameter
 
 The **temperature** controls the randomness of sampling-based decoding.
 
@@ -126,7 +126,7 @@ The **temperature** controls the randomness of sampling-based decoding.
 
 ---
 
-## 5. 🧮 Common Decoding Methods
+## Common Decoding Methods
 
 | Method | Description | Use Case |
 |--------|--------------|----------|
@@ -138,7 +138,7 @@ The **temperature** controls the randomness of sampling-based decoding.
 
 
 
-# 6. Encoder-Decoder Models
+# Encoder-Decoder Models
 
 ## Purpose
 
@@ -157,7 +157,7 @@ They are primarily used for sequence-to-sequence tasks, such as machine translat
 - Decoder → generates translated output token by token
 - Each new token is fed back into the decoder to produce the next one.
 
-# 7. Model Type Comparison
+# Model Type Comparison
 
 | Task / Capability            | Encoder | Decoder | Encoder-Decoder |
 |------------------------------|:--------:|:--------:|:----------------:|
