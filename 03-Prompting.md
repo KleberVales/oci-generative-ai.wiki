@@ -109,14 +109,16 @@ A: According to Newton's laws, constant speed means zero acceleration. Therefore
 
 Prompting is a powerful technique that leverages a model's pre-trained knowledge through clever input design — enabling models to perform a wide range of tasks without retraining.
 
+# Secure Prompt Engineering
 
-# Prompt Injection
 
-### Definition
-**Prompt injection** occurs when an attacker crafts a prompt that manipulates a model into performing actions not intended by the developer or deployer.
+### Prompt Injection
 
-**Key Idea**
-The attacker’s goal is to override the system’s original instructions and induce undesired behavior — similar in concept to a **SQL injection** in databases.
+- Definition
+
+Prompt injection occurs when an attacker crafts a prompt that manipulates a model into performing actions not intended by the developer or deployer.
+
+Key Idea: The attacker’s goal is to override the system’s original instructions and induce undesired behavior — similar in concept to a **SQL injection** in databases.
 
 
 - Examples of Prompt Injection (in increasing severity)
@@ -146,12 +148,13 @@ The attacker’s goal is to override the system’s original instructions and in
       Strong parallel to **SQL injection attacks** — user input alters system behavior in dangerous ways.
 
 
-###  Access and Security Implications
+- Access and Security Implications
+
 If a **third party** gains direct access to the model’s input, the risk of prompt injection increases significantly.  
 Developers must implement **input validation, guardrails, and access controls** to prevent unauthorized manipulation.
 
 
-# Prompt Leakage
+### Prompt Leakage
 
 - Example
 
