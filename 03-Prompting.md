@@ -25,18 +25,13 @@ When people talk about LLMs, they usually refer to decoder-only architectures, w
 - Often unintuitive: even minor text changes can cause large, unpredictable shifts.
 - Despite the unpredictability, numerous success cases show that prompt engineering can yield high-quality results when tuned carefully for a specific model and task.
 
-# In-Context Learning 
+### 1. In-Context Learning 
 
-**In-Context Learning (ICL)**
+In-Context Learning (ICL) is a key prompting strategy where examples of the desired task are included within the prompt itself. The model doesn't learn in the traditional sense — its parameters don't change. Instead, it "learns from examples" within the same input context.
 
- is a key prompting strategy where examples of the desired task are included within the prompt itself.
+- **k-Shot Prompting**
 
-- The model doesn't learn in the traditional sense — its parameters don't change.
-- Instead, it "learns from examples" within the same input context.
-
-### 🧮 k-Shot Prompting
-
-**k-shot prompting** means including `k` examples (demonstrations) of a task before asking the model to complete a new one.
+k-shot prompting means including `k` examples (demonstrations) of a task before asking the model to complete a new one.
 
 **Example (from the GPT-3 paper):**
 
@@ -47,9 +42,9 @@ English: car → French:
 
 Here, `k = 3`, so it's a three-shot prompt. The model uses these examples to infer that it should perform English-to-French translation.
 
-### Zero-Shot Prompting
+- Zero-Shot Prompting
 
-**Zero-shot prompting** involves providing only instructions without examples.
+Zero-shot prompting involves providing only instructions without examples.
 
 **Example:**
 Translate the following word from English to French:
