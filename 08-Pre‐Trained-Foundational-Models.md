@@ -249,12 +249,12 @@ After tokenization → **15 tokens**, **10 words**
 
 ### Adjustable Parameters
 
-You can **customize** model behavior by tuning several parameters:
+You can customize model behavior by tuning several parameters:
 
-**Maximum Output Tokens**
-Defines the **maximum number of tokens** generated in the response.
+- Maximum Output Tokens
+Defines the maximum number of tokens generated in the response.
 
-**Preamble Override**
+- Preamble Override
 Sets or overrides the **initial system message** that defines the model’s tone or behavior.
 
 Example:  
@@ -266,7 +266,7 @@ Example:
 
 ### Temperature
 
-Controls **randomness** and **creativity** of responses.  
+Controls randomness and creativity of responses.  
 Determines how the model selects the next token.
 
 | Temperature | Behavior | Example |
@@ -274,40 +274,40 @@ Determines how the model selects the next token.
 | 0 | Deterministic (always same answer) | “The sky is blue.” |
 | 1 | Creative and varied | “The sky is the limit.” / “The sky is red.” |
 
-Higher temperature → **more variety**, **less predictable**
+Higher temperature → more variety, less predictable
 
 ---
 
 ### Top-K and Top-P Sampling
 
-**Top-K**
+- Top-K
 Limits selection to the **top K most probable tokens**.
 
-**Example:**  
+Example:
 Sentence → “The name of that country is the …”  
 If `Top K = 3`, the model only chooses among:  
-- “United”, “Netherlands”, “Czech”  
+“United”, “Netherlands”, “Czech”  
 
 
-**Top-P (Nucleus Sampling)**
-Limits selection based on **cumulative probability** instead of fixed count.  
+- Top-P (Nucleus Sampling)
+Limits selection based on cumulative probability instead of fixed count.  
 
 Example:
 If `Top P = 0.15`, picks tokens whose total probability ≤ 15%.  
-- “United” + “Netherlands” → included (sum = 14.7%)  
-- “Czech” → excluded  
+“United” + “Netherlands” → included (sum = 14.7%)  
+“Czech” → excluded  
 
-You can combine **Top-K** and **Top-P** for fine control.
+You can combine Top-K and Top-P for fine control.
 
 ---
 
 ### Frequency and Presence Penalties
 
-Used to **reduce repetition** and make responses more **natural**.
+Used to reduce repetition and make responses more natural.
 
 | Parameter | Description | Effect |
 |------------|--------------|--------|
-| **Frequency Penalty** | Penalizes tokens based on how often they appear | The more frequent → lower probability next time |
-| **Presence Penalty** | Penalizes tokens that appeared at least once | Avoids repeating same topics |
+| Frequency Penalty | Penalizes tokens based on how often they appear | The more frequent → lower probability next time |
+| Presence Penalty | Penalizes tokens that appeared at least once | Avoids repeating same topics |
 
 ---
