@@ -52,7 +52,7 @@ English: car → French:
 
 Including demonstrations (k-shot) typically improves performance compared to zero-shot prompts.
 
-# Chain-of-Thought Prompting (CoT)
+### 2. Chain-of-Thought Prompting (CoT)
 
 Introduced in 2022, this approach encourages the model to show intermediate reasoning steps before reaching an answer.
 
@@ -74,14 +74,14 @@ A: Tom starts with 3 apples. He buys 2 more. 3 + 2 = 5. Answer: 5 apples.
 1. The model saw similar examples in pre-training data.
 2. Decomposing a problem makes sub-tasks more manageable.
 
-# Least-to-Most Prompting
+### 3. Least-to-Most Prompting
 
 The model is prompted to solve simpler subproblems first and use those answers to solve progressively harder ones.
 
 - **Example:** concatenate the last letters of words in a list, solving small cases first, then longer lists.
 - This method often outperforms Chain-of-Thought prompting in structured reasoning tasks.
 
-# Concept-Based Prompting (DeepMind)
+### 4. Concept-Based Prompting (DeepMind)
 
 DeepMind showed that models can improve on physics and chemistry problems when prompted to:
 1. State the relevant concepts or equations first.
