@@ -1,11 +1,6 @@
-**Pre‐Trained Foundational Models** Significa: o modelo já foi treinado antes; usando enormes datasets; internet, livros, artigos, código etc.
+**Pre‐Trained:** o modelo já foi treinado antes; usando enormes datasets; internet, livros, artigos, código etc.
 
-Ele aprende:
-
-linguagem
-padrões
-raciocínio estatístico
-relações entre conceitos
+**Foundational Models:** Porque ele serve como fundação para: chatbots, tradução, geração de código, resumo, agentes de IA, visão computacional, copilots, sistemas multimodais
 
 
 
