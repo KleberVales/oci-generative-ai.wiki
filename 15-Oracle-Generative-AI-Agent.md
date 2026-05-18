@@ -1,8 +1,6 @@
-# Oracle Generative AI Agent
+# What is the Generative AI Agents Service?
 
-## 1. What is the Generative AI Agents Service?
-
-### 1.1 Definition
+###  Definition
 
 - A fully managed service that combines LLMs with an intelligent retrieval system.
 
@@ -10,7 +8,7 @@
 
 - Agents are pre-validated, ready-to-use LLM applications designed to mimic chain-of-thought processes and automate complex, multi-step tasks (e.g., booking flights/rooms).
 
-### 1.2 The Agent Architecture
+### The Agent Architecture
 
 <img width="693" height="516" alt="Captura" src="https://github.com/user-attachments/assets/b9036916-70c2-4db2-b392-118451dbd09a" />
 
@@ -23,9 +21,9 @@ LLM Core Operations | The heart of the system, performing four key actions: Reas
 External Knowledge Integration | Accesses databases/document repositories (RAG capability) to enrich responses with accurate, up-to-date data.
 Feedback Loop | The agent's output feeds back into its short-term memory, enabling improved responses in ongoing interactions.
 
-## 2. Core Concepts 
+# Core Concepts 
 
-### 2.1 Agent and Model
+### Agent and Model
 
 - Generative AI Model: The underlying LLM trained on vast datasets, enabling natural language understanding and generation.
 
@@ -37,7 +35,7 @@ Feedback Loop | The agent's output feeds back into its short-term memory, enabli
 
    - Groundedness: Model responses can be traced back to specific data sources (citation).
 
-### 2.2 Data Access Hierarchy
+### Data Access Hierarchy
 
 The agent accesses external data through a three-level structure:
 
@@ -47,11 +45,11 @@ The agent accesses external data through a three-level structure:
 
 - Knowledge Base: The vector storage system that ingests and organizes data for efficient retrieval by the agent.
 
-## 3. Data Source 
+# Data Source 
 
 OCI Generative AI Agents offer three primary data source options:
 
-### 3.1 Object Storage Data (Service Managed)
+### Object Storage Data (Service Managed)
 
 - Ingestion: Automatic and managed by the service.
 
@@ -67,7 +65,7 @@ OCI Generative AI Agents offer three primary data source options:
 
 - Content Guidelines: Charts must be 2D with labeled axes. Reference tables and hyperlinks are supported. Empty folders can be created for later population.
 
-### 3.2 Oracle Database 23ai Vector Store
+### Oracle Database 23ai Vector Store
 
 - Management: Generative AI Agents does NOT manage the database; the user must set up the existing database.
 
@@ -83,7 +81,7 @@ OCI Generative AI Agents offer three primary data source options:
 
 - Embedding Model Consistency: The embedding model used by the Agent for the query (e.g., Cohere embed multilingual v3) MUST match the model used to generate the text_vec embeddings stored in the database.
 
-## 4. Agent Creation 
+# Agent Creation 
 
 - **Knowledge Base Creation:**
 
@@ -93,13 +91,13 @@ OCI Generative AI Agents offer three primary data source options:
 
    - For Oracle 23ai: Set up DB connection and provide the vector search function (retrieval_func_ai).
 
-- **Agent Configuration:** Provide agent name, welcome message, RAG generation instructions (optional), and select the Knowledge Base created in the previous step.
+- Agent Configuration: Provide agent name, welcome message, RAG generation instructions (optional), and select the Knowledge Base created in the previous step.
 
-- **Endpoint Creation:** Create the Agent Endpoint (specific access point) for external communication. Configure Session, Moderation, Trace, and Citation settings.
+- Endpoint Creation: Create the Agent Endpoint (specific access point) for external communication. Configure Session, Moderation, Trace, and Citation settings.
 
-- **Chat/Interaction:** Interact with the agent using the Agent Endpoint.
+- Chat/Interaction: Interact with the agent using the Agent Endpoint.
 
-## 5. Session and Management Features
+# Session and Management Features
 
 Feature | Function/Purpose
 -- | --
