@@ -1,10 +1,10 @@
-# 1. Overview
+# Overview
 
 In this lesson, we explore prompting — one of the two main ways to influence the probability distribution of a Large Language Model (LLM), the other being training. Prompting is central to how we control or guide model outputs without modifying its internal parameters.
 
 When people talk about LLMs, they usually refer to decoder-only architectures, which generate text by predicting one token at a time based on a probability distribution over the vocabulary.
 
-# 2. 🎯 What Is Prompting?
+# What Is Prompting?
 
 **Prompting** refers to altering the content or structure of the input text given to a model in order to influence its output distribution.
 
@@ -16,7 +16,7 @@ When people talk about LLMs, they usually refer to decoder-only architectures, w
 - Adding the word "little" increases the likelihood of smaller animals (e.g., dog, cat) and decreases the likelihood of larger ones (e.g., lion, panther).
 - This happens because during pre-training, models learn statistical relationships between words and phrases from massive datasets.
 
-# 3. 🧩 Prompt Engineering
+# Prompt Engineering
 
 **Prompt engineering** is the iterative process of refining prompts to produce desired outputs.
 
@@ -25,7 +25,7 @@ When people talk about LLMs, they usually refer to decoder-only architectures, w
 - Often unintuitive: even minor text changes can cause large, unpredictable shifts.
 - Despite the unpredictability, numerous success cases show that prompt engineering can yield high-quality results when tuned carefully for a specific model and task.
 
-# 4. 🧠 In-Context Learning and k-Shot Prompting
+# In-Context Learning and k-Shot Prompting
 
 **In-Context Learning (ICL)** is a key prompting strategy where examples of the desired task are included within the prompt itself.
 
