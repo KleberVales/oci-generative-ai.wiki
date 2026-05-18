@@ -130,11 +130,3 @@ All of this can be done through:
 - Python SDK
 - LangChain integrations
 
-# Summary
-
-OCI Generative AI integrates deeply with:
-- **LangChain** for LLM application development
-- **Oracle 23ai** for vector storage and AI-powered SQL
-- **SDKs and REST APIs** for custom application development
-
-These integrations make it easier to build robust, context-aware, and scalable AI applications using Oracle's ecosystem.
