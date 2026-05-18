@@ -1,6 +1,6 @@
 **Pre‐Trained:** The model has already been trained before; using huge datasets; the internet, books, articles, code, etc.
 
-**Foundational Models:** Because it serves as the foundation for: chatbots, translation, code generation, summarization, AI agents, computer vision, copilots, multimodal systems.
+**Foundational Models:** Because it serves as the foundation for: Chat Models, Code Models, Vision Models, Multimodal Models, Embedding Models, Reasoning Models.
 
 The service provides **two main types of models**:
 
