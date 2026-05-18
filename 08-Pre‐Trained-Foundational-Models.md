@@ -22,8 +22,6 @@ These models interpret **tokens** (not words or characters) and generate natural
 | **Command-R+** | Cohere | 128K | More powerful model, supports longer contexts and larger workloads. |
 | **Llama 3-70B Instruct** | Meta | Varies | Advanced instruction-tuned model for complex prompts. |
 
-# Available Chat Models
-
 ## **Command-R-Plus**
 - High-performance, instruction-following **conversational model**  
 - **Prompt limit:** 128,000 tokens  
