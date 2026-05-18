@@ -25,9 +25,9 @@ When people talk about LLMs, they usually refer to decoder-only architectures, w
 - Often unintuitive: even minor text changes can cause large, unpredictable shifts.
 - Despite the unpredictability, numerous success cases show that prompt engineering can yield high-quality results when tuned carefully for a specific model and task.
 
-## In-Context Learning and k-Shot Prompting
+# In-Context Learning 
 
-### In-Context Learning (ICL)
+**In-Context Learning (ICL)**
 
  is a key prompting strategy where examples of the desired task are included within the prompt itself.
 
