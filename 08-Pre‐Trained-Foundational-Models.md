@@ -224,7 +224,9 @@ When using the Embeddings API in OCI:
 
 ---
 
-# Tokens Explained
+# Foundation Models
+
+### Tokens Explained
 
 - **Tokens** are the smallest units LLMs understand.  
 - A token can be:
@@ -232,7 +234,8 @@ When using the Embeddings API in OCI:
   - Part of a word (`friend` + `ship`)
   - A punctuation mark (`.` `,` `’`)
 
-## Tokenization Example:
+**Tokenization Example:**
+
 Sentence:  
 > “Many words map to one token, but some don’t, indivisible.”
 
@@ -244,14 +247,14 @@ After tokenization → **15 tokens**, **10 words**
 
 ---
 
-# Adjustable Parameters
+### Adjustable Parameters
 
 You can **customize** model behavior by tuning several parameters:
 
-## **Maximum Output Tokens**
+**Maximum Output Tokens**
 Defines the **maximum number of tokens** generated in the response.
 
-## **Preamble Override**
+**Preamble Override**
 Sets or overrides the **initial system message** that defines the model’s tone or behavior.
 
 Example:  
@@ -261,7 +264,7 @@ Example:
 
 ---
 
-# Temperature
+### Temperature
 
 Controls **randomness** and **creativity** of responses.  
 Determines how the model selects the next token.
@@ -275,9 +278,9 @@ Higher temperature → **more variety**, **less predictable**
 
 ---
 
-# Top-K and Top-P Sampling
+### Top-K and Top-P Sampling
 
-## **Top-K**
+**Top-K**
 Limits selection to the **top K most probable tokens**.
 
 **Example:**  
@@ -285,12 +288,11 @@ Sentence → “The name of that country is the …”
 If `Top K = 3`, the model only chooses among:  
 - “United”, “Netherlands”, “Czech”  
 
----
 
-## **Top-P (Nucleus Sampling)**
+**Top-P (Nucleus Sampling)**
 Limits selection based on **cumulative probability** instead of fixed count.  
 
-**Example:**  
+Example:
 If `Top P = 0.15`, picks tokens whose total probability ≤ 15%.  
 - “United” + “Netherlands” → included (sum = 14.7%)  
 - “Czech” → excluded  
@@ -299,7 +301,7 @@ You can combine **Top-K** and **Top-P** for fine control.
 
 ---
 
-# Frequency and Presence Penalties
+### Frequency and Presence Penalties
 
 Used to **reduce repetition** and make responses more **natural**.
 
@@ -307,33 +309,5 @@ Used to **reduce repetition** and make responses more **natural**.
 |------------|--------------|--------|
 | **Frequency Penalty** | Penalizes tokens based on how often they appear | The more frequent → lower probability next time |
 | **Presence Penalty** | Penalizes tokens that appeared at least once | Avoids repeating same topics |
-
----
-
-# Summary
-
-| Feature | Description |
-|----------|--------------|
-| **Command-R-Plus** | 128K tokens prompt, advanced conversational capabilities |
-| **Command-R-16K** | 16K tokens prompt, faster & cheaper |
-| **Llama 3.1** | 70B & 400B parameter models, for enterprise use |
-| **Temperature** | Controls creativity |
-| **Top-K / Top-P** | Control randomness and probability range |
-| **Frequency / Presence Penalty** | Reduce repetition |
-| **Preamble Override** | Customize tone and behavior |
-
----
-
-## Key Takeaways
-- Tokens are the fundamental unit of understanding for LLMs.  
-- OCI Generative AI supports multiple **chat models** for diverse use cases.  
-- You can **fine-tune behavior** using parameters such as:
-  - `temperature`
-  - `top_p`
-  - `top_k`
-  - `frequency_penalty`
-  - `presence_penalty`
-  - `preamble_override`
-- The right configuration depends on **accuracy**, **creativity**, and **cost needs**.
 
 ---
