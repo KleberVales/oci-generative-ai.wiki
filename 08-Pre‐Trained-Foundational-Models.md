@@ -1,7 +1,7 @@
 
 The service provides **two main types of models**:
 
-# 🗣️ Chat Models
+# Chat Models
 - Built for **conversation**, **instruction following**, and **context retention**.  
 - Support **multi-turn chat** — they remember previous prompts and responses.
 
@@ -12,13 +12,13 @@ The service provides **two main types of models**:
 | **Command-R+** | Cohere | 128K | More powerful model, supports longer contexts and larger workloads. |
 | **Llama 3-70B Instruct** | Meta | Varies | Advanced instruction-tuned model for complex prompts. |
 
-# 1. 📘 Overview
+# Overview
 The **OCI Generative AI Service** offers **pre-trained chat models** that allow users to build conversational AI applications using a **fully managed**, **serverless** service.  
 These models interpret **tokens** (not words or characters) and generate natural, context-aware responses.
 
 ---
 
-# 2. 🔤 Tokens Explained
+# Tokens Explained
 
 - **Tokens** are the smallest units LLMs understand.  
 - A token can be:
@@ -38,7 +38,7 @@ After tokenization → **15 tokens**, **10 words**
 
 ---
 
-# 3. 🤖 Available Chat Models
+# Available Chat Models
 
 ## **Command-R-Plus**
 - High-performance, instruction-following **conversational model**  
@@ -74,7 +74,7 @@ After tokenization → **15 tokens**, **10 words**
 
 ---
 
-# 4. ⚙️ Adjustable Parameters
+# Adjustable Parameters
 
 You can **customize** model behavior by tuning several parameters:
 
@@ -91,7 +91,7 @@ Example:
 
 ---
 
-# 5. 🌡️ Temperature
+# Temperature
 
 Controls **randomness** and **creativity** of responses.  
 Determines how the model selects the next token.
@@ -105,7 +105,7 @@ Higher temperature → **more variety**, **less predictable**
 
 ---
 
-# 6. 🔢 Top-K and Top-P Sampling
+# Top-K and Top-P Sampling
 
 ## **Top-K**
 Limits selection to the **top K most probable tokens**.
@@ -129,7 +129,7 @@ You can combine **Top-K** and **Top-P** for fine control.
 
 ---
 
-# 7. 🔁 Frequency and Presence Penalties
+# Frequency and Presence Penalties
 
 Used to **reduce repetition** and make responses more **natural**.
 
@@ -140,7 +140,7 @@ Used to **reduce repetition** and make responses more **natural**.
 
 ---
 
-# 8. 🧩 Summary
+# Summary
 
 | Feature | Description |
 |----------|--------------|
@@ -154,7 +154,7 @@ Used to **reduce repetition** and make responses more **natural**.
 
 ---
 
-## ✅ Key Takeaways
+## Key Takeaways
 - Tokens are the fundamental unit of understanding for LLMs.  
 - OCI Generative AI supports multiple **chat models** for diverse use cases.  
 - You can **fine-tune behavior** using parameters such as:
@@ -170,7 +170,7 @@ Used to **reduce repetition** and make responses more **natural**.
 
 ---
 
-# 🔤 Embedding Models
+# Embedding Models
 
 **Definition:**  
 Embeddings convert text into **numerical vector representations** that capture **semantic meaning**.
@@ -342,7 +342,7 @@ When using the Embeddings API in OCI:
   - Multiple paragraphs
   - Files with multiple lines
 
-## ✅ Summary
+## Summary
 
 This lesson covered:
 
