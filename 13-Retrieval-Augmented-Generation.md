@@ -15,20 +15,22 @@
 
 # RAG Pipeline: Step-by-Step
 
-## 1. Ingestion
-- **Loading Documents:** Original text corpus is ingested into the system.
-- **Chunking:** Documents are broken into smaller, manageable pieces (chunks).
-- **Embeddings:** Each chunk is transformed into a mathematical representation (embedding) that captures semantic meaning.
-- **Indexing:** Embeddings are stored in a database index for efficient retrieval.
+### Ingestion
 
-## 2. Retrieval
-- **User Query:** Retrieval begins when a user inputs a question.
-- **Search:** The system searches indexed embeddings to find relevant chunks.
-- **Top K Selection:** The most relevant *K* chunks are selected as context for the query.
+- Loading Documents: Original text corpus is ingested into the system.
+- Chunking: Documents are broken into smaller, manageable pieces (chunks).
+- Embeddings: Each chunk is transformed into a mathematical representation (embedding) that captures semantic meaning.
+- Indexing: Embeddings are stored in a database index for efficient retrieval.
 
-## 3. Generation
-- **Feeding Context:** Selected chunks are passed to the generative model.
-- **Response Creation:** The model (often a transformer-based neural network) generates a coherent and contextually relevant answer using the retrieved information.
+### Retrieval
+
+- User Query: Retrieval begins when a user inputs a question.
+- Search: The system searches indexed embeddings to find relevant chunks.
+- Top K Selection: The most relevant *K* chunks are selected as context for the query.
+
+### Generation
+- Feeding Context: Selected chunks are passed to the generative model.
+- Response Creation: The model (often a transformer-based neural network) generates a coherent and contextually relevant answer using the retrieved information.
 
 ---
 
