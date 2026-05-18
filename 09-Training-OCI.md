@@ -101,28 +101,31 @@ Result: A fast, low-cost fine-tuning solution.
 
 # Inference 
 
-## Inference
-- **Traditional ML:** Inference = using a trained model to make predictions
-- **LLMs:** Inference = model receives new text input → generates text output based on what it learned during pre-training + fine-tuning
+### Inference
+- Traditional ML: Inference = using a trained model to make predictions
+- LLMs: Inference = model receives new text input → generates text output based on what it learned during pre-training + fine-tuning
 
-## 3. Inference Workflow in OCI Generative AI
+### Inference Workflow in OCI Generative AI
 
-### Definition — Model Endpoint
+- Definition — Model Endpoint
+
 A Model Endpoint is a specific interface on the dedicated AI cluster that:
+
 - Receives user requests
 - Returns the generated text responses
 
 ### Workflow Steps
-1. **Create a dedicated AI cluster**
+
+1. Create a dedicated AI cluster
    - Cluster type: Hosting cluster
-2. **Create the model endpoint**
+2. Create the model endpoint
    - Connects the cluster to applications
-3. **Serve traffic / production load**
+3. Serve traffic / production load
    - Endpoint receives input and returns model output
 
-## 7. Reducing Inference Cost with T-Few
+## Reducing Inference Cost with T-Few
 
-**Inference** = expensive because GPU must load model weights.
+Inference = expensive because GPU must load model weights.
 
 OCI reduces cost using:
 
@@ -140,30 +143,14 @@ OCI reduces cost using:
 - Each fine-tuned variation loads only the tiny additional weights
 
 ### GPU Memory Optimization
-- **Traditional GPU constraints:** switching models is expensive
-- **In OCI:**
+- Traditional GPU constraints: switching models is expensive
+- In OCI:
   - Base model is loaded once
   - Custom models reuse most weights
   - Only T-Few delta parameters are swapped
-- **Result:** minimal overhead, efficient memory usage
+- Result: minimal overhead, efficient memory usage
 
 ### Endpoints
 - Can be deactivated to stop serving requests
 - Can be reactivated later with no full reload cost
 
-## 8. Summary of the Lesson
-
-- **Fine-tuning** = adjusting a foundational model using your dataset
-- **Inference** = generating output from a trained model
-- **OCI uses dedicated AI clusters** for consistent performance
-- **Two cluster types:** fine-tuning and hosting
-- **OCI supports Vanilla and T-Few fine-tuning**
-- **T-Few is:**
-  - Faster
-  - Cheaper
-  - More efficient
-  - Ideal for most enterprise tasks
-- **OCI reduces inference cost through:**
-  - Multi-tenancy
-  - Parameter sharing
-  - Minimal GPU switching overhead
