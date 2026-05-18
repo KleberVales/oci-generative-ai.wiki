@@ -166,19 +166,3 @@ Total monthly cost = 904 × $6.50
 ≈ $5,876
 
 ```
-
-
-So Bob spends around $6,000 per month.
-
-# Key Takeaways
-
-- OCI provides single-tenant GPU clusters with guaranteed throughput
-- You must choose the correct unit type for your model family
-- Fine-tuning and hosting use different unit amounts
-- Embedding models cannot be fine-tuned
-- Hosting always incurs a full-month charge
-- Fine-tuning is billed per hour, with a 1-hour minimum
-- Real pricing depends on the published unit price at the time
-
-
-
