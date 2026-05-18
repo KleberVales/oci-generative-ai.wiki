@@ -2,17 +2,17 @@
 
 Training an LLM from scratch with your own data is **not recommended**, for three major reasons:
 
-## Extremely High Cost
-- Training a 10B parameter model costs around **$1M**
-- Requires massive datasets (e.g., LLaMA-2 trained on 2 trillion tokens ≈ 1 billion legal briefs)
+- Extremely High Cost
+   - Training a 10B parameter model costs around **$1M**
+   - Requires massive datasets (e.g., LLaMA-2 trained on 2 trillion tokens ≈ 1 billion legal briefs)
 
-## Need for Huge Labeled/Annotated Datasets
-- Annotation requires categorized, tagged, and high-quality data
-- Very time-consuming and expensive
+-  Need for Huge Labeled/Annotated Datasets
+   - Annotation requires categorized, tagged, and high-quality data
+   - Very time-consuming and expensive
 
-## Requires Deep Expertise
-- Must understand model performance, hardware failures, monitoring, and limitations
-- Pre-training is extremely complex
+- Requires Deep Expertise
+   - Must understand model performance, hardware failures, monitoring, and limitations
+   - Pre-training is extremely complex
 
 # Three Ways to Customize LLMs
 
@@ -25,80 +25,79 @@ Instead of training from scratch, there are three practical techniques to custom
 
 # Fine-Tuning
 
-- **Fine-tuning** = Taking a pre-trained foundational model and providing additional training using your own custom dataset
+- Fine-tuning = Taking a pre-trained foundational model and providing additional training using your own custom dataset
 - You adjust the model so it learns:
   - Your specific domain
   - Your style
   - Your tasks
 
-**What it is:**
-- Optimizing a pre-trained model on a smaller, domain-specific dataset
+### Fine-Tuning Workflow in OCI Generative AI
 
-**When to Use:**
-- The pre-trained LLM performs poorly on your task
-- You need the model to learn something new
-- Your prompt is too long and hits the context window limit
-- You need a specific formatting, tone, or style consistently
+- Before the workflow:
 
-## Fine-Tuning Workflow in OCI Generative AI
+Definition — Custom Model
+A custom model is a fine-tuned version of a pre-trained foundational model using your dataset
 
-### Before the workflow:
-**Definition — Custom Model**
-- A custom model is a fine-tuned version of a pre-trained foundational model using your dataset
+- Workflow Steps
 
-### Workflow Steps
-1. **Create a dedicated AI cluster**
+1. Create a dedicated AI cluster
    - Cluster type: Fine-tuning cluster
-2. **Gather training data**
+
+2. Gather training data
    - Typically annotated (input/output pairs)
    - This step and step 1 can be swapped
-3. **Start the fine-tuning process**
+
+3. Start the fine-tuning process
    - Provide dataset + configurations
-4. **Obtain the fine-tuned model**
+
+4. Obtain the fine-tuned model
    - The output is your custom model
    - This will later be shown in the OCI Console demo
 
-## Fine-Tuning Techniques in OCI Generative AI
+### Fine-Tuning Techniques in OCI Generative AI
 
 OCI supports two techniques:
 
-### Vanilla Fine-Tuning
-- Updates all or most model weights
-- Requires:
-  - Longer training time
-  - Higher cost
-  - More GPU resources
+- Vanilla Fine-Tuning
+   - Updates all or most model weights
+   - Requires:
+       - Longer training time
+       - Higher cost
+       - More GPU resources
 
-### T-Few Fine-Tuning (Recommended)
-- **T-Few** = Few-Shot Parameter Efficient Fine-Tuning (PEFT)
+- T-Few Fine-Tuning (Recommended)
 
-**What T-Few Does:**
-- Updates only a tiny fraction of the model's weights
-- Inserts small additional layers
-- These layers contain **~0.01%** of the baseline model size
-- Only these new layers are updated during training
+T-Few = Few-Shot Parameter Efficient Fine-Tuning (PEFT)
 
-**Advantages:**
-- Much faster training
-- Much cheaper
-- Significantly less GPU usage
-- Good performance with a small training dataset
-- Still retains original model knowledge
+What T-Few Does:
 
-## How T-Few Fine-Tuning Works (Simplified)
+Updates only a tiny fraction of the model's weights\
+Inserts small additional layers\
+These layers contain **~0.01%** of the baseline model size\
+Only these new layers are updated during training
 
-**Start with:**
-- Base model weights
-- Annotated dataset (input/output pairs)
+- Advantages:
+    - Much faster training
+    - Much cheaper
+    - Significantly less GPU usage
+    - Good performance with a small training dataset
+    - Still retains original model knowledge
 
-**Process:**
+### How T-Few Fine-Tuning Works (Simplified)
+
+- Start with:
+    - Base model weights
+    - Annotated dataset (input/output pairs)
+
+- Process:
+
 1. Generate a supplementary set of fine-tuned weights
    - Very small (0.01% of base model)
 2. Apply these weights to specific T-Few transformer layers
    - Instead of updating all layers
 3. Model learns the new task while retaining its general knowledge
 
-**Result:** A fast, low-cost fine-tuning solution.
+Result: A fast, low-cost fine-tuning solution.
 
 # Inference 
 
