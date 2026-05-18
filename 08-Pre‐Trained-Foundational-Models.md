@@ -222,32 +222,6 @@ When using the Embeddings API in OCI:
   - Multiple paragraphs
   - Files with multiple lines
 
-## Summary
-
-This lesson covered:
-
-- What embeddings are
-- How encoders create vector representations
-- Semantic and numerical similarity
-- Word and sentence embeddings
-- Clustering and meaning relationships
-- How embeddings power RAG systems
-
-**Embedding models available in OCI Generative AI:**
-- English
-- English-lite
-- Multilingual
-- Embed v3
-- Light models
-- Older-generation models
-- Dimensionality and token limits
-
-These concepts are critical for the OCI Generative AI certification, especially in sections related to:
-- RAG
-- Semantic search
-- Embedding architecture
-- Embedding model capabilities
-
 ---
 
 # Tokens Explained
