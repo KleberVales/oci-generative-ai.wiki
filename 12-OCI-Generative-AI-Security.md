@@ -47,11 +47,11 @@ Each customer receives a fully isolated AI environment.
    - Customer 2's application cannot access models X or Y
    - Strict separation ensures privacy and compliance
 
-# 4. Integration with OCI Security Services
+# Integration with OCI Security Services
 
 OCI Generative AI leverages core OCI security services to enforce additional protection layers.
 
-### 4.1 OCI Identity and Access Management (IAM)
+### OCI Identity and Access Management (IAM)
 
 - Used for:
     - Authentication (who can call the models)
@@ -66,39 +66,23 @@ Application Y may only access a base model
    - User permissions
    - Service principals
 
-## 4.2 OCI Key Management
-**Used to securely store and manage keys for encryption.**
+### OCI Key Management
 
-**Key Uses:**
-- Stores base model encryption keys
-- Ensures secure management and rotation of keys
-- All data is encrypted according to OCI's security standards
+Used to securely store and manage keys for encryption.
 
-## 4.3 OCI Object Storage
-**Used to store:**
-- Fine-tuned model weights
-- Base model weights
+- Key Uses:
+   - Stores base model encryption keys
+   - Ensures secure management and rotation of keys
+   - All data is encrypted according to OCI's security standards
 
-**Security Characteristics:**
-- All objects are encrypted by default
-- Encryption keys are managed through OCI Key Management
-- Ensures safe storage of sensitive model parameters
+### OCI Object Storage
 
-# 5. Summary of Security Architecture
+- Used to store:
+   - Fine-tuned model weights
+   - Base model weights
 
-| Security Component | Purpose |
-|-------------------|---------|
-| Dedicated GPU Clusters | Prevent cross-customer model or data sharing |
-| Dedicated RDMA Network | High-performance communication + isolation |
-| Model Isolation | Base and custom models restricted to customer tenancy |
-| Data Isolation | No cross-customer access to workloads |
-| IAM | Authentication + authorization for model access |
-| Key Management | Secure key storage and encryption |
-| Object Storage | Encrypted model weights storage |
+- Security Characteristics:
+   - All objects are encrypted by default
+   - Encryption keys are managed through OCI Key Management
+   - Ensures safe storage of sensitive model parameters
 
-# 6. Key Takeaways
-
-- OCI Generative AI guarantees strong isolation for both data and models
-- Security is built using dedicated hardware, network isolation, and OCI's native security services
-- IAM, Key Management, and Object Storage strengthen the platform's privacy and compliance posture
-- Only the customer's own applications can use their models — ensuring full sovereignty and safety
