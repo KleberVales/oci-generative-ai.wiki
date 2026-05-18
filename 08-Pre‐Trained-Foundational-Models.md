@@ -285,8 +285,9 @@ Example:
 - Result → Output changes tone accordingly  
 
 ---
+### Inference
 
-### Temperature
+- Temperature
 
 Controls randomness and creativity of responses.  
 Determines how the model selects the next token.
@@ -300,21 +301,23 @@ Higher temperature → more variety, less predictable
 
 ---
 
-### Top-K and Top-P Sampling
+- Top-K and Top-P Sampling
 
-- Top-K
+Top-K
 Limits selection to the **top K most probable tokens**.
 
 Example:
+
 Sentence → “The name of that country is the …”  
 If `Top K = 3`, the model only chooses among:  
 “United”, “Netherlands”, “Czech”  
 
 
-- Top-P (Nucleus Sampling)
+Top-P (Nucleus Sampling)
 Limits selection based on cumulative probability instead of fixed count.  
 
 Example:
+
 If `Top P = 0.15`, picks tokens whose total probability ≤ 15%.  
 “United” + “Netherlands” → included (sum = 14.7%)  
 “Czech” → excluded  
@@ -323,7 +326,7 @@ You can combine Top-K and Top-P for fine control.
 
 ---
 
-### Frequency and Presence Penalties
+- Frequency and Presence Penalties
 
 Used to reduce repetition and make responses more natural.
 
