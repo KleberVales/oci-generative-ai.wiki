@@ -3,7 +3,7 @@
 This module introduces Large Language Models (LLMs) and their core concepts.
 It provides a technical yet accessible explanation of what LLMs are, how they work, and the main mechanisms behind them.
 
-# 📝 What Is a Language Model?
+# What Is a Language Model?
 
 A language model is a probabilistic model of text.
 
@@ -19,7 +19,7 @@ A language model:
 - Assigns a probability to each word that could fill in the blank.
 - Generates probabilities only for words inside its vocabulary.
 
-# 🔡 What Makes a Model “Large”?
+# What Makes a Model “Large”?
 
 LLMs (Large Language Models) are not fundamentally different from regular language models — they just have more parameters.
 
@@ -27,7 +27,7 @@ LLMs (Large Language Models) are not fundamentally different from regular langua
 - There is no strict threshold that defines when a model becomes “large.”
 - For example, models like BERT are sometimes referred to as LLMs, even though they are smaller compared to GPT-type models.
 
-# ⚙️ What Can LLMs Do?
+# What Can LLMs Do?
 
 When given a sequence of words (a prefix), an LLM:
 
