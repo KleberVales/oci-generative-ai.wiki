@@ -1,18 +1,19 @@
-# 📖 Introduction
+# Introduction
 - Traditional language models (LLMs) generate responses based solely on their training data.
 - This data can become outdated, leading to less relevant answers.
-- **Retrieval Augmented Generation (RAG)** enhances LLMs by retrieving up-to-date information from external sources and combining it with the user query.
+- Retrieval Augmented Generation (RAG) enhances LLMs by retrieving up-to-date information from external sources and combining it with the user query.
 
 ---
 
-# ✅ Benefits of RAG
-- **Mitigates Biases & Errors:** Standard LLMs may carry forward biases or inaccuracies from training data. RAG introduces diverse perspectives by pulling from multiple sources.
-- **Overcomes Token Limits:** Instead of feeding entire documents, RAG uses only the top *K* relevant chunks, making it efficient.
-- **Broader Query Handling:** Allows models to answer a wider range of queries without requiring exponentially larger training datasets.
+# Benefits of RAG
+
+- Mitigates Biases & Errors: Standard LLMs may carry forward biases or inaccuracies from training data. RAG introduces diverse perspectives by pulling from multiple sources.
+- Overcomes Token Limits: Instead of feeding entire documents, RAG uses only the top *K* relevant chunks, making it efficient.
+- Broader Query Handling: Allows models to answer a wider range of queries without requiring exponentially larger training datasets.
 
 ---
 
-# 🔄 RAG Pipeline: Step-by-Step
+# RAG Pipeline: Step-by-Step
 
 ## 1. Ingestion
 - **Loading Documents:** Original text corpus is ingested into the system.
