@@ -19,27 +19,27 @@ It revolutionized Natural Language Processing (NLP) by introducing the concept o
 
 - Transformers are the backbone of encoders, decoders, and encoder-decoder models.
 
-# Model Size
+**Model Size**
 
 - The size of a model refers to the number of trainable parameters.
 - Model size increases by orders of magnitude, not linearly.
 - Decoder models tend to be much larger than encoders.
 - Large models generally perform better at text generation, while encoders are efficient and sufficient for embedding tasks.
 
-# Encoders
+## 1. Encoders
 
-## Purpose
+### Purpose
 
 Encoders are designed to embed text, i.e., to convert a sequence of words into vector representations that capture the semantics (meaning) of the text.
 
-## Example
+**Example**
 
 In a BERT-style model:
 
 - Input: "They sent me a"
 - Output: A vector representation for each word, plus one for the entire sentence.
 
-## Applications
+### Applications
 
 Encoders are widely used for:
 
@@ -54,18 +54,18 @@ Example: Semantic Search
 - Encode an input query.
 - Compare embeddings to find the most similar documents.
 
-# Decoders
+## 2. Decoders
 
-## Overview
+### Overview
 Decoding is the process by which **Large Language Models (LLMs)** generate text from probability distributions over vocabulary words.  
 It determines **how words are selected** during generation and **shapes the final text output**.
 
-## Purpose
+### Purpose
 
 Decoders are designed for text generation.\
 They take a sequence of tokens and predict the next token based on the probability distribution of the vocabulary.
 
-## How Decoding Works
+### How Decoding Works
 
 -  **Step-by-Step Generation**  
    - LLMs generate text **one word (token) at a time**.  
@@ -77,11 +77,9 @@ They take a sequence of tokens and predict the next token based on the probabili
    - Text generation is **iterative and sequential**, not simultaneous.  
    - Models don’t produce full sentences at once — each word depends on the previous context.
 
----
+### Decoding Strategies
 
-## Decoding Strategies
-
-### **Greedy Decoding**
+**Greedy Decoding**
 - Selects the **highest probability** word at each step.  
 - Deterministic — always produces the same output for the same input.  
 - Example:  
@@ -97,7 +95,7 @@ Output: I wrote to the zoo to send me a pet. They sent me a dog.
 
 ---
 
-### **Sampling-Based Decoding (Non-Deterministic)**
+**Sampling-Based Decoding (Non-Deterministic)**
 - Instead of always picking the most likely word, **randomly samples** from the probability distribution.  
 - Introduces **diversity and creativity** in the generated text.  
 - Example output:  
@@ -107,9 +105,8 @@ Output: I wrote to the zoo to send me a pet. They sent me a dog.
 I wrote to the zoo to send me a pet. They sent me a small red panda.
 
 ```
----
 
-## Temperature Parameter
+### Temperature Parameter
 
 The **temperature** controls the randomness of sampling-based decoding.
 
@@ -122,9 +119,7 @@ The **temperature** controls the randomness of sampling-based decoding.
 - Temperature changes the *spread* of probabilities, **not the ranking**.  
 - The most likely word remains the most likely, but less likely words get higher weight as temperature increases.
 
----
-
-## Common Decoding Methods
+### Common Decoding Methods
 
 | Method | Description | Use Case |
 |--------|--------------|----------|
@@ -132,21 +127,20 @@ The **temperature** controls the randomness of sampling-based decoding.
 | **Nucleus Sampling (Top-p)** | Samples only from a subset of words that make up the top portion *p* of total probability mass. | Balanced creativity and coherence. |
 | **Beam Search** | Generates multiple sequences simultaneously and prunes low-probability ones. | Produces high-probability, well-formed sequences (used in translation, summarization). |
 
----
 
-# Encoder-Decoder Models
+## 3. Encoder-Decoder Models
 
-## Purpose
+### Purpose
 
 These models combine the strengths of both encoders and decoders.\
 They are primarily used for sequence-to-sequence tasks, such as machine translation.
 
-## How It Works
+### How It Works
 
 - Encoder: Processes the input sequence (e.g., English text) and produces embeddings.
 - Decoder: Generates the target sequence (e.g., translated text) one token at a time using the encoder’s embeddings.
 
-## Example
+**Example**
 
 - Input: English tokens
 - Encoder → produces embeddings
