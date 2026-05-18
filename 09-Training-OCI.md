@@ -1,4 +1,4 @@
-# 1. Should You Train an LLM From Scratch?
+# Should You Train an LLM From Scratch?
 
 Training an LLM from scratch with your own data is **not recommended**, for three major reasons:
 
@@ -14,7 +14,7 @@ Training an LLM from scratch with your own data is **not recommended**, for thre
 - Must understand model performance, hardware failures, monitoring, and limitations
 - Pre-training is extremely complex
 
-# 2. Three Ways to Customize LLMs
+# Three Ways to Customize LLMs
 
 Instead of training from scratch, there are three practical techniques to customize LLMs with your data:
 
