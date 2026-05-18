@@ -226,6 +226,28 @@ When using the Embeddings API in OCI:
 
 # Foundation Models
 
+### hierarchy
+
+```text
+
+Foundation Models
+ ├── Neural Networks
+ ├── Transformers
+ ├── Attention Mechanism
+ ├── Tokenization
+ ├── Embeddings
+ ├── Pretraining
+ ├── Fine-Tuning
+ ├── Alignment
+ ├── Inference
+ │     ├── Temperature
+ │     ├── Top-K
+ │     ├── Top-P
+ │     └── Penalties
+ └── Prompt Engineering
+
+```
+
 ### Tokens Explained
 
 - Tokens are the smallest units LLMs understand.  
