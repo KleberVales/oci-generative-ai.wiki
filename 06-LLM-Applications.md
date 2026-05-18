@@ -1,11 +1,10 @@
-# 1. 📘 Overview
+# Overview
 
 This lesson focuses on **applications of Large Language Models (LLMs)**, following earlier discussions on architecture, prompting, training, and decoding.  
 It also reviews key concerns like **memorization**, **prompt injection**, and **hallucination**.
 
----
 
-# 2. 🔍 Retrieval-Augmented Generation (RAG)
+# Retrieval-Augmented Generation (RAG)
 
 **Definition:**  
 RAG (Retrieval-Augmented Generation) is a system that enhances LLM performance by integrating external knowledge sources.
@@ -34,7 +33,7 @@ RAG (Retrieval-Augmented Generation) is a system that enhances LLM performance b
 
 ---
 
-# 3. 💻 Code Models
+# Code Models
 
 **Definition:**  
 LLMs trained specifically on **programming code**, **comments**, and **documentation**.
@@ -60,7 +59,7 @@ LLMs trained specifically on **programming code**, **comments**, and **documenta
 
 ---
 
-# 4. 🖼️ Multi-Modal Models
+# Multi-Modal Models
 
 **Definition:**  
 Models trained on multiple **data modalities** — for example, **text**, **images**, and **audio**.
@@ -69,7 +68,7 @@ Models trained on multiple **data modalities** — for example, **text**, **imag
 - Generate **images** or **videos** from textual descriptions.  
 - Understand relationships between different types of data.
 
-## 🌀 Diffusion Models
+### Diffusion Models
 
 **Concept:**
 - Unlike LLMs (which generate one token at a time), diffusion models start from **pure noise** and iteratively refine it to produce an image.  
@@ -79,9 +78,8 @@ Models trained on multiple **data modalities** — for example, **text**, **imag
 - Image generation and editing.  
 - Research into **joint text decoding** inspired by diffusion processes, though still **not state-of-the-art** due to text’s discrete nature.
 
----
 
-# 5. 🤖 Language Agents
+# Language Agents
 
 **Definition:**  
 LLMs designed for **sequential decision-making**, interacting with an **environment** to achieve goals.
@@ -109,7 +107,7 @@ LLMs designed for **sequential decision-making**, interacting with an **environm
 
 ---
 
-# 6. 🧩 Tool Use and Reasoning
+# Tool Use and Reasoning
 
 **Tool Use:**
 - LLMs can call **external APIs** or perform **arithmetic operations** by generating structured requests instead of doing everything internally.
@@ -121,22 +119,8 @@ LLMs designed for **sequential decision-making**, interacting with an **environm
 
 ---
 
-# 7. 🏁 Conclusion
+# Conclusion
 
 - **LLMs** are increasingly versatile — powering RAG systems, code generation tools, multi-modal applications, and autonomous agents.  
 - The field continues to evolve rapidly, emphasizing **retrieval**, **reasoning**, and **tool use** to expand model capabilities.  
 - This concludes the **Large Language Models module** in the **OCI Generative AI** learning path.
-
----
-
-## 📚 Key Topics Summary
-
-| Topic | Description | Example |
-|--------|--------------|----------|
-| **RAG** | Combines LLMs with external databases for accurate retrieval-based answers | Customer support Q&A |
-| **Code Models** | LLMs trained on programming data | Copilot, Codex |
-| **Multi-Modal Models** | Models that process text, images, and audio | Text-to-image generation |
-| **Diffusion Models** | Generate images by refining noise iteratively | Stable Diffusion |
-| **Language Agents** | Autonomous LLMs performing sequential actions | ReAct framework |
-| **Tool Use** | LLMs using APIs and external computations | Calculator API |
-| **Reasoning** | Training LLMs for planning and logical thinking | Agent systems |
