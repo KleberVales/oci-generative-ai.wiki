@@ -2,19 +2,19 @@
 
 Dedicated AI Clusters are **GPU-based compute environments** used for **fine-tuning** and **inference workloads**.
 
-**Key Features:**
-- **Dedicated GPUs:** Each customer gets isolated GPU resources for their workloads.  
-- **RDMA Cluster Networking:**  
-  - Enables **ultra-low latency communication** between GPUs.  
-  - Supports **large-scale distributed training and inference**.  
-- **Security Isolation:**  
-  - GPU clusters are **securely separated** between customers.  
-  - Ensures **data privacy** and **workload protection**.
+- Key Features:
+    - Dedicated GPUs: Each customer gets isolated GPU resources for their workloads.  
+    - RDMA Cluster Networking:
+         - Enables ultra-low latency communication between GPUs.  
+         - Supports large-scale distributed training and inference.  
+    - Security Isolation: 
+         - GPU clusters are securely separated between customers.  
+         - Ensures data privacy and workload protection.
 
-**Benefits:**
-- High performance for intensive AI training and inference.  
-- Scalable infrastructure without manual management.  
-- Suitable for enterprises with strict security or performance requirements.
+- Benefits:
+    - High performance for intensive AI training and inference.  
+    - Scalable infrastructure without manual management.  
+    - Suitable for enterprises with strict security or performance requirements.
 
 ---
 
