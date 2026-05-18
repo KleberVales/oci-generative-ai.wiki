@@ -86,7 +86,7 @@ The model is prompted to solve simpler subproblems first and use those answers t
 - **Example:** concatenate the last letters of words in a list, solving small cases first, then longer lists.
 - This method often outperforms Chain-of-Thought prompting in structured reasoning tasks.
 
-## Concept-Based Prompting (DeepMind)
+# Concept-Based Prompting (DeepMind)
 
 DeepMind showed that models can improve on physics and chemistry problems when prompted to:
 1. State the relevant concepts or equations first.
