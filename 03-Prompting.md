@@ -57,9 +57,7 @@ English: car → French:
 
 Including demonstrations (k-shot) typically improves performance compared to zero-shot prompts.
 
-# Advanced Prompting Strategies
-
-### Chain-of-Thought Prompting (CoT)
+# Chain-of-Thought Prompting (CoT)
 
 Introduced in 2022, this approach encourages the model to show intermediate reasoning steps before reaching an answer.
 
@@ -81,7 +79,7 @@ A: Tom starts with 3 apples. He buys 2 more. 3 + 2 = 5. Answer: 5 apples.
 1. The model saw similar examples in pre-training data.
 2. Decomposing a problem makes sub-tasks more manageable.
 
-## Least-to-Most Prompting
+# Least-to-Most Prompting
 
 The model is prompted to solve simpler subproblems first and use those answers to solve progressively harder ones.
 
