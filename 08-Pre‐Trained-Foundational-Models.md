@@ -228,13 +228,13 @@ When using the Embeddings API in OCI:
 
 ### Tokens Explained
 
-- **Tokens** are the smallest units LLMs understand.  
+- Tokens are the smallest units LLMs understand.  
 - A token can be:
   - A word (`apple`)
   - Part of a word (`friend` + `ship`)
   - A punctuation mark (`.` `,` `’`)
 
-**Tokenization Example:**
+Tokenization Example:
 
 Sentence:  
 > “Many words map to one token, but some don’t, indivisible.”
