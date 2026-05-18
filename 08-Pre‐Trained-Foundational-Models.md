@@ -239,7 +239,7 @@ Tokenization Example:
 Sentence:  
 > “Many words map to one token, but some don’t, indivisible.”
 
-After tokenization → **15 tokens**, **10 words**
+After tokenization → 15 tokens, 10 words
 
 - Common words → 1 token each  
 - Rare words → 2–3 tokens (e.g., “indivisible” → “indi” + “visible”)  
@@ -259,7 +259,7 @@ Sets or overrides the **initial system message** that defines the model’s tone
 
 Example:  
 - Default preamble → neutral assistant style  
-- Custom preamble → “Answer in a pirate tone” 🏴‍☠️  
+- Custom preamble → “Answer in a pirate tone” 
 - Result → Output changes tone accordingly  
 
 ---
