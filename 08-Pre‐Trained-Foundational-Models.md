@@ -1,8 +1,6 @@
-**Pre‐Trained:** o modelo já foi treinado antes; usando enormes datasets; internet, livros, artigos, código etc.
+**Pre‐Trained:** The model has already been trained before; using huge datasets; the internet, books, articles, code, etc.
 
-**Foundational Models:** Porque ele serve como fundação para: chatbots, tradução, geração de código, resumo, agentes de IA, visão computacional, copilots, sistemas multimodais
-
-
+**Foundational Models:** Because it serves as the foundation for: chatbots, translation, code generation, summarization, AI agents, computer vision, copilots, multimodal systems.
 
 The service provides **two main types of models**:
 
