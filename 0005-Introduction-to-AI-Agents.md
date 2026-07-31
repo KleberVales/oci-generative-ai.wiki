@@ -2,7 +2,6 @@
 <html>
 <body>
 <!--StartFragment--><html><head></head><body><h1>AI Agents — Study Guide</h1>
-<h2>1. Defining an AI Agent</h2>
 <ul>
 <li><strong>Chatbot</strong>: answers what you ask (reactive, single-turn).</li>
 <li><strong>Workflow</strong>: follows a fixed, predefined sequence of steps.</li>
