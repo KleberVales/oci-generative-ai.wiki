@@ -195,12 +195,23 @@ How agents reason, plan, and decide what to do next – including ReAct, Chain-o
 
 ```mermaid
 flowchart TB
-    A[CoT (Chain-of-Thought)\nBreaks problems into a sequential chain of intermediate reasoning steps before arriving at a conclusion.\nBest for: Math, logic, step-by-step analysis]
-    B[ReAct (Reasoning + Acting)\nInterleaves reasoning (Thought) with actions (Action) and observations.\nThe agent uses intermediate reasoning to decide when and how to act.\nBest for: Tool selection, multi-step tasks, external API calls]
-    C[ToT (Tree-of-Thoughts)\nExplores multiple reasoning branches simultaneously, like a search tree.\nEach 'thought' is evaluated before the agent decides which branch to pursue.\nBest for: Creative tasks, strategic planning, exploration]
+    A["CoT (Chain-of-Thought)
+Breaks problems into a sequential chain of intermediate reasoning steps before arriving at a conclusion.
+Best for: Math, logic, step-by-step analysis"]
+
+    B["ReAct (Reasoning + Acting)
+Interleaves reasoning (Thought) with actions (Action) and observations.
+The agent uses intermediate reasoning to decide when and how to act.
+Best for: Tool selection, multi-step tasks, external API calls"]
+
+    C["ToT (Tree-of-Thoughts)
+Explores multiple reasoning branches simultaneously, like a search tree.
+Each 'thought' is evaluated before the agent decides which branch to pursue.
+Best for: Creative tasks, strategic planning, exploration"]
 
     %% Layout: three boxes side by side
     A --- B --- C
+
 
 ```
 
