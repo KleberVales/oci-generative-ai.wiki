@@ -193,8 +193,20 @@ How agents reason, plan, and decide what to do next – including ReAct, Chain-o
 
 ## 3.1 Major Reasoning Framework
 
-<img width="1482" height="605" alt="Captura de tela 2026-07-31 175416" src="https://github.com/user-attachments/assets/47cba27a-d6d7-4eb6-94c3-909d6ed44378" />
 
+<img width="1400" height="555" alt="Captura de tela 2026-07-31 180445" src="https://github.com/user-attachments/assets/4a5cf99d-fcc0-4380-b2a2-423654c95649" />
+
+## 3.2 Chain of Thought (CoT): Thinking Step by Step
+
+<img width="1338" height="573" alt="Captura de tela 2026-07-31 180735" src="https://github.com/user-attachments/assets/95d197da-bb78-4176-9f90-998c5b9713a6" />
+
+## 3.3 CoT Limitations for Agents
+
+<img width="1437" height="332" alt="Captura de tela 2026-07-31 180939" src="https://github.com/user-attachments/assets/d419a557-eac3-4128-a40c-363417a47343" />
+
+## 3.4 ReAct: Reasoning + Acting in a Loop
+
+<img width="1377" height="480" alt="Captura de tela 2026-07-31 181109" src="https://github.com/user-attachments/assets/7245512c-6ff3-4b7a-8e9d-88bb921561e5" />
 
 
 # 4. Your First AI Agent Walkthrough
