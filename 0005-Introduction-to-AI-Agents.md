@@ -93,6 +93,33 @@ Notice how reasoning determines when to call a tool and when to stop.
 
 
 # 2. AI Agent Core Components
+
+Deep dive into LLM, tools, Loop(Orchestration)
+
+## 2.1 The Three Core Components of every agent 
+
+- LLM
+
+   - Language model (LM) at the center of decision-making.
+   - Can be one or multiple models of any size.
+   - Can be prompted with reasoning strategies like CoT and ReAct.
+   - Same LLM can power different agents with different tool configurations — no retraining needed.
+
+- Tools
+
+   - Bridge between the agent and the external world.
+   - Enable real-time data access and real-world actions.
+   - Can wrap any function: API calls, database queries, code execution, file operations.
+   - Unlock RAG and many other specialized capabilities.
+
+- Loop (Orchestration)
+
+   - The 'thinking loop' — cyclical process governing decisions.
+   - Manages memory (short-term and long-term).
+   - Maintains state across multi-turn interactions.
+   - Continues looping until goal is achieved or stopped.
+
+
 # 3. Reasoning Patterns
 # 4. Your First AI Agent Walkthrough
 # 5. Safety and Guardrails
