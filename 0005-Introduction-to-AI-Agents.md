@@ -229,4 +229,22 @@ How agents reason, plan, and decide what to do next – including ReAct, Chain-o
 
 
 # 4. Your First AI Agent Walkthrough
+
+## 4.1 Agent Framework
+
+From theory to practice: LangChain quick start.
+
+<img width="1555" height="327" alt="Captura de tela 2026-07-31 192434" src="https://github.com/user-attachments/assets/7b06d647-15f6-4034-8a45-be580c23913f" />
+
+- Practical Guidance
+
+   - For learning: Start with a simple example to understand the internals.
+   - For production: LangChain/LangGraph gives you the most flexibility and ecosystem support.
+   - Frameworks help when complexity grows.
+
+
+
+
 # 5. Safety and Guardrails
+
+
