@@ -193,27 +193,7 @@ How agents reason, plan, and decide what to do next – including ReAct, Chain-o
 
 ## 3.1 Major Reasoning Framework
 
-```mermaid
-flowchart TB
-    A["CoT (Chain-of-Thought)
-Breaks problems into a sequential chain of intermediate reasoning steps before arriving at a conclusion.
-Best for: Math, logic, step-by-step analysis"]
-
-    B["ReAct (Reasoning + Acting)
-Interleaves reasoning (Thought) with actions (Action) and observations.
-The agent uses intermediate reasoning to decide when and how to act.
-Best for: Tool selection, multi-step tasks, external API calls"]
-
-    C["ToT (Tree-of-Thoughts)
-Explores multiple reasoning branches simultaneously, like a search tree.
-Each 'thought' is evaluated before the agent decides which branch to pursue.
-Best for: Creative tasks, strategic planning, exploration"]
-
-    %% Layout: three boxes side by side
-    A --- B --- C
-
-
-```
+<img width="1482" height="605" alt="Captura de tela 2026-07-31 175416" src="https://github.com/user-attachments/assets/47cba27a-d6d7-4eb6-94c3-909d6ed44378" />
 
 
 
