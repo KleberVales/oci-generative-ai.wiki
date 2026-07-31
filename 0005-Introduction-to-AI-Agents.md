@@ -144,11 +144,11 @@ The LLM is the reasoning core — but selecting the right one is more nuanced th
 ```mermaid
 
 flowchart LR
-    A["**1. Agent Defines Tools**<br/>JSON schemas"]
-    B["**2. Agent Sends Tools to LLM**<br/>Tools + user query"]
-    C["**3. LLM Decides**<br/>Text or tool call"]
-    D["**4. Agent Executes Tool**<br/>Your code runs it"]
-    E["**5. Agent Returns Results to LLM**<br/>Back to LLM"]
+    A["1. Agent Defines Tools<br/>JSON schemas"]
+    B["2. Agent Sends Tools to LLM<br/>Tools + user query"]
+    C["3. LLM Decides<br/>Text or tool call"]
+    D["4. Agent Executes Tool<br/>Your code runs it"]
+    E["5. Agent Returns Results to LLM<br/>Back to LLM"]
  
     A --> B --> C --> D --> E
  
@@ -158,6 +158,14 @@ flowchart LR
     style D fill:#8b3a2b,stroke:#8b3a2b,color:#fff
     style E fill:#5c7a52,stroke:#5c7a52,color:#fff
 ```
+
+- Critical Security Boundary
+
+   - LLM NEVER executes tools directly.
+   - It emits a structured tool-call request, and your application validates and executes it.
+   - MCP provides a standardized way to connect LLMs with the context they need, including resources, prompts, and tools.
+
+**Tools transform a language model from a text generator into an actor – capable of reading information and executing actions.**
 
 
 # 3. Reasoning Patterns
