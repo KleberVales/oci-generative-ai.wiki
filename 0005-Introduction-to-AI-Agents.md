@@ -20,6 +20,13 @@ AI Agent(LLM-Based) = LLM + Tools + Loop
 
 - LLM vs. (LLM-Based) Agent
 
+|Capability |LLM (alone)|LLM-Based Agent|
+|-|-|-|
+|State|Stateless — no memory between calls unless history is manually passed|Maintains state across multiple LLM calls|
+|Action|Cannot take real-world actions|Can call tools to gather info or act|
+|Self-correction|Cannot verify its own answers|Observes results and self-corrects|
+|Completion|Generates text and stops|Decides when it's done or when to ask for help|
+
 
 # 2. AI Agent Core Components
 # 3. Reasoning Patterns
