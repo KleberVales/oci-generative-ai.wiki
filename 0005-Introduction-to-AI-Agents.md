@@ -206,7 +206,14 @@ How agents reason, plan, and decide what to do next – including ReAct, Chain-o
 
 ## 3.4 ReAct: Reasoning + Acting in a Loop
 
-<img width="1377" height="480" alt="Captura de tela 2026-07-31 181109" src="https://github.com/user-attachments/assets/7245512c-6ff3-4b7a-8e9d-88bb921561e5" />
+<img width="796" height="496" alt="Captura de tela 2026-07-31 181159" src="https://github.com/user-attachments/assets/59598046-8195-4e05-ae73-3f540a973618" />
+
+- Why ReAct Works
+
+   - Reasoning traces make agent's logic transparent and debuggable.
+   - External tool use grounds the reasoning in real-world data, reducing hallucinations.
+   - Interleaved format prevents the model from "making up" answers when it should look things up.
+   - Outperforms both CoT-only and action-only approaches on QA and decision-making benchmarks.
 
 
 # 4. Your First AI Agent Walkthrough
