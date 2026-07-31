@@ -198,7 +198,19 @@ How agents reason, plan, and decide what to do next – including ReAct, Chain-o
 
 ## 3.2 Chain of Thought (CoT): Thinking Step by Step
 
-<img width="1338" height="573" alt="Captura de tela 2026-07-31 180735" src="https://github.com/user-attachments/assets/95d197da-bb78-4176-9f90-998c5b9713a6" />
+<img width="662" height="563" alt="Captura de tela 2026-07-31 181424" src="https://github.com/user-attachments/assets/841e24e9-9068-49f2-a41b-0001a00ec138" />
+
+- The Core Idea
+
+   - Instruct the LLM to reason step-by-step before answering
+   - Dramatically improves accuracy on complex tasks
+   - Transparency (we can see how the answer was derived)
+   - Debuggability (we can spot where reasoning goes wrong)
+   - Zero-shot: Add "Let's think step by step" to the prompt
+   - Few-shot: Provide worked examples showing reasoning
+
+|Chain-of-Thought does not make the model smarter – it helps the model use its reasoning ability more reliably.|
+|---|
 
 ## 3.3 CoT Limitations for Agents
 
