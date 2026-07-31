@@ -60,7 +60,7 @@ flowchart LR
    - Hallucinated tool calls (calling tools that don’t exist)
    - Cost explosion (too many LLM API calls)
 
-- Workflow
+### 1.3.1 Workflow
 
 USER QUERY: "I want to book a flight from Austin to Zurich."
 
