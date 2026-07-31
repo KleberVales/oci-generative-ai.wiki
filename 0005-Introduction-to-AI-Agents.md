@@ -172,7 +172,7 @@ flowchart LR
 
 ```mermaid
 flowchart TB
-    A[**Loop Management**<br/>Runs the Think–Act–Observe cycle.<br/>Knows when to continue, pause, or stop.]
+    A[<strong><hr>Loop Management</hr></strong><br/>Runs the Think–Act–Observe cycle.<br/>Knows when to continue, pause, or stop.]
     B[Reasoning Strategy<br/>Applies Chain-of-Thought, ReAct,<br/>or other prompting frameworks to break goals into steps.]
     C[Memory Management<br/>Short-term scratchpad for the current session;<br/>query stored history, documents, or KBs for longer-term context.]
     D[Tool Routing<br/>Selects which tool to call,<br/>formats the call, handles errors,<br/>and feeds results back.]
@@ -183,24 +183,6 @@ flowchart TB
     A --- B --- C
     D --- E --- F
 ```
-
-|**Loop Management** <br> Runs the Think-Act-Observe cycle.<br> Knows when to continue, pause, or <br>stop.|
-|---|
-
-Reasoning Strategy
-Applies Chain-of-Thought, ReAct, or other prompting frameworks to break goals into steps.
-
-Memory Management
-Short-term scratchpad for the current session; query stored history, documents, or KBs for longer-term context.
-
-Tool Routing
-Selects which tool to call, formats the call, handles errors, and feeds results back.
-
-State Machine
-Tracks where in the plan the agent is. Detects completion, loops, and failures.
-
-Safety & Guardrails
-Hard-coded policy rules that override model reasoning when needed.
 
 | The orchestration layer is the conductor of the entire agentic symphony — deciding when to reason, which tool to call, and how results inform the next step. |
 |----|
