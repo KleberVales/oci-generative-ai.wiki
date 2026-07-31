@@ -60,6 +60,38 @@ flowchart LR
    - Hallucinated tool calls (calling tools that don’t exist)
    - Cost explosion (too many LLM API calls)
 
+- Workflow
+
+USER QUERY: "I want to book a flight from Austin to Zurich."
+
+```mermaid
+flowchart LR
+
+subgraph LEFT[" "]
+direction TB
+    U["**1. User Question:**<br/><br/>I want to book a flight from Austin to Zurich."]
+    R1["**2. Agent Reasons:**<br/><br/>I need to find available flights. The Flights tool can search for this."]
+    A["**3. Agent Action:**<br/><br/>Use Flights tool → search(Austin, Zurich, [date])"]
+
+    U --> R1
+    R1 --> A
+end
+
+subgraph RIGHT[" "]
+direction TB
+    O["**4. Agent Observation:**<br/><br/>Flights tool returns: 3 options — prices $620, $740, $890"]
+    R2["**5. Agent Reasons:**<br/><br/>I have results. I should present the options clearly to the user."]
+    F["**6. Agent Final Answer:**<br/><br/>Here are the available flights from Austin to Zurich:<br/>[list]"]
+
+    O --> R2
+    R2 --> F
+end
+
+A --> O
+```
+Notice how reasoning determines when to call a tool and when to stop.
+
+
 # 2. AI Agent Core Components
 # 3. Reasoning Patterns
 # 4. Your First AI Agent Walkthrough
