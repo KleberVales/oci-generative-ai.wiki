@@ -170,6 +170,20 @@ flowchart LR
 
 ## 2.4 Loop (Orchestration) — Agent's Nervous System
 
+```mermaid
+flowchart TB
+    A[Loop Management<br/>Runs the Think–Act–Observe cycle.<br/>Knows when to continue, pause, or stop.]
+    B[Reasoning Strategy<br/>Applies Chain-of-Thought, ReAct,<br/>or other prompting frameworks to break goals into steps.]
+    C[Memory Management<br/>Short-term scratchpad for the current session;<br/>query stored history, documents, or KBs for longer-term context.]
+    D[Tool Routing<br/>Selects which tool to call,<br/>formats the call, handles errors,<br/>and feeds results back.]
+    E[State Machine<br/>Tracks where in the plan the agent is.<br/>Detects completion, loops, and failures.]
+    F[Safety & Guardrails<br/>Hard-coded policy rules that override<br/>model reasoning when needed.]
+
+    %% Layout: two rows, three columns
+    A --- B --- C
+    D --- E --- F
+```
+
 |**Loop Management** <br> Runs the Think-Act-Observe cycle.<br> Knows when to continue, pause, or <br>stop.|
 |---|
 
