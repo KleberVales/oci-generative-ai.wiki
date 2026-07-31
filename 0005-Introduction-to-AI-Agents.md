@@ -119,6 +119,27 @@ Deep dive into LLM, tools, Loop(Orchestration)
    - Maintains state across multi-turn interactions.
    - Continues looping until goal is achieved or stopped.
 
+## 2.2 LLM — Agent's Brain
+
+- What LLM does inside an Agent
+
+   - Understands user intent from natural language.
+   - Plans multi-step sequences to achieve the goal.
+   - Decides which tool to call and with what arguments.
+   - Interprets tool results and determines next action.
+   - Generates the final response to the user.
+
+- Capabilities, Cost, Latency Tradeoffs
+
+   - Model must reliably follow structured Instructions.
+   - Large context window is preferred.
+   - Strong reasoning capabilities help complex tasks.
+   - Each loop iteration = 1+ LLM API call.
+   - Two-tier pattern: cheap model for routing, capable model for reasoning.
+   - Newer reasoning models have built-in chain-of-thought training via training, which can improve agent reasoning.
+
+The LLM is the reasoning core — but selecting the right one is more nuanced than picking the highest benchmark score.
+
 
 # 3. Reasoning Patterns
 # 4. Your First AI Agent Walkthrough
