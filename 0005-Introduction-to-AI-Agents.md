@@ -48,6 +48,12 @@ flowchart LR
     D -.-> E
 ```
 
+- Termination condition
+
+   - The agent decides it has enough information to give a final answer, or
+   - A maximum number of iterations is reached (a safety limit).
+   - Error or timeout triggers fallback
+
 # 2. AI Agent Core Components
 # 3. Reasoning Patterns
 # 4. Your First AI Agent Walkthrough
