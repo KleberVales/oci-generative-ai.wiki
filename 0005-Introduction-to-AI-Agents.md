@@ -20,13 +20,33 @@ AI Agent(LLM-Based) = LLM + Tools + Loop
 
 - LLM vs. (LLM-Based) Agent
 
-|Capability |LLM (alone)|LLM-Based Agent|
-|-|-|-|
-|State|Stateless — no memory between calls unless history is manually passed|Maintains state across multiple LLM calls|
-|Action|Cannot take real-world actions|Can call tools to gather info or act|
-|Self-correction|Cannot verify its own answers|Observes results and self-corrects|
-|Completion|Generates text and stops|Decides when it's done or when to ask for help|
+| Capability | Standalone LLM | AI Agent (LLM-based) |
+|------------|----------------|----------------------|
+| **Knowledge Access** | Training data + provided context (prompt); no built-in live access | Training + live tools (dynamic) |
+| **Actions** | Generate text | Search, compute, call APIs, write code |
+| **Memory** | None between calls | Working + persistent memory |
+| **Planning** | Single-pass response | Multi-step planning & iteration |
+| **Self-Correction** | Can do internal consistency checks; ext. verification requires tools or retrieval | Observes results, retries on error |
+| **State** | no built-in persistent state (state is app-managed) | Maintains context across steps |
 
+## 1.3 The Agent Execution Loop
+
+```mermaid
+flowchart LR
+
+    A["**PERCEIVE**<br/>Receive input or observation"]
+    B["**REASON**<br/>Selects next step"]
+    C["**ACT**<br/>Call tool or respond to user"]
+    D["**OBSERVE**<br/>Receive tool result or feedback"]
+
+    A --> B
+    B --> C
+    C --> D
+    D --> A
+
+    E["Loop continues until goal achieved or max iterations reached"]
+    D -.-> E
+```
 
 # 2. AI Agent Core Components
 # 3. Reasoning Patterns
