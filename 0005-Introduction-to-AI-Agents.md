@@ -54,6 +54,12 @@ flowchart LR
    - A maximum number of iterations is reached (a safety limit).
    - Error or timeout triggers fallback
 
+- What can go wrong
+
+   - Infinite loops (agent never decides it’s done)
+   - Hallucinated tool calls (calling tools that don’t exist)
+   - Cost explosion (too many LLM API calls)
+
 # 2. AI Agent Core Components
 # 3. Reasoning Patterns
 # 4. Your First AI Agent Walkthrough
