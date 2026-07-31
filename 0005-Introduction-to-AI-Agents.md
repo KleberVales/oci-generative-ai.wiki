@@ -165,8 +165,8 @@ flowchart LR
    - It emits a structured tool-call request, and your application validates and executes it.
    - MCP provides a standardized way to connect LLMs with the context they need, including resources, prompts, and tools.
 
-**Tools transform a language model from a text generator into an actor – capable of reading information and executing actions.**
-
+|**Tools transform a language model from a text generator into an actor – capable of reading information and executing actions.**|
+|----------|
 
 # 3. Reasoning Patterns
 # 4. Your First AI Agent Walkthrough
