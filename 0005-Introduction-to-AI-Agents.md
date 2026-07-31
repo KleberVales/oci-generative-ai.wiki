@@ -168,6 +168,41 @@ flowchart LR
 |**Tools transform a language model from a text generator into an actor – capable of reading information and executing actions.**|
 |----------|
 
+## 2.4 Loop (Orchestration) — Agent's Nervous System
+
+```mermaid
+
+flowchart TB
+    subgraph Row1[" "]
+        direction LR
+        A["**Loop Management**<br/><br/>Runs the Think–Act–Observe cycle.<br/>Knows when to continue, pause, or stop."]
+        B["**Reasoning Strategy**<br/><br/>Applies Chain-of-Thought, ReAct, or<br/>other prompting frameworks to<br/>break goals into steps."]
+        C["**Memory Management**<br/><br/>Short-term scratchpad for the<br/>current session; query stored<br/>history, documents, or KBs for<br/>longer-term context."]
+    end
+
+    subgraph Row2[" "]
+        direction LR
+        D["**Tool Routing**<br/><br/>Selects which tool to call, formats<br/>the call, handles errors, and feeds<br/>results back."]
+        E["**State Machine**<br/><br/>Tracks where in the plan the agent<br/>is. Detects completion, loops, and<br/>failures."]
+        F["**Safety & Guardrails**<br/><br/>Hard-coded policy rules that<br/>override model reasoning when<br/>needed."]
+    end
+
+    Row1 ~~~ Row2
+
+    style A fill:#e8ebee,stroke:#8a97a3,color:#2b3540
+    style B fill:#e3ede1,stroke:#7ea377,color:#2b3d24
+    style C fill:#f6ded9,stroke:#c98d78,color:#5c2a1c
+    style D fill:#e8ebee,stroke:#8a97a3,color:#2b3540
+    style E fill:#e3ede1,stroke:#7ea377,color:#2b3d24
+    style F fill:#f6ded9,stroke:#c98d78,color:#5c2a1c
+    style Row1 fill:transparent,stroke:transparent
+    style Row2 fill:transparent,stroke:transparent
+
+```
+
+| The orchestration layer is the conductor of the entire agentic symphony — deciding when to reason, which tool to call, and how results inform the next step. |
+|----|
+
 # 3. Reasoning Patterns
 # 4. Your First AI Agent Walkthrough
 # 5. Safety and Guardrails
