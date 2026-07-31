@@ -188,5 +188,22 @@ flowchart TB
 |----|
 
 # 3. Reasoning Patterns
+
+How agents reason, plan, and decide what to do next – including ReAct, Chain-of-Thought, and Tree-of-Thoughts.
+
+## 3.1 Major Reasoning Framework
+
+```mermaid
+flowchart TB
+    A[CoT (Chain-of-Thought)<br/>Breaks problems into a sequential chain of intermediate reasoning steps before arriving at a conclusion.<br/><b>Best for:</b> Math, logic, step-by-step analysis]
+    B[ReAct (Reasoning + Acting)<br/>Interleaves reasoning (Thought) with actions (Action) and observations.<br/>The agent uses intermediate reasoning to decide when and how to act.<br/><b>Best for:</b> Tool selection, multi-step tasks, external API calls]
+    C[ToT (Tree-of-Thoughts)<br/>Explores multiple reasoning branches simultaneously, like a search tree.<br/>Each 'thought' is evaluated before the agent decides which branch to pursue.<br/><b>Best for:</b> Creative tasks, strategic planning, exploration]
+
+    %% Layout: three boxes side by side
+    A --- B --- C
+```
+
+
+
 # 4. Your First AI Agent Walkthrough
 # 5. Safety and Guardrails
