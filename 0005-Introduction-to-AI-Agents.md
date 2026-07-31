@@ -170,9 +170,7 @@ flowchart LR
 
 ## 2.4 Loop (Orchestration) — Agent's Nervous System
 
-|**Loop Management**
-Runs the Think-Act-Observe cycle.
-Knows when to continue, pause, or stop.|
+|**Loop Management** <br> Runs the Think-Act-Observe cycle.<br> Knows when to continue, pause, or <br>stop.|
 |---|
 
 Reasoning Strategy
