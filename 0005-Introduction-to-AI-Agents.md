@@ -172,7 +172,7 @@ flowchart LR
 
 ```mermaid
 flowchart TB
-    A[<strong><hr>Loop Management</hr></strong><br/>Runs the Think–Act–Observe cycle.<br/>Knows when to continue, pause, or stop.]
+    A[<strong>Loop Management<hr></strong><br/>Runs the Think–Act–Observe cycle.<br/>Knows when to continue, pause, or stop.]
     B[Reasoning Strategy<br/>Applies Chain-of-Thought, ReAct,<br/>or other prompting frameworks to break goals into steps.]
     C[Memory Management<br/>Short-term scratchpad for the current session;<br/>query stored history, documents, or KBs for longer-term context.]
     D[Tool Routing<br/>Selects which tool to call,<br/>formats the call, handles errors,<br/>and feeds results back.]
