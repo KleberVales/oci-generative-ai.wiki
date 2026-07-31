@@ -252,7 +252,8 @@ flowchart LR
     A --> B --> C --> D
 ```
 
-**Step 1: Pick AI brain**
+|**Step 1: Pick AI brain**|
+|---|
 
 <img width="885" height="235" alt="Captura de tela 2026-07-31 193102" src="https://github.com/user-attachments/assets/2b956ded-6ceb-4db9-bef7-34a50e2a8c36" />
 
