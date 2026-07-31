@@ -140,6 +140,23 @@ Deep dive into LLM, tools, Loop(Orchestration)
 
 The LLM is the reasoning core — but selecting the right one is more nuanced than picking the highest benchmark score.
 
+## 2.3 Tools - Agents Hands
+
+flowchart LR
+    A["**1. Agent Defines Tools**<br/>JSON schemas"]
+    B["**2. Agent Sends Tools to LLM**<br/>Tools + user query"]
+    C["**3. LLM Decides**<br/>Text or tool call"]
+    D["**4. Agent Executes Tool**<br/>Your code runs it"]
+    E["**5. Agent Returns Results to LLM**<br/>Back to LLM"]
+
+    A --> B --> C --> D --> E
+
+    style A fill:#6b6459,stroke:#6b6459,color:#fff
+    style B fill:#a9790b,stroke:#a9790b,color:#fff
+    style C fill:#6f8a90,stroke:#6f8a90,color:#fff
+    style D fill:#8b3a2b,stroke:#8b3a2b,color:#fff
+    style E fill:#5c7a52,stroke:#5c7a52,color:#fff
+
 
 # 3. Reasoning Patterns
 # 4. Your First AI Agent Walkthrough
