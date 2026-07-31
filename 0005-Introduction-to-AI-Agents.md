@@ -242,7 +242,27 @@ From theory to practice: LangChain quick start.
    - For production: LangChain/LangGraph gives you the most flexibility and ecosystem support.
    - Frameworks help when complexity grows.
 
+```mermaid
+flowchart LR
+    A["Step 1: Pick AI brain"]
+    B["Step 2: Define 4 tools"]
+    C["Step 3: create_agent"]
+    D["Step 4: Ask questions"]
 
+    A --> B --> C --> D
+```
+
+**Step 1: Pick AI brain**
+
+<img width="885" height="235" alt="Captura de tela 2026-07-31 193102" src="https://github.com/user-attachments/assets/2b956ded-6ceb-4db9-bef7-34a50e2a8c36" />
+
+```mermaid
+flowchart LR
+    A["init_chat_model('openai:gpt-4o-mini')"]
+    B["GPT-4o-mini\nYour agent's reasoning engine"]
+
+    A --> B
+```
 
 
 # 5. Safety and Guardrails
