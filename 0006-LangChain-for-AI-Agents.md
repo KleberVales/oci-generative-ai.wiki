@@ -439,6 +439,37 @@ The Three Assistant (LLM) Responses:
 |2nd|Tool call → divide(120, 3)|
 |3rd|Final answer → "15 multiplied by 8 is 120..."|
 
+## 5.11 Python prints the result
+
+LangChain returns the result object, and your code prints the final answer.
+
+```python
+result = agent.invoke({
+    "messages": [("user", question)]
+})
+
+print("🤖 Agent:", result)
+```
+
+>_ Terminal Output (with trace enabled):
+
+🧑 User: What is 15 multiplied by 8, then divided by 3?
+
+- - - - - - - - - - - - - - - - - - - - - - - - - - -- - 
+
+🤖 Agent thinks → calling: multiply({'a': 15, 'b': 8})\
+Tool result: 120
+
+🤖 Agent thinks → calling: divide({'a': 120, 'b': 3})\
+Tool result: 40.0
+
+🤖 Agent answer: 15 multiplied by 8 is 120, and dividing by 3 gives 40.
+
+- - - - - - - - - - - - - - - - - - - - - - - - - -- - - - - - - --
+- - - - - - - - -- - - - - - - - - - - - - - - - - - - - -- - - - -
+
+
+
 
 
 # 6. LangChain Agent under the hood - Part 2
