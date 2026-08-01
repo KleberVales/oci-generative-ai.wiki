@@ -43,6 +43,137 @@ An open standard that provides a universal interface for AI applications to conn
 
 
 # 3. Add MCP Server to your first Agent
+
+## 3.1 Before MCP: First Agent
+
+Everything lives in one file – tightly coupled
+
+<img width="1012" height="547" alt="Captura de tela 2026-08-01 144307" src="https://github.com/user-attachments/assets/fc4248d8-730c-49b2-85e3-5580a784f0a3" />
+
+## 3.2 After MCP: Two separate files (Client, Server)
+
+Tools live on a server — any AI app can discover and use them
+
+<img width="1220" height="522" alt="Captura de tela 2026-08-01 144501" src="https://github.com/user-attachments/assets/9c92de68-7262-4541-9ce1-7c36c8c6eef8" />
+
+## 3.3 MCP Server
+
+```python
+from mcp.server.fastmcp import FastMCP
+import math
+
+# Create the MCP server
+mcp = FastMCP("Math")
+
+# These are the SAME tools from first_agent.py but now exposed via MCP instead of @tool
+@mcp.tool()
+def add(a: float, b: float) -> float:
+    """Add two numbers together. Use for addition operations."""
+    return a + b
+
+@mcp.tool()
+def multiply(a: float, b: float) -> float:
+    """Multiply two numbers together. Use for multiplication operations."""
+    return a * b
+
+# Run the server
+# transport="stdio" means the server communicates via stdin/stdout — the agent launches it as a subprocess.
+if __name__ == "__main__":
+    mcp.run(transport="stdio")
+
+```
+
+## 3.4 Agent (MCP Client) connects to the MCP Server
+
+```python
+from langchain_mcp_adapters.client import MultiServerMCPClient
+from langchain.agents import create_agent
+
+async def main():
+    """
+    Main async function – MCP connections are async because they involve I/O (spawning processes, network calls).
+    """
+    # ____________________________________________
+    # Connect to the MCP Server
+    #
+    # Instead of defining tools locally, we point to an MCP server and let agent discover tools automatically.
+    # Get the absolute path to the MCP server script
+    current_dir = os.path.dirname(os.path.abspath(__file__))
+    server_path = os.path.join(current_dir, "mcp_math_server.py")
+
+    client = MultiServerMCPClient(
+        {
+            "math": {
+                # The MCP server to connect to
+                "command": "python",
+                "args": [server_path],
+                "transport": "stdio",  # Local process (stdin/stdout)
+            },
+        }
+    )
+```
+
+## 3.5 Agent (MCP Client) discovers (and call) tools from MCP Server
+
+```python
+# Discover Tools from the MCP Server
+#
+# This is where the magic happens!
+# The client connects to the server, performs the MCP
+# handshake, and auto-discovers all available tools.
+# Each MCP tool is converted into a LangChain tool.
+
+tools = await client.get_tools()
+
+print("=" * 55)
+print("🧰 MCP Agent – Tools discovered from MCP Server")
+print("=" * 55)
+print(f"\n🔍 Found {len(tools)} tools from MCP server:\n")
+for t in tools:
+    print(f"🛠️ {t.name}: {t.description[:60]}...")
+print()
+```
+
+# 🧠 MCP Agent — Tools Discovered from MCP Server
+
+==================================================
+🧰 MCP Agent – Tools discovered from MCP Server
+==================================================
+
+🗒️ Found 4 tools from MCP server:
+
+- 🔧 **add**: Add two numbers together. Use for addition operations...
+- 🔧 **multiply**: Multiply two numbers together. Use for multiplication operat...
+- 🔧 **divide**: Divide the first number by the second. Returns error if divi...
+- 🔧 **square_root**: Calculate the square root of a number...
+
+## 3.6 After MCP: Agent Architecture
+
+<img width="1211" height="691" alt="Captura de tela 2026-08-01 145242" src="https://github.com/user-attachments/assets/3e8dddfe-08b9-423d-a4c3-8e8f65ee5114" />
+
+## 3.7 After MCP: What Changed (Tool Execution)
+
+<img width="1131" height="580" alt="Captura de tela 2026-08-01 145348" src="https://github.com/user-attachments/assets/64afca12-fe3a-4e88-961a-d87062a2d10b" />
+
+## 3.8 What Your Agent App No Longer Needs To Do
+
+<img width="1332" height="606" alt="Captura de tela 2026-08-01 145447" src="https://github.com/user-attachments/assets/22cf5bba-0307-4f9e-b843-bf4cf87cf174" />
+
+## 3.9 From the LLM's Point of View
+
+<img width="1087" height="610" alt="Captura de tela 2026-08-01 145552" src="https://github.com/user-attachments/assets/6f93ed26-8b4b-4f52-b96d-8bd044eedc9d" />
+
+## 3.10 Why MCP makes your Agent better
+
+
+<img width="993" height="712" alt="Captura de tela 2026-08-01 145631" src="https://github.com/user-attachments/assets/1d23e091-bfca-444c-9835-ae5770cb0d4d" />
+
+## 3.11 When Does MCP Actually Help?
+
+<img width="1276" height="598" alt="Captura de tela 2026-08-01 145754" src="https://github.com/user-attachments/assets/3f0f7b49-9d0a-426b-aada-ac7400393392" />
+
+
+
 # 4. Demo: MCP server with LangChain Client and Codex
 # 5. Real-world MCP Walkthrough
 # 6. Demo: Real World MCP Server
