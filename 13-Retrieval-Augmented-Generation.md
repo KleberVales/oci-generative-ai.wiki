@@ -1,11 +1,11 @@
-# Introduction
+# 1. Introduction
 - Traditional language models (LLMs) generate responses based solely on their training data.
 - This data can become outdated, leading to less relevant answers.
 - Retrieval Augmented Generation (RAG) enhances LLMs by retrieving up-to-date information from external sources and combining it with the user query.
 
 ---
 
-# Benefits of RAG
+# 2. Benefits of RAG
 
 - Mitigates Biases & Errors: Standard LLMs may carry forward biases or inaccuracies from training data. RAG introduces diverse perspectives by pulling from multiple sources.
 - Overcomes Token Limits: Instead of feeding entire documents, RAG uses only the top *K* relevant chunks, making it efficient.
@@ -13,44 +13,44 @@
 
 ---
 
-# RAG Pipeline: Step-by-Step
+# 3. RAG Pipeline: Step-by-Step
 
-### Ingestion
+## 3.1 Ingestion
 
 - Loading Documents: Original text corpus is ingested into the system.
 - Chunking: Documents are broken into smaller, manageable pieces (chunks).
 - Embeddings: Each chunk is transformed into a mathematical representation (embedding) that captures semantic meaning.
 - Indexing: Embeddings are stored in a database index for efficient retrieval.
 
-### Retrieval
+## 3.2 Retrieval
 
 - User Query: Retrieval begins when a user inputs a question.
 - Search: The system searches indexed embeddings to find relevant chunks.
 - Top K Selection: The most relevant *K* chunks are selected as context for the query.
 
-### Generation
+## 3.3 Generation
 - Feeding Context: Selected chunks are passed to the generative model.
 - Response Creation: The model (often a transformer-based neural network) generates a coherent and contextually relevant answer using the retrieved information.
 
 ---
 
-# Key Takeaways
+# 4. Key Takeaways
 - RAG supplements generative models with **specific, external information** not present in training data.
 - It improves **accuracy, relevance, and efficiency** of responses.
 - Particularly effective in scenarios requiring **up-to-date knowledge** or **domain-specific context**.
 
 ---
 
-# Process Documents
+# 5. Process Documents
 
-### Introduction
+## 5.1 Introduction
 
 In the RAG pipeline, the **Ingestion phase** is the first step.  
 It involves loading documents, splitting them into smaller chunks, and preparing them for retrieval and generation.
 
 ---
 
-### Loading Documents
+## 5.2 Loading Documents
 
 - Documents can come from **various sources** and formats:
   - PDF, CSV, HTML, JSON, and many others.
@@ -61,7 +61,7 @@ It involves loading documents, splitting them into smaller chunks, and preparing
 
 ---
 
-### Splitting Documents into Chunks
+## 5.3 Splitting Documents into Chunks
 
 Splitting documents into smaller pieces (chunks) is essential for fitting into the LLM’s context window.
 
@@ -83,7 +83,7 @@ Splitting documents into smaller pieces (chunks) is essential for fitting into t
 
 ---
 
-### Example: Loading and Splitting a PDF
+## 5.4 Example: Loading and Splitting a PDF
 
 - Steps
 1. Use a PDF reader class to read the document.
@@ -92,7 +92,7 @@ Splitting documents into smaller pieces (chunks) is essential for fitting into t
    - Pass in `chunk_size` and `chunk_overlap` parameters.
 4. Call the `split_text` method on the text splitter to generate chunks.
 
-### Pseudocode
+## 5.5 Pseudocode
 
 - python
 
@@ -124,7 +124,7 @@ chunks = splitter.split_text(text)
 
 
 
-# Embed and Store Documents
+# 6. Embed and Store Documents
 
 ### Introduction
 After loading and splitting documents into chunks, the next step in the RAG pipeline is to **embed** these chunks and store them for retrieval.  
@@ -132,7 +132,7 @@ Embeddings allow machines to understand semantic similarity between words, sente
 
 ---
 
-### What Are Embeddings?
+## 6.1 What Are Embeddings?
 
 - Definition: Embeddings are numerical representations of text that capture semantic meaning.
 
@@ -151,7 +151,7 @@ Embeddings allow machines to understand semantic similarity between words, sente
 
 ---
 
-### Generating Embeddings
+## 6.2 Generating Embeddings
 
 - Embedding Models:
   - Oracle 23ai supports embedding models inside or outside the database.
@@ -164,7 +164,7 @@ Embeddings allow machines to understand semantic similarity between words, sente
 
 ---
 
-### Storing Embeddings
+## 6.3 Storing Embeddings
 
 - Oracle 23ai introduced a new data type: `VECTOR`.
 - Embeddings can be stored in a database column of type `VECTOR`.
@@ -174,7 +174,7 @@ Embeddings allow machines to understand semantic similarity between words, sente
 
 ---
 
-### Example Workflow: Embedding and Storing Chunks
+## 6.4 Example Workflow: Embedding and Storing Chunks
 
 - Steps
 1. Database Connection
@@ -194,7 +194,7 @@ Embeddings allow machines to understand semantic similarity between words, sente
    - Use `OracleVS` class and `from_documents` method.
    - Inputs: list of documents, embedding model, DB connection, table name, distance strategy.
 
-### Pseudocode
+## 6.5 Pseudocode
 
 python
 
@@ -244,7 +244,7 @@ vector_store = OracleVS.from_documents(
 
 ```
 
-# Retrieval and Generation
+# 6. Retrieval and Generation
 
 ### Introduction
 After ingestion and embedding, the next step in the RAG pipeline is **retrieval**.  
@@ -252,7 +252,7 @@ This phase ensures that relevant chunks are fetched from the database to provide
 
 ---
 
-### Retrieval Process
+## 6.1 Retrieval Process
 
 1. User Query Encoding
    - The query is encoded using the same embedding model used for chunks.
@@ -265,7 +265,7 @@ This phase ensures that relevant chunks are fetched from the database to provide
 
 ---
 
-### Similarity Measures
+## 6.2 Similarity Measures
 
 Vector search uses similarity measures to compare embeddings:
 
@@ -282,7 +282,7 @@ Vector search uses similarity measures to compare embeddings:
 
 ---
 
-### Indexing for Efficient Retrieval
+## 6.3 Indexing for Efficient Retrieval
 
 - As the number of chunks grows, searching becomes computationally expensive.
 - Indexes act like a table of contents for embeddings, enabling fast similarity searches.
@@ -291,7 +291,7 @@ Vector search uses similarity measures to compare embeddings:
   - Partitioning
   - Neighbor Graphs
 
-### Common Index Types
+## 6.4 Common Index Types
 - HNSW (Hierarchical Navigable Small-World Graph)
   - In-memory neighbor graph index.
   - Efficient for approximate similarity search.
@@ -301,7 +301,7 @@ Vector search uses similarity measures to compare embeddings:
 
 ---
 
-### Example Workflow: Retrieval Code
+## 6.5 Example Workflow: Retrieval Code
 
 - Steps
 1. Import Classes
@@ -323,7 +323,7 @@ Vector search uses similarity measures to compare embeddings:
    - Pass user query.
    - Get response with relevant context.
 
-### Pseudocode
+## 6.6 Pseudocode
 
 python
 
