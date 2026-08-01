@@ -408,6 +408,37 @@ def divide(a: float, b: float) -> float:
 
 **Tool (Agent)** result: 40.0
 
+## 5.9 LangChain returns Tool #2 result
+
+<img width="1440" height="717" alt="Captura de tela 2026-08-01 094714" src="https://github.com/user-attachments/assets/4a72ef09-fe93-4922-8493-722cee1f4296" />
+
+## 5.10 Model generates final answer
+
+No more tools needed — the model produces a natural-language response.
+
+```json
+{
+  "role": "assistant",
+  "content": "15 multiplied by 8 is 120, and 120 divided by 3 is 40."
+}
+```
+
+<img width="761" height="108" alt="Captura de tela 2026-08-01 094916" src="https://github.com/user-attachments/assets/b1593b1c-7b0f-4bd8-a9f8-4687bcde22ca" />
+
+**Exit Signal!**
+
+- No tool_calls present this time.
+- Content has actual text.
+- LangChain sees this and knows the loop is done — time to return the result.
+
+The Three Assistant (LLM) Responses:
+
+|   |    |
+|---|----|
+|1st|Tool call → multiply(15, 8)|
+|2nd|Tool call → divide(120, 3)|
+|3rd|Final answer → "15 multiplied by 8 is 120..."|
+
 
 
 # 6. LangChain Agent under the hood - Part 2
