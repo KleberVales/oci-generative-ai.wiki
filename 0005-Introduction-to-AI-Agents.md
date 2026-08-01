@@ -252,8 +252,7 @@ flowchart LR
     A --> B --> C --> D
 ```
 
-|**Step 1: Pick AI brain**|
-|---|
+### 4.1.1 Step 1: Pick AI brain
 
 <img width="885" height="235" alt="Captura de tela 2026-07-31 193102" src="https://github.com/user-attachments/assets/2b956ded-6ceb-4db9-bef7-34a50e2a8c36" />
 
@@ -265,6 +264,35 @@ flowchart LR
     A --> B
 ```
 
+### 4.1.2 Step 2: Define 4 tools
+
+<img width="1188" height="552" alt="Captura de tela 2026-08-01 063347" src="https://github.com/user-attachments/assets/410b4964-6bc1-4f4a-b5f6-76b6486a84a5" />
+
+#### 4.1.2.1 Python Essentials You'll Need
+
+A quick refresher on the Python features used in the agent code that follows.
+
+<img width="1300" height="535" alt="Captura de tela 2026-08-01 063618" src="https://github.com/user-attachments/assets/6dcb3e9d-1be8-44b6-aee6-4dd0050a2173" />
+
+#### 4.1.2.2 Anatomy of an Agent Tool
+
+<img width="837" height="222" alt="Captura de tela 2026-08-01 064052" src="https://github.com/user-attachments/assets/50520ddf-fba9-4046-8013-bff5fae62d01" />
+
+<img width="636" height="472" alt="Captura de tela 2026-08-01 064110" src="https://github.com/user-attachments/assets/242bca17-01b9-4141-8739-52e8ce5061f0" />
+
+
+| What the LLM sees: The framework converts your decorated function into a JSON schema — <br> {"name": "add", "description": "Add two numbers...", parameters": {"a": {"type": "number"}, "b": {"type": "number"}}|
+|----|
+
+#### 4.1.2.3 Step 2 — build the agent's toolbox
+
+Four math functions the AI can choose from when solving problems
+
+<img width="1130" height="351" alt="Captura de tela 2026-08-01 064528" src="https://github.com/user-attachments/assets/826d4e08-491a-42ae-971e-3e528ad32850" />
+
+**How does the AI know which tool to use?**
+
+<img width="1071" height="101" alt="Captura de tela 2026-08-01 064634" src="https://github.com/user-attachments/assets/19d50d7f-db27-4391-bf7b-bd90b8c6400f" />
 
 # 5. Safety and Guardrails
 
