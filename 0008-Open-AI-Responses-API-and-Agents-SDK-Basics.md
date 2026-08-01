@@ -66,9 +66,15 @@
 
 <img width="1383" height="710" alt="Captura de tela 2026-08-01 185005" src="https://github.com/user-attachments/assets/828e64f2-015a-4128-87f3-f5a12d536dc2" />
 
+--- 
+
 <img width="1093" height="786" alt="Captura de tela 2026-08-01 185030" src="https://github.com/user-attachments/assets/c2f895af-538c-4b87-bd33-af02e7e76ebf" />
 
+---
+
 <img width="1175" height="788" alt="Captura de tela 2026-08-01 185102" src="https://github.com/user-attachments/assets/d8738fed-41ee-4591-9354-76350da851e1" />
+
+---
 
 <img width="1512" height="867" alt="Captura de tela 2026-08-01 185215" src="https://github.com/user-attachments/assets/5aa82c80-f510-4a01-97fb-3a4924b1a50e" />
 
