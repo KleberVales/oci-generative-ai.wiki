@@ -324,7 +324,7 @@ flowchart TB
     U --> R1 --> A --> O --> R2 --> F
 ```
 
-## 4.3 Question: "15 × 8, then ÷ 3"
+## 4.3 Question 2: "15 × 8, then ÷ 3"
 
 The agent loops TWICE — multiply first, then divide the result
 
@@ -367,9 +367,60 @@ flowchart TB
 
 The agent must plan a strategy: area first, then square root of that result
 
+```mermaid
+flowchart TB
+
+    U["User: 'Rectangle: width 12, height 7.<br/>What is the area, and what is the square root of the area?'"]
+
+    subgraph L1["Loop 1"]
+        direction LR
+        R1["Reason:<br/>'Area = width × height.<br/>Multiply.'"]
+        A1["Act: multiply(12, 7)"]
+        O1["Observe:<br/>area = 84"]
+
+        R1 --> A1
+        A1 --> O1
+    end
+
+    subgraph L2["Loop 2"]
+        direction LR
+        R2["Reason:<br/>'Now find the square root of 84.'"]
+        A2["Act: square_root(84)"]
+        O2["Observe:<br/>≈ 9.165"]
+
+        R2 --> A2
+        A2 --> O2
+    end
+
+    F["Final:<br/>'Area = 84,<br/>square root of 84 ≈ 9.165'"]
+
+    U --> R1
+    O1 --> R2
+    O2 --> F
+```
+
 |<strong>Why this is remarkable</strong> <br><br> Nobody told the agent to multiply first, then take the square root.<br>It read the question, broke it into steps, picked the right tools, and passed each result<br> into the next step — all on its own.|
 |----|
 
 # 5. Safety and Guardrails
+
+Threat model and defense in depth
+
+## 5.1 Real-World Agent Attacks: These Already Happened
+
+Threat Model and Defense in Depth
+
+**Slack AI Data Exfiltration**\
+Aug 2024 | PromptArmor
+
+Prompt Injection
+
+What happened: Attacker posted hidden instructions in a public Slack channel. When any user\
+queried Slack AI, it pulled data from private channels (including API keys) and embedded it in a\
+phishing link — exfiltrating secrets the attacker never had access to.
+
+
+
+
 
 
