@@ -1,4 +1,4 @@
-# Definition:
+# 1. Definition:
 
 Dedicated AI Clusters are GPU-based compute environments used for fine-tuning and inference workloads.
 
@@ -18,11 +18,11 @@ Dedicated AI Clusters are GPU-based compute environments used for fine-tuning an
 
 ---
 
-# Cluster Unit Types
+# 2. Cluster Unit Types
 
 OCI Generative AI provides four dedicated AI cluster unit types, each tied to specific model families.
 
-### Large Cohere Dedicated
+## 2.1 Large Cohere Dedicated
 
 - Supports fine-tuning and hosting
 - Used only for Cohere Command R family
@@ -30,12 +30,12 @@ OCI Generative AI provides four dedicated AI cluster unit types, each tied to sp
   - Command R+
   - Command R (various versions)
 
-### Small Cohere Dedicated
+## 2.2 Small Cohere Dedicated
 
 - Supports fine-tuning and hosting for Cohere Command R family
 - Used for smaller Cohere models compared to the Large Cohere unit
 
-### Embed Cohere Dedicated
+## 2.3 Embed Cohere Dedicated
 
 - Used only for hosting Cohere embedding models
 - Fine-tuning is not supported (industry standard)
@@ -44,7 +44,7 @@ OCI Generative AI provides four dedicated AI cluster unit types, each tied to sp
   - Cohere Multilingual Embeddings
   - Lite versions
 
-### Large Meta Dedicated
+## 2.4 Large Meta Dedicated
 
 - Supports fine-tuning and hosting for Meta Llama models
 - Supported models:
@@ -53,7 +53,7 @@ OCI Generative AI provides four dedicated AI cluster unit types, each tied to sp
   - Llama 3.2 Vision (11B and 90B)
   - Llama 3.1 (405B)
 
-## Important Notes
+**Important Notes**
 
 - Each unit type corresponds to a specific family — you cannot mix models across unit types
 - Service limits for these units are zero by default
@@ -64,28 +64,28 @@ OCI Generative AI provides four dedicated AI cluster unit types, each tied to sp
   - `dedicated-unit-embed-cohere-count`
   - `dedicated-unit-large-meta-count`
 
-# Cluster Sizing Requirements
+# 3. Cluster Sizing Requirements
 
 Below is how many units each model type requires for fine-tuning and hosting.
 
-### Cohere Command R+ (08-2024)
+## 3.1 Cohere Command R+ (08-2024)
 - Fine-tuning: ❌ Not supported
 - Hosting: 2 × Large Cohere Dedicated units
 
-### Cohere Command R (08-2024)
+## 3.2 Cohere Command R (08-2024)
 - Fine-tuning: 8 × Small Cohere units
 - Hosting: 1 × Small Cohere unit
 
-### Meta Llama Models
+## 3.3 Meta Llama Models
 - Llama 3.3, 3.1 (70B), 3.2 Vision, 3.1 (405B)
 - Fine-tuning: 4 × Large Meta units
 - Hosting: 1 × Large Meta unit
 
-## Cohere Embedding Models
+## 3.4 Cohere Embedding Models
 - Fine-tuning: ❌ Not supported
 - Hosting: 1 × Embed Cohere unit
 
-# Sizing Example
+# 4. Sizing Example
 
 Goal:
 Fine-tune and host a Cohere Command R (08-2024) custom model.
@@ -102,11 +102,11 @@ dedicated-unit-small-cohere-count = 9
 
 ```
 
-# Pricing Model
+# 5. Pricing Model
 
 OCI charges based on **unit-hour consumption**.
 
-### Commitment Rules
+## 5.1 Commitment Rules
 - Fine-tuning cluster:
   - Minimum charge: 1 hour
   - Billed per hour of actual fine-tuning time
@@ -115,14 +115,14 @@ OCI charges based on **unit-hour consumption**.
   - Must run for the entire month
   - 1 month = 744 hours
 
-# Pricing Example
+## 5.2 Pricing Example
 
 - Scenario:
 Bob wants to:\
 Fine-tune a Cohere Command R (08-2024) model\
 Host the fine-tuned model for the entire month
 
-### Fine-tuning Calculations
+## 5.2.1 Fine-tuning Calculations
 - Requires: 8 Small Cohere units
 - Duration: 5 hours
 - Frequency: Once per week (4 times per month)
@@ -135,7 +135,7 @@ Fine-tuning usage = 8 units × 5 hours × 4 weeks
 ```
 
 
-### Hosting Calculations
+## 5.2.2 Hosting Calculations
 - Requires: 1 Small Cohere unit
 - Duration: Entire month (744 hours)
 
@@ -147,7 +147,7 @@ Hosting usage = 1 unit × 744 hours
 ```
 
 
-### Total Monthly Unit Usage
+## 5.2.3 Total Monthly Unit Usage
 
 ```yaml
 
@@ -156,7 +156,7 @@ Hosting usage = 1 unit × 744 hours
 ```
 
 
-## Cost Calculation
+## 5.3 Cost Calculation
 - Assuming:
 Small Cohere Dedicated unit price: $6.50 per unit-hour
 
