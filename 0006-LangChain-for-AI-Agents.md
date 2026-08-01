@@ -310,7 +310,7 @@ LangChain extracts three pieces of info:
 
 <img width="623" height="322" alt="Captura de tela 2026-08-01 092333" src="https://github.com/user-attachments/assets/4807e430-2d52-4203-8994-01c45869bd4f" />
 
-## 5.5 LangChain maps Tool name to real Python function reference
+### 5.4.1 LangChain maps Tool name to real Python function reference
 
 Internally, LangChain maintains a registry of tools like this:
 
@@ -340,7 +340,7 @@ return a * b
 ```
 <img width="342" height="398" alt="Captura de tela 2026-08-01 092708" src="https://github.com/user-attachments/assets/3e89dddd-203b-4b67-9a71-6a71800a5344" />
 
-## 5.6 LangChain executes the Python Function (Multiply)
+## 5.5 LangChain executes the Python Function (Multiply)
 
 Real code runs on your machine — this is where reasoning becomes action.
 
@@ -364,6 +364,20 @@ In Real Systems, Tools Can Do Much More:
 def lookup_order(order_id):
     return database.query(...)
 ```
+
+## 5.6 LangChain sends the Tool#1 result back
+
+What this tells the Model
+
+- You asked for multiply(15, 8).
+- I ran it.
+- The result is 120.
+- Now continue reasoning.
+
+The full conversation history is re-sent every time - LLMs are stateless!
+
+<img width="892" height="767" alt="Captura de tela 2026-08-01 093503" src="https://github.com/user-attachments/assets/ed5e2038-d03e-48de-b82c-b41d8ead2fed" />
+
 
 
 # 6. LangChain Agent under the hood - Part 2
