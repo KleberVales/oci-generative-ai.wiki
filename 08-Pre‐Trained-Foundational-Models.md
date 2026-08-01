@@ -10,7 +10,9 @@ The **OCI Generative AI Service** offers **pre-trained chat models** that allow 
 
 These models interpret **tokens** (not words or characters) and generate natural, context-aware responses.
 
-# Chat Models
+# 2. Pre‐Trained Foundational Models examples
+
+## 2.1 Chat Models
 
 - Built for **conversation**, **instruction following**, and **context retention**.  
 - Support **multi-turn chat** — they remember previous prompts and responses.
@@ -22,7 +24,7 @@ These models interpret **tokens** (not words or characters) and generate natural
 | **Command-R+** | Cohere | 128K | More powerful model, supports longer contexts and larger workloads. |
 | **Llama 3-70B Instruct** | Meta | Varies | Advanced instruction-tuned model for complex prompts. |
 
-## **Command-R-Plus**
+### 2.1.1 Command-R-Plus
 - High-performance, instruction-following **conversational model**  
 - **Prompt limit:** 128,000 tokens  
 - **Response limit:** 4,000 tokens  
@@ -33,7 +35,7 @@ These models interpret **tokens** (not words or characters) and generate natural
   - General-purpose chat  
 - **Note:** More powerful but **higher cost**
 
-## **Command-R-16k**
+### 2.1.2 Command-R-16k
 - Smaller, faster, and **more cost-effective** version of Command-R-Plus  
 - **Prompt limit:** 16,000 tokens  
 - **Response limit:** 4,000 tokens  
@@ -41,7 +43,7 @@ These models interpret **tokens** (not words or characters) and generate natural
   - Speed-sensitive tasks  
   - Lower-cost chat applications  
 
-## **Llama 3.1 (Meta)**
+### 2.1.3 Llama 3.1 (Meta)
 - Available in **two sizes:**
   - **70B parameters**
   - **400B parameters** (largest publicly available model)  
@@ -50,7 +52,7 @@ These models interpret **tokens** (not words or characters) and generate natural
 - **Best for:**  
   - **Complex enterprise-level applications**
 
-# Embedding Models
+## 2.2 Embedding Models
 
 **Definition:**  
 Embeddings convert text into **numerical vector representations** that capture **semantic meaning**.
@@ -63,7 +65,7 @@ Embeddings convert text into **numerical vector representations** that capture *
 
 This page summarizes the concepts and embedding models presented in the OCI Generative AI lesson. It is designed to help with certification preparation and practical understanding.
 
-## 1. What Are Embeddings?
+### 2.2.1 What Are Embeddings?
 
 - **Embeddings are numerical vector representations of text**
 - Text can be:
@@ -74,7 +76,7 @@ This page summarizes the concepts and embedding models presented in the OCI Gene
   - An entire document
 - **Embeddings enable computers to understand relationships between pieces of text through numbers**
 
-## 2. How Encoders Create Embeddings
+### 2.2.2 How Encoders Create Embeddings
 
 Encoders in LLM architectures:
 - Receive text tokens
@@ -84,14 +86,14 @@ Encoders in LLM architectures:
   - A vector for the entire sentence
 - This is foundational for sequence-to-sequence (seq2seq) tasks such as translation
 
-## 3. Embeddings in Translation (Encoder–Decoder Overview)
+### 2.2.3 Embeddings in Translation (Encoder–Decoder Overview)
 
 **Example:** Translating English → Hebrew
 - The encoder transforms English tokens into embeddings
 - The decoder receives the embeddings and generates translated text token by token
 - Embeddings serve as the internal "language" that models use to understand relationships and meaning
 
-## 4. Word Embeddings and Semantic Properties
+### 2.2.4 Word Embeddings and Semantic Properties
 
 - Word embeddings capture properties of words
 - **Example:** Mapping words like kitten, cat, puppy, dog, lion, elephant using attributes such as:
@@ -100,7 +102,7 @@ Encoders in LLM architectures:
 - Actual embeddings use many dimensions, not just two
 - A word like "puppy" may map to dozens or hundreds of numeric values (vector dimensions)
 
-## 5. Numerical Similarity
+### 2.2.5 Numerical Similarity
 
 Because embeddings are numeric vectors, we can measure similarity using:
 - **Cosine Similarity**
@@ -115,7 +117,7 @@ The dot product between two vectors measures a combination of direction and magn
 - Numerically similar embeddings are semantically similar
 - This allows grouping text by meaning, not by exact matching
 
-## 6. Clustering Example
+### 2.2.6 Clustering Example
 
 Embeddings naturally form clusters such as:
 - Animals
@@ -126,7 +128,7 @@ Embeddings naturally form clusters such as:
 - "Puppy" is closer numerically to "dog" than to "New York" or "strawberry"
 - If a new word like tiger appears, its embedding will land near the animal cluster, especially near cats
 
-## 7. Sentence Embeddings
+### 2.2.7 Sentence Embeddings
 
 - Sentence embeddings map entire sentences into vectors
 - **Similar sentences → similar vectors**
@@ -141,7 +143,7 @@ Embeddings let us compare:
 - Sentences ↔ paragraphs
 - Any text ↔ any text
 
-## 8. Why Are Embeddings Useful?
+### 2.2.8 Why Are Embeddings Useful?
 
 **Main use cases:**
 - Translation (seq2seq)
@@ -150,7 +152,7 @@ Embeddings let us compare:
 - Text clustering
 - **Retrieval-Augmented Generation (RAG)** — the most important
 
-## 9. Embeddings in RAG (Retrieval-Augmented Generation)
+### 2.2.9 Embeddings in RAG (Retrieval-Augmented Generation)
 
 **RAG solves a major LLM limitation:**
 - LLMs cannot access private organizational data by default
@@ -168,21 +170,21 @@ Embeddings let us compare:
 
 **Good embeddings = good retrieval = good RAG performance**
 
-## 10. Embedding Models Available in OCI Generative AI
+### 2.2.10 Embedding Models Available in OCI Generative AI
 
 OCI uses Cohere embedding models.
 
-### cohere.embed-english
+#### cohere.embed-english
 - Converts English text into embeddings
 - 1,024-dimensional vectors
 - Supports up to 512 tokens per input
 
-### cohere.embed-english-lite
+#### cohere.embed-english-lite
 - Smaller, faster English model
 - 384-dimensional vectors
 - Still supports 512 tokens per input
 
-### cohere.embed-multilingual
+#### cohere.embed-multilingual
 - Supports 100+ languages
 - **Use cases:**
   - Semantic search
@@ -192,7 +194,7 @@ OCI uses Cohere embedding models.
 - 1,024-dimensional vectors
 - Max 512 tokens
 
-## 11. Next-Generation Model: Cohere Embed v3
+### 2.2.11 Next-Generation Model: Cohere Embed v3
 
 **Key improvements:**
 - Better quality scoring
@@ -206,13 +208,13 @@ OCI uses Cohere embedding models.
 - v3-lite: 384-dim vectors (smaller/faster variant)
 - Max input per embedding: 512 tokens
 
-## 12. Previous-Generation Models
+### 2.2.12 Previous-Generation Models
 
 - OCI also still supports older Cohere models
 - 1,024-dimensional embeddings
 - 512-token limit per input
 
-## 13. Input Size Limits
+### 2.2.13 Input Size Limits
 
 When using the Embeddings API in OCI:
 - **Max 96 inputs per request**
@@ -224,9 +226,9 @@ When using the Embeddings API in OCI:
 
 ---
 
-# Foundation Models
+# 3. Foundation Models
 
-### hierarchy
+## 3.1 hierarchy
 
 ```text
 
@@ -248,7 +250,7 @@ Foundation Models
 
 ```
 
-### Tokens Explained
+## 3.2 Tokens Explained
 
 - Tokens are the smallest units LLMs understand.  
 - A token can be:
@@ -269,7 +271,7 @@ After tokenization → 15 tokens, 10 words
 
 ---
 
-### Adjustable Parameters
+## 3.3 Adjustable Parameters
 
 You can customize model behavior by tuning several parameters:
 
@@ -285,7 +287,7 @@ Example:
 - Result → Output changes tone accordingly  
 
 ---
-### Inference
+## 3.4 Inference
 
 - Temperature
 
