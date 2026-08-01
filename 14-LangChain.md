@@ -1,8 +1,8 @@
-# LangChain Integration
+# 1. LangChain Integration
 
 LangChain is a framework for building applications powered by language models. It provides modular components that can be easily combined or swapped.
 
-### Key LangChain Components
+## 1.1 Key LangChain Components
 
 LangChain offers several building blocks:
 
@@ -17,7 +17,7 @@ LangChain offers several building blocks:
 
 Components are interchangeable, meaning you can swap one model or vector store for another with minimal changes.
 
-### LLMs vs Chat Models in LangChain
+## 1.2 LLMs vs Chat Models in LangChain
 
 - LLMs
    - Accept a string prompt
@@ -29,26 +29,26 @@ Components are interchangeable, meaning you can swap one model or vector store f
    - Return an AI message
    - Tuned for conversational interactions
 
-# Prompts in LangChain
+# 2. Prompts in LangChain
 
 Prompts provide context, instructions, or runtime variables to the model.
 
 Two types of prompt classes exist:
 
-### PromptTemplate
+## 2.1 PromptTemplate
 
 - Built from formatted Python strings
 - Combines fixed text + runtime variables
 - Works with both LLMs and chat models
 - **Example use cases:** instructions, task templates, custom generation patterns
 
-### ChatPromptTemplate
+## 2.2 ChatPromptTemplate
 
 - A list of chat messages (system, human, AI)
 - Designed for chat models
 - Supports more complex interactions
 
-# Chains
+# 3. Chains
 
 Chains connect multiple steps together:
 
@@ -59,18 +59,18 @@ Chains connect multiple steps together:
 
 There are two ways to create chains:
 
-### LCEL (LangChain Expression Language)
+## 3.1 LCEL (LangChain Expression Language)
 
 - Declarative
 - Preferred way
 - Clean and modular syntax
 
-### Python Chain Classes (e.g., LLMChain)
+## 3.2 Python Chain Classes (e.g., LLMChain)
 
 - Object-oriented usage
 - More customizable
 
-# How Prompts, Models, and Chains Work Together
+# 4. How Prompts, Models, and Chains Work Together
 
 Typical flow in an LLM application:
 
@@ -82,7 +82,7 @@ Typical flow in an LLM application:
 
 Chains allow connecting all these steps into one pipeline.
 
-# Memory in LangChain
+# 5. Memory in LangChain
 
 Memory is used to maintain conversation history.
 
@@ -97,7 +97,7 @@ Memory is used to maintain conversation history.
    - Entity memory (extracts names, facts, etc.)
    - Custom memory implementations
 
-# Oracle 23ai as a Vector Store
+# 6. Oracle 23ai as a Vector Store
 
 LangChain integrates with Oracle 23ai Vector Store.
 
@@ -106,17 +106,17 @@ LangChain integrates with Oracle 23ai Vector Store.
    - Perform semantic search
    - Use LangChain Python classes to manage and query vectors
 
-# Using OCI Generative AI with Oracle 23ai
+# 7. Using OCI Generative AI with Oracle 23ai
 
 OCI Generative AI supports Oracle 23ai in several ways:
 
-### Generating Embeddings Outside the Database
+## 7.1 Generating Embeddings Outside the Database
 - Use OCI Generative AI service
 - Access via:
   - DB Utils
   - REST APIs
 
-### SELECT AI in Oracle 23ai
+## 7.2 SELECT AI in Oracle 23ai
 
 Uses OCI Generative AI to:
 - Generate SQL queries from natural language
@@ -126,7 +126,7 @@ Uses OCI Generative AI to:
 "Show me all customers who purchased more than 10 items last month."
 The database uses AI to generate and execute the SQL.
 
-### LangChain + OCI Generative AI + Oracle 23ai
+## 7.3 LangChain + OCI Generative AI + Oracle 23ai
 
 You can build applications using:
 - OCI Generative AI (LLMs, embeddings)
