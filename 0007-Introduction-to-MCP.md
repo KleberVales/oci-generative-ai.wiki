@@ -133,7 +133,7 @@ for t in tools:
     print(f"🛠️ {t.name}: {t.description[:60]}...")
 print()
 ```
-
+```markdown
 # 🧠 MCP Agent — Tools Discovered from MCP Server
 
 ==================================================
@@ -146,6 +146,7 @@ print()
 - 🔧 **multiply**: Multiply two numbers together. Use for multiplication operat...
 - 🔧 **divide**: Divide the first number by the second. Returns error if divi...
 - 🔧 **square_root**: Calculate the square root of a number...
+```
 
 ## 3.6 After MCP: Agent Architecture
 
