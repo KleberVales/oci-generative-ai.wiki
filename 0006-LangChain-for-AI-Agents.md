@@ -58,6 +58,46 @@ The "Chain" in LangChain. Pipe data through a sequence of steps.
 
 # 2. Demo: LangChain Building Blocks
 # 3. Building your first agent using LangChain
+
+How agents reason, plan, and decide what to do next including patterns like ReAct and multi-step reasoning.
+
+## 3.1 What makes an AI Agent?
+
+<img width="1368" height="480" alt="Captura de tela 2026-08-01 081452" src="https://github.com/user-attachments/assets/0fb31b4a-0917-4653-8fb3-7d00970028e5" />
+
+## 3.2 Tools — Giving LLMs Superpowers
+
+Tools are functions that an LLM can call during its reasoning process. They extend the model beyond text generation into real-world actions.
+
+**Web Search**\
+Look up real-time information online
+
+**Database Query**\
+Read/write data in SQL or NoSQL
+
+**Code Execution**\
+Run Python code for calculations
+
+**Custom APIs**\
+Call any external service or endpoint
+
+### 3.2.1 Anatomy an agent tool
+
+<img width="796" height="211" alt="Captura de tela 2026-08-01 081739" src="https://github.com/user-attachments/assets/0f16f9c0-e5d0-4c5f-87b0-41b811bfb5c9" />
+
+--> **@tool Decorator** — registers this function as a tool the agent can discover and call.
+
+--> **a: float Type hints** — tells the LLM what data types to pass (auto-generates JSON schema).
+
+--> **-> float Return type** — tells the agent what kind of data the tool sends back.
+
+--> **'''''...''''' Docstring** — the LLM reads this to decide when to use this tool.\
+Clear description = accurate tool selection.
+
+|What the LLM sees: The framework converts your decorated function into a JSON schema — <br><br>{"name": "add", "description": "Add two numbers...", "parameters": {"a": {"type": "number"}, "b": {"type": "number"}}|
+|---|
+
+
 # 4. Demo: Building your first AI Agent
 # 5. LangChain Agent under the hood - Part 1
 # 6. LangChain Agent under the hood - Part 2
