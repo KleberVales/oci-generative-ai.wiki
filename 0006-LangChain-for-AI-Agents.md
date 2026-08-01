@@ -470,8 +470,16 @@ Tool result: 40.0
 - - - - - - - - -- - - - - - - - - - - - - - - - - - - - -- - - - -
 ```
 
+**What LangChain hides from you**
+
+agent.invoke() is one line — but there is a LOT of machinery behind it.
 
 
+<img width="1465" height="613" alt="Captura de tela 2026-08-01 100523" src="https://github.com/user-attachments/assets/c415961c-43d4-4e91-bac2-defa371a1d38" />
+
+<img width="1050" height="688" alt="Captura de tela 2026-08-01 100559" src="https://github.com/user-attachments/assets/1da122ff-ebea-4772-9a42-3ffd57a02e43" />
+
+<img width="850" height="747" alt="Captura de tela 2026-08-01 100639" src="https://github.com/user-attachments/assets/53f2cdd6-958c-4a2a-90ed-274667f459d7" />
 
 
 # 6. LangChain Agent under the hood - Part 2
