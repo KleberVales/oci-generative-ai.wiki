@@ -80,6 +80,50 @@
 
 
 # 7. Multi Agent System with Handoffs
+
+## 7.1 Multi-Agent Systems
+
+<img width="1502" height="647" alt="Captura de tela 2026-08-01 185630" src="https://github.com/user-attachments/assets/02444437-5c41-42d2-b099-74da6813fa04" />
+
+## 7.2 Building a Multi-Agent System with Handoffs
+
+<img width="1400" height="667" alt="Captura de tela 2026-08-01 185750" src="https://github.com/user-attachments/assets/8cebd384-794e-481b-947a-67f62ca8b76c" />
+
+<img width="1457" height="793" alt="Captura de tela 2026-08-01 190943" src="https://github.com/user-attachments/assets/b402b230-a508-4ce1-9c51-6bf9c13038a1" />
+
+
 # 8. Guardrails and Safety
+
+## 7.3 Guardrails — Keeping Agents Safe
+
+<img width="1477" height="650" alt="Captura de tela 2026-08-01 191114" src="https://github.com/user-attachments/assets/cb982083-74f2-4585-b2c7-7c55571a9025" />
+
+## 7.4 Guardrail Code Example
+
+<img width="1236" height="702" alt="Captura de tela 2026-08-01 191224" src="https://github.com/user-attachments/assets/97eaab7f-d1ea-4662-b6a7-965998f68991" />
+
+## 7.5 Tracing — See What Your Agent Did
+
+<img width="1422" height="693" alt="Captura de tela 2026-08-01 191353" src="https://github.com/user-attachments/assets/24a76db4-f859-4c15-ad57-b9993c9c8f85" />
+
 # 9. Putting it All Together
+
+<img width="1456" height="660" alt="Captura de tela 2026-08-01 191553" src="https://github.com/user-attachments/assets/4b84b93d-487b-4636-b230-434ce576e89f" />
+
+---
+
+<img width="1420" height="700" alt="Captura de tela 2026-08-01 191617" src="https://github.com/user-attachments/assets/19ad4f7f-9aa5-46e2-ac54-fe01aba7c98b" />
+
+## 9.1 Q: where is my order ORD-001?
+
+<img width="1422" height="682" alt="Captura de tela 2026-08-01 191741" src="https://github.com/user-attachments/assets/80d2bc24-e784-4e53-b969-b1b3be8cc2b3" />
+
+---
+
+
+<img width="1330" height="647" alt="Captura de tela 2026-08-01 191851" src="https://github.com/user-attachments/assets/59975fd3-11d9-47c7-99c8-7dbb8a1719c0" />
+
+
 # 10. Demo: Customer Support Agent
+
+
