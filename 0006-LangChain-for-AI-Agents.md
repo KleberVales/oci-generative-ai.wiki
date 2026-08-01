@@ -378,6 +378,10 @@ The full conversation history is re-sent every time - LLMs are stateless!
 
 <img width="892" height="767" alt="Captura de tela 2026-08-01 093503" src="https://github.com/user-attachments/assets/ed5e2038-d03e-48de-b82c-b41d8ead2fed" />
 
+
+
+# 6. LangChain Agent under the hood - Part 2
+
 ## 5.7 Model reasons and requests Tool #2
 
 The model sees result = 120 and knows it still needs to divide by 3.
@@ -481,8 +485,6 @@ agent.invoke() is one line — but there is a LOT of machinery behind it.
 
 <img width="850" height="747" alt="Captura de tela 2026-08-01 100639" src="https://github.com/user-attachments/assets/53f2cdd6-958c-4a2a-90ed-274667f459d7" />
 
-
-# 6. LangChain Agent under the hood - Part 2
 
 
 
