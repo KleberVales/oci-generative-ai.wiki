@@ -419,6 +419,15 @@ What happened: Attacker posted hidden instructions in a public Slack channel. Wh
 queried Slack AI, it pulled data from private channels (including API keys) and embedded it in a\
 phishing link — exfiltrating secrets the attacker never had access to.
 
+**ChatGPT Memory "spAlware"**\
+Sep 2024 | Johann Rehberger
+
+Memory Poisoning
+
+What happened: Malicious instructions were injected into ChatGPT's persistent long-term memory\
+via a crafted document. Once planted, the poisoned memory persisted across all future sessions —\
+silently exfiltrating data to an external server.
+
 
 
 
