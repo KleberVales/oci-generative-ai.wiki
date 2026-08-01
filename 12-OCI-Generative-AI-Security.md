@@ -1,6 +1,6 @@
 This lesson explains how OCI ensures security, data privacy, and isolation for Generative AI workloads. The architecture combines dedicated GPU clusters, network isolation, and OCI security services.
 
-# Security as a Core Design Principle
+# 1. Security as a Core Design Principle
 
 OCI Generative AI is built with security and privacy as foundational design pillars. The platform ensures that:
 
@@ -8,33 +8,33 @@ OCI Generative AI is built with security and privacy as foundational design pill
 - Models and data are never shared across customers
 - Access to models is tightly controlled using OCI's identity and security services
 
-# Dedicated AI Clusters
+# 2. Dedicated AI Clusters
 
 OCI provides dedicated GPU clusters for each customer.
 
-### GPU Isolation
+## 2.1 GPU Isolation
 - GPUs assigned to a customer are not shared with others
 - Ensures isolation of:
   - Base models
   - Fine-tuned models
   - Customer data
 
-### Dedicated RDMA Network
+## 2.2 Dedicated RDMA Network
 - Each customer's GPU pool operates in a dedicated RDMA network for:
   - Low-latency communication
   - High-performance distributed training
   - Secure isolation from other customers
 
-# Model and Data Isolation
+# 3. Model and Data Isolation
 
 Each customer receives a fully isolated AI environment.
 
-### Model Isolation
+## 3.1 Model Isolation
 
 - Base model endpoints and fine-tuned model endpoints run only within the customer's AI cluster
 - Custom models from Customer A cannot be accessed by Customer B
 
-### Data Access Isolation
+## 3.2 Data Access Isolation
 
 - Customer data remains restricted to the customer's own tenancy
 - Only the customer's applications can access:
@@ -47,11 +47,11 @@ Each customer receives a fully isolated AI environment.
    - Customer 2's application cannot access models X or Y
    - Strict separation ensures privacy and compliance
 
-# Integration with OCI Security Services
+# 4. Integration with OCI Security Services
 
 OCI Generative AI leverages core OCI security services to enforce additional protection layers.
 
-### OCI Identity and Access Management (IAM)
+## 4.1 OCI Identity and Access Management (IAM)
 
 - Used for:
     - Authentication (who can call the models)
@@ -66,7 +66,7 @@ Application Y may only access a base model
    - User permissions
    - Service principals
 
-### OCI Key Management
+## 4.2 OCI Key Management
 
 Used to securely store and manage keys for encryption.
 
@@ -75,7 +75,7 @@ Used to securely store and manage keys for encryption.
    - Ensures secure management and rotation of keys
    - All data is encrypted according to OCI's security standards
 
-### OCI Object Storage
+## 4.3 OCI Object Storage
 
 - Used to store:
    - Fine-tuned model weights
