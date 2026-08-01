@@ -284,7 +284,7 @@ A quick refresher on the Python features used in the agent code that follows.
 | What the LLM sees: The framework converts your decorated function into a JSON schema — <br> {"name": "add", "description": "Add two numbers...", parameters": {"a": {"type": "number"}, "b": {"type": "number"}}|
 |----|
 
-#### 4.1.2.3 Step 2 — build the agent's toolbox
+#### 4.1.2.3 build the agent's toolbox
 
 Four math functions the AI can choose from when solving problems
 
@@ -293,6 +293,20 @@ Four math functions the AI can choose from when solving problems
 **How does the AI know which tool to use?**
 
 <img width="1071" height="101" alt="Captura de tela 2026-08-01 064634" src="https://github.com/user-attachments/assets/19d50d7f-db27-4391-bf7b-bd90b8c6400f" />
+
+### 4.1.3 Step 3: create_agent
+
+<img width="885" height="562" alt="Captura de tela 2026-08-01 065306" src="https://github.com/user-attachments/assets/b68b6101-369b-4f59-9947-4064732155f8" />
+
+#### 4.1.3.1 Agent's Secret: a reasoning loop
+
+<img width="952" height="642" alt="Captura de tela 2026-08-01 065634" src="https://github.com/user-attachments/assets/1920abb1-5e34-4e72-9c4b-ecd8787ac36c" />
+
+### 4.1.4 Step 4: Ask questions
+
+<img width="683" height="520" alt="Captura de tela 2026-08-01 065755" src="https://github.com/user-attachments/assets/57a21a25-36d8-4c1e-b907-eb871b059d11" />
+
+<img width="816" height="396" alt="Captura de tela 2026-08-01 065821" src="https://github.com/user-attachments/assets/8593dc20-1f48-4e63-97d8-fd897ae410e7" />
 
 # 5. Safety and Guardrails
 
