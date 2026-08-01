@@ -308,6 +308,68 @@ Four math functions the AI can choose from when solving problems
 
 <img width="816" height="396" alt="Captura de tela 2026-08-01 065821" src="https://github.com/user-attachments/assets/8593dc20-1f48-4e63-97d8-fd897ae410e7" />
 
+## 4.2 Question 1: "What is 42 + 58?"
+
+A simple question — the agent only needs one tool call
+
+```mermaid
+flowchart TB
+    U["User: What is 42 + 58?"]
+    R1["Reason: I need to add. I'll use the add tool."]
+    A["Act: call add(42, 58)\nLangChain runs the function"]
+    O["Observe: result = 100\nThe tool returned 100"]
+    R2["Reason: I have the answer.\nNo more tools needed — done!"]
+    F["Final answer: 42 + 58 = 100\nOnly 1 loop needed here!"]
+
+    U --> R1 --> A --> O --> R2 --> F
+```
+
+## 4.3 Question: "15 × 8, then ÷ 3"
+
+The agent loops TWICE — multiply first, then divide the result
+
+```mermaid
+flowchart TB
+
+    U["User: 'What is 15 multiplied by 8, then divided by 3?'"]
+
+    subgraph L1["Loop 1"]
+        direction LR
+        R1["Reason:<br/>'I need to multiply first'"]
+        A1["Act: multiply(15, 8)"]
+        O1["Observe:<br/>result = 120"]
+
+        R1 --> A1
+        A1 --> O1
+    end
+
+    subgraph L2["Loop 2"]
+        direction LR
+        R2["Reason:<br/>'Got 120. Now divide by 3.'"]
+        A2["Act: divide(120, 3)"]
+        O2["Observe:<br/>result = 40"]
+
+        R2 --> A2
+        A2 --> O2
+    end
+
+    F["Final answer:<br/>'The result is 40'"]
+
+    U --> R1
+    O1 --> R2
+    O2 --> F
+```
+
+|<strong>Nobody programmed the order</strong> <br><br>The AI figured out "multiply first, then divide" on its own. That's what makes it an agent.|
+|---|
+
+## 4.4 Question 3: rectangle area + square root
+
+The agent must plan a strategy: area first, then square root of that result
+
+|<strong>Why this is remarkable</strong> <br><br> Nobody told the agent to multiply first, then take the square root.<br>It read the question, broke it into steps, picked the right tools, and passed each result<br> into the next step — all on its own.|
+|----|
+
 # 5. Safety and Guardrails
 
 
