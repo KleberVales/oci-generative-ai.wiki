@@ -428,6 +428,37 @@ What happened: Malicious instructions were injected into ChatGPT's persistent lo
 via a crafted document. Once planted, the poisoned memory persisted across all future sessions —\
 silently exfiltrating data to an external server.
 
+## 5.2 AI Agent Threat Model: What Can Go Wrong
+|   |    |
+|---|----|
+Prompt Injection | Attacker hijacks AI Agent via crafted input or poisoned retrieved content. One of the most important threats for AI Agents.
+Tool Misuse | Agent calls tools with wrong or dangerous arguments (unauthorized emails, destructive DB queries).
+Memory Poisoning | Poisoned content stored in memory can affect future behavior for affected users and potentially others if memory is shared or broadly retrieved.
+Data Exfiltration | AI Agent tricked into leaking sensitive internal data through tool calls or responses.
+Runaway Execution | Infinite loops or excessive API calls cause massive cost overruns and system strain.
+
+## 5.3 Defense in Depth: Layered Guardrails Architecture
+
+**Input Validation**\
+Treat all external/retrieved content as untrusted data, PII detection, rate limiting
+
+**LLM Guardrails**\
+Safety system prompts, tool access controls, low-confidence outputs get routed to human review
+
+**Tool Boundaries**\
+Least-privilege, input validation, sandboxing, human-in-the-loop
+
+**Output Filtering**\
+PII screening, content policy, relevance verification
+
+**Observability**\
+Log traces: inputs, tool calls, outputs, errors, and costs
+
+|No single layer is sufficient. Defense in depth catches what individual layers miss. Route by risk level.|
+|-----------|
+
+
+
 
 
 
