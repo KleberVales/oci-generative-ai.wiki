@@ -382,31 +382,31 @@ The full conversation history is re-sent every time - LLMs are stateless!
 
 The model sees result = 120 and knows it still needs to divide by 3.
 
-# Example: Chaining Tool Calls in LLM Reasoning
+**LLM Reasoning:**\
+"15 x 8 = 120 ✓ Now I need 120 / 3. Let me call divide."
 
-## 🧠 LLM Reasoning
-> "15 × 8 = 120 ✓ Now I need 120 / 3. Let me call divide."
+<img width="1313" height="506" alt="Captura de tela 2026-08-01 094130" src="https://github.com/user-attachments/assets/393fea21-7baf-4334-8e5e-a399d6bb1142" />
 
----
+## 5.8 LangChain (interprets) and executes Python Function #2
 
-## 📦 Function Call (JSON)
-```json
-{
-  "role": "assistant",
-  "content": "",
-  "tool_calls": [
-    {
-      "id": "call_002",
-      "type": "function",
-      "function": {
-        "name": "divide",
-        "arguments": "{\"a\": 120, \"b\": 3}"
-      }
-    }
-  ]
-}
+```python
+@tool
+def divide(a: float, b: float) -> float:
+    """Divide the first number by the second. Returns error if dividing by zero."""
+    if b == 0:
+        return "Error: Cannot divide by zero"
+    return a / b
 ```
 
+**user** "What is 15 multiplied by 8, then divided by 3?"
+
+**Assistant** (LLM) tool_call → multiply(a=15, b=8)
+
+**Tool (Agent)** result: 120
+
+**Assistant (LLM)** tool_call → divide(a=120, b=3)
+
+**Tool (Agent)** result: 40.0
 
 
 
