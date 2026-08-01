@@ -97,6 +97,91 @@ Clear description = accurate tool selection.
 |What the LLM sees: The framework converts your decorated function into a JSON schema — <br><br>{"name": "add", "description": "Add two numbers...", "parameters": {"a": {"type": "number"}, "b": {"type": "number"}}|
 |---|
 
+### 3.2.2 Python Essentials You'll Need
+
+A quick refresher on the Python features used in the agent code that follows.
+
+**Decorators (@tool)**
+
+@tool wraps a function so the agent framework can register it as a callable tool.\
+Think of @ as a label you stick on a function to give it special powers – the function itself doesn’t change.
+
+**Docstrings ("""...""")**
+
+The triple-quoted string right after a function definition describes what it does.\
+The LLM reads docstrings to decide when and how to use each tool.\
+Vague docstring = wrong tool choice.
+
+**Type Hints (a: float)**
+
+a: float tells the LLM what data type each parameter expects (number, string, etc.).\
+The agent reads these hints to construct valid tool calls – wrong types = broken tools.\
+
+**Return Types (-> float)**
+
+-> float after the parameters tells the agent what kind of data the tool sends back.\
+Helps the agent plan how to use one tool’s output as another tool’s input.
+
+## 3.3 The ReAct pattern
+
+<img width="1008" height="482" alt="Captura de tela 2026-08-01 082753" src="https://github.com/user-attachments/assets/dd882879-1b68-436c-babc-0d527e01647c" />
+
+```mermaid
+flowchart TB
+    U["User: What's the weather in Seattle?"]
+
+    R1["Agent Reasons: I need current weather data.\nI'll use the weather tool."]
+    A["Agent Acts: Call search_weather with city='Seattle'"]
+    O["Agent Observes: Got result: '55°F, cloudy'"]
+    R2["Reason (Again): I have the answer.\nReturn to user."]
+
+    U --> R1 --> A --> O --> R2
+```
+## 3.4 Build your first agent
+
+```bash
+# 1. Create a virtual environment
+python -m venv langchain-env        # Creates a virtual environment folder called 'langchain-env'
+source langchain-env/bin/activate   # Activates it (Linux/macOS). On Windows: langchain-env\Scripts\activate
+
+# 2. Install packages
+pip install langchain langchain-openai langgraph   # Installs LangChain core, OpenAI integration, and LangGraph
+pip install python-dotenv            # Installs dotenv to load environment variables from .env file
+
+# 3. Set your API key in a .env file
+OPENAI_API_KEY=sk-your-key-here     # This is a line you add to a .env file (not a terminal command)
+```
+
+```python
+from langchain.chat_models import init_chat_model
+from langchain.agents import create_agent
+from langchain_core.tools import tool
+
+# 1. Initialize the model
+model = init_chat_model("openai:gpt-4o")
+
+# 2. Define your tools
+@tool
+def multiply(a: float, b: float) -> float:
+    """Multiply two numbers together. Use for multiplication operations."""
+    return a * b
+
+@tool
+def divide(a: float, b: float) -> float:
+    """Divide the first number by the second. Returns error if dividing by zero."""
+    if b == 0:
+        return "Error: Cannot divide by zero"
+    return a / b
+
+# 3. Create the LangChain Agent - that's it!
+agent = create_agent(model, [multiply, divide])
+
+# 4. Run it
+result = agent.invoke({"messages": [
+    ("user", "What is 15 multiplied by 8, then divided by 3?")
+]})
+```
+
 
 # 4. Demo: Building your first AI Agent
 # 5. LangChain Agent under the hood - Part 1
