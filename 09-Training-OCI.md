@@ -1,4 +1,4 @@
-# Should You Train an LLM From Scratch?
+# 1. Should You Train an LLM From Scratch?
 
 Training an LLM from scratch with your own data is **not recommended**, for three major reasons:
 
@@ -14,7 +14,7 @@ Training an LLM from scratch with your own data is **not recommended**, for thre
    - Must understand model performance, hardware failures, monitoring, and limitations
    - Pre-training is extremely complex
 
-# Three Ways to Customize LLMs
+# 2. Three Ways to Customize LLMs
 
 Instead of training from scratch, there are three practical techniques to customize LLMs with your data:
 
@@ -23,7 +23,7 @@ Instead of training from scratch, there are three practical techniques to custom
 3. Retrieval Augmented Generation (RAG)
 
 
-# Fine-Tuning
+## 2.1 Fine-Tuning
 
 - Fine-tuning = Taking a pre-trained foundational model and providing additional training using your own custom dataset
 - You adjust the model so it learns:
@@ -31,7 +31,7 @@ Instead of training from scratch, there are three practical techniques to custom
   - Your style
   - Your tasks
 
-### Fine-Tuning Workflow in OCI Generative AI
+### 2.1.1 Fine-Tuning Workflow in OCI Generative AI
 
 - Before the workflow:
 
@@ -54,7 +54,7 @@ A custom model is a fine-tuned version of a pre-trained foundational model using
    - The output is your custom model
    - This will later be shown in the OCI Console demo
 
-### Fine-Tuning Techniques in OCI Generative AI
+### 2.1.2 Fine-Tuning Techniques in OCI Generative AI
 
 OCI supports two techniques:
 
@@ -83,7 +83,7 @@ Only these new layers are updated during training
     - Good performance with a small training dataset
     - Still retains original model knowledge
 
-### How T-Few Fine-Tuning Works (Simplified)
+### 2.1.3 How T-Few Fine-Tuning Works (Simplified)
 
 - Start with:
     - Base model weights
@@ -99,13 +99,13 @@ Only these new layers are updated during training
 
 Result: A fast, low-cost fine-tuning solution.
 
-# Inference 
+# 3. Inference 
 
-### Inference
+## 3.1 Inference
 - Traditional ML: Inference = using a trained model to make predictions
 - LLMs: Inference = model receives new text input → generates text output based on what it learned during pre-training + fine-tuning
 
-### Inference Workflow in OCI Generative AI
+## 3.2 Inference Workflow in OCI Generative AI
 
 - Definition — Model Endpoint
 
@@ -114,7 +114,7 @@ A Model Endpoint is a specific interface on the dedicated AI cluster that:
 - Receives user requests
 - Returns the generated text responses
 
-### Workflow Steps
+## 3.3 Workflow Steps
 
 1. Create a dedicated AI cluster
    - Cluster type: Hosting cluster
@@ -123,7 +123,7 @@ A Model Endpoint is a specific interface on the dedicated AI cluster that:
 3. Serve traffic / production load
    - Endpoint receives input and returns model output
 
-## Reducing Inference Cost with T-Few
+## 3.4 Reducing Inference Cost with T-Few
 
 Inference = expensive because GPU must load model weights.
 
