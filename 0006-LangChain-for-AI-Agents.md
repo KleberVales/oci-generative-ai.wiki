@@ -452,7 +452,7 @@ print("🤖 Agent:", result)
 ```
 
 >_ Terminal Output (with trace enabled):
-
+```
 🧑 User: What is 15 multiplied by 8, then divided by 3?
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - -- - 
@@ -467,6 +467,7 @@ Tool result: 40.0
 
 - - - - - - - - - - - - - - - - - - - - - - - - - -- - - - - - - --
 - - - - - - - - -- - - - - - - - - - - - - - - - - - - - -- - - - -
+```
 
 
 
