@@ -185,4 +185,188 @@ result = agent.invoke({"messages": [
 
 # 4. Demo: Building your first AI Agent
 # 5. LangChain Agent under the hood - Part 1
+
+A step-by-step walkthrough of what happens when you call agent.invoke().
+
+## 5.1 User runs the Python code
+
+Your Python code triggers the agent:
+```python
+run_agent("What is 15 multiplied by 8, then divided by 3?")
+```
+
+Inside run_agent this happens:
+```python
+result = agent.invoke({
+        "messages": [("user", question)]
+})
+```
+
+Chain of Control: User talks to your code
+
+- Your Python code calls LangChain.
+- LangChain prepares the Prompt and Tool definitions.
+- LangChain sends a request to the Model API.
+- User never directly communicates with the LLM.
+
+
+<img width="583" height="520" alt="Captura de tela 2026-08-01 091347" src="https://github.com/user-attachments/assets/c1babf45-5057-46e1-ba22-916ddeae1f47" />
+
+## 5.2 LangChain calls Model API
+
+LangChain calls Model API with user message and available tools:
+
+- Messages = conversation so far.
+- Tools = the list of functions model is allowed to call.
+- LangChain generated tool schemas from the @tool functions.
+
+**Tools**
+
+<img width="816" height="210" alt="Captura de tela 2026-08-01 091548" src="https://github.com/user-attachments/assets/6c7b453b-d395-419c-99ac-f359b69d2903" />
+
+Think of it like giving the model a toolbox before asking the question.
+
+```json
+{
+  "messages": [
+    {
+      "role": "user",
+      "content": "What is 15 multiplied by 8, then divided by 3?"
+    }
+  ],
+  "tools": [
+    {
+      "type": "function",
+      "function": {
+        "name": "multiply",
+        "description": "Multiply two numbers",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "a": { "type": "number" },
+            "b": { "type": "number" }
+          },
+          "required": ["a", "b"]
+        }
+      }
+    }
+  ]
+}
+```
+
+## 5.3 Model Returns a Tool Call #1
+
+The model sees the question and decides:
+
+- First, I need to multiply 15 by 8.
+- Then I need to divide that result by 3.
+- But the model cannot execute Python itself. So, it returns a Tool Call request.
+- Conceptually, the first response might look like this:
+
+
+```json
+{
+  "role": "assistant",
+  "content": "",
+  "tool_calls": [
+    {
+      "id": "call_001",
+      "type": "function",
+      "function": {
+        "name": "multiply",
+        "arguments": "{\"a\": 15, \"b\": 8}"
+      }
+    }
+  ]
+}
+
+```
+**content: ""**\
+No text answer yet, model wants an action
+
+**tool_calls:**\
+Structured request for a function call
+
+**name: "multiply"**\
+Which tool to invoke
+
+**Arguments:**\
+{"a": 15, "b": 8} — parsed by your app
+
+**id: "call_001"**\
+Links this request to its result later
+
+## 5.4 LangChain interprets the response
+
+LangChain reads that response and notices:
+
+- LLM did not give a final natural-language answer yet. Instead, it asked for a tool call.
+
+<img width="895" height="112" alt="Captura de tela 2026-08-01 092209" src="https://github.com/user-attachments/assets/ce9868e5-4386-498d-89f1-cd48acc2dd3b" />
+
+LangChain extracts three pieces of info:
+
+- Conceptually, LangChain does something like this.
+
+<img width="623" height="322" alt="Captura de tela 2026-08-01 092333" src="https://github.com/user-attachments/assets/4807e430-2d52-4203-8994-01c45869bd4f" />
+
+## 5.5 LangChain maps Tool name to real Python function reference
+
+Internally, LangChain maintains a registry of tools like this:
+
+Internally, LangChain maintains a registry of tools like this:
+
+```
+tool_registry = {
+"add": add,
+"multiply": multiply,
+"divide": divide,
+"square_root": square_root
+}
+```
+
+Then it looks up:
+
+```
+selected_tool = tool_registry["multiply"]
+```
+
+Now selected_tool points to your actual Python function:
+
+```
+@tool
+def multiply(a: float, b: float) -> float:
+return a * b
+```
+<img width="342" height="398" alt="Captura de tela 2026-08-01 092708" src="https://github.com/user-attachments/assets/3e89dddd-203b-4b67-9a71-6a71800a5344" />
+
+## 5.6 LangChain executes the Python Function (Multiply)
+
+Real code runs on your machine — this is where reasoning becomes action.
+
+```python
+@tool
+def multiply(a: float, b: float) -> float:
+    return a * b
+
+# LangChain calls it
+result = multiply(a=15, b=8)
+# result = 120
+```
+
+<img width="641" height="187" alt="Captura de tela 2026-08-01 093023" src="https://github.com/user-attachments/assets/6e7398c6-48cd-4e14-981b-95a9d90a69ff" />
+
+In Real Systems, Tools Can Do Much More:
+
+<img width="585" height="182" alt="Captura de tela 2026-08-01 093116" src="https://github.com/user-attachments/assets/80e6b52b-2ba6-43ea-ae1e-3244fa132b7d" />
+
+```python
+def lookup_order(order_id):
+    return database.query(...)
+```
+
+
 # 6. LangChain Agent under the hood - Part 2
+
+
+
