@@ -177,4 +177,17 @@ print()
 
 # 4. Demo: MCP server with LangChain Client and Codex
 # 5. Real-world MCP Walkthrough
+
+## 5.1 From Sandbox to Real World MCP
+
+<img width="1458" height="610" alt="Captura de tela 2026-08-01 150105" src="https://github.com/user-attachments/assets/f6aedc87-c186-41c0-9238-18c3bee81f73" />
+
+## 5.2 Different Boundaries – Math vs Oracle Usage MCP server
+
+<img width="1307" height="581" alt="Captura de tela 2026-08-01 150224" src="https://github.com/user-attachments/assets/4fcde8aa-f62b-49f7-bbe5-d0a3d4a3ff7c" />
+
+## 5.3 OCI Usage MCP Server Details
+
+<img width="1482" height="631" alt="Captura de tela 2026-08-01 150356" src="https://github.com/user-attachments/assets/6f79689c-e887-4471-8cf5-76f2f1a7fed0" />
+
 # 6. Demo: Real World MCP Server
