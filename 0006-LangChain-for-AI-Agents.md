@@ -378,6 +378,35 @@ The full conversation history is re-sent every time - LLMs are stateless!
 
 <img width="892" height="767" alt="Captura de tela 2026-08-01 093503" src="https://github.com/user-attachments/assets/ed5e2038-d03e-48de-b82c-b41d8ead2fed" />
 
+## 5.7 Model reasons and requests Tool #2
+
+The model sees result = 120 and knows it still needs to divide by 3.
+
+# Example: Chaining Tool Calls in LLM Reasoning
+
+## 🧠 LLM Reasoning
+> "15 × 8 = 120 ✓ Now I need 120 / 3. Let me call divide."
+
+---
+
+## 📦 Function Call (JSON)
+```json
+{
+  "role": "assistant",
+  "content": "",
+  "tool_calls": [
+    {
+      "id": "call_002",
+      "type": "function",
+      "function": {
+        "name": "divide",
+        "arguments": "{\"a\": 120, \"b\": 3}"
+      }
+    }
+  ]
+}
+
+
 
 
 # 6. LangChain Agent under the hood - Part 2
