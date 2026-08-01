@@ -4,7 +4,7 @@
 
 The service provides **two main types of models**:
 
-# Overview
+# 1. Overview
 
 The **OCI Generative AI Service** offers **pre-trained chat models** that allow users to build conversational AI applications using a **fully managed**, **serverless** service.  
 
