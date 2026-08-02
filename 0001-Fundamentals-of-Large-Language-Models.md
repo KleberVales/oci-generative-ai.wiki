@@ -3,10 +3,10 @@
 ## 1.1 Language model?
 ## 1.2 Large
 ## 1.3 LLM definition
-### 1.4 Tool Use and Reasoning
-#### 1.4.1 Tool
-#### 1.4.2 Reasoning
-### 1.5 Retrieval-Augmented Generation (RAG)
+## 1.4 Tool Use and Reasoning
+### 1.4.1 Tool
+### 1.4.2 Reasoning
+## 1.5 Retrieval-Augmented Generation (RAG)
 
 # 2. Architectures
 
