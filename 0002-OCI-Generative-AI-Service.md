@@ -19,6 +19,7 @@
 ## 3.2 Three Ways to Customize LLMs
 ### 3.2.1 In-Context Learning (ICL) / Few-Shot Prompting
 ### 3.2.2 Fine-Tuning
+### 3.2.3 Retrieval Augmented Generation (RAG)
 
 # 4. Dedicated AI Clusters
 
