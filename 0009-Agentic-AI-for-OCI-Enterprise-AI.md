@@ -28,6 +28,30 @@
 
 
 # 3. Introduction to OCI Enterprise AI Platform
+
+Build, deploy and govern AI applications at scale.
+
+## 3.1 OCI Enterprise AI Platform
+
+<img width="1452" height="672" alt="Captura de tela 2026-08-02 100826" src="https://github.com/user-attachments/assets/82fc2d2f-7c6a-4354-b749-545a36ca8002" />
+
+## 3.2 OCI Enterprise AI Models — Chat, Embed, Rerank
+
+<img width="1466" height="595" alt="Captura de tela 2026-08-02 100908" src="https://github.com/user-attachments/assets/82b05671-4035-4cb6-bce2-be975428c8e4" />
+
+## 3.3 OCI Enterprise AI Models — Serving Mode
+
+<img width="1433" height="665" alt="Captura de tela 2026-08-02 100940" src="https://github.com/user-attachments/assets/b01e70a5-daa0-434b-ab3e-1767a9617b44" />
+
+---
+
+<img width="1375" height="642" alt="Captura de tela 2026-08-02 101010" src="https://github.com/user-attachments/assets/47ef2f31-9424-4618-ae8d-d154d9eff05d" />
+
+## 3.4 OCI Enterprise AI Governance
+
+<img width="1331" height="636" alt="Captura de tela 2026-08-02 101047" src="https://github.com/user-attachments/assets/d9fce675-88c2-4a45-b7fa-1c3f64b968f0" />
+
+
 # 4. Agentic AI for Enterprises
 # 5. OCI Enterprise AI Agents Building Blocks
 # 6. Getting Started with OCI Enterprise AI Agents
