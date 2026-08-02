@@ -117,6 +117,16 @@ Introduces diversity and creativity in the generated text.
 
 ## 2.2 Temperature Parameter
 
+The temperature controls the randomness of sampling-based decoding. Temperature changes the spread of probabilities, not the ranking.
+The most likely word remains the most likely, but less likely words get higher weight as temperature increases.
+
+| Temperature | Effect | Behavior |
+|--------------|---------|-----------|
+| ↓ Low | Peaks the distribution around high-probability words | Output becomes more deterministic (closer to greedy decoding) |
+| ↑ High | Flattens the distribution (more even probabilities) | Output becomes more diverse and creative |
+
+
+
 # 3. Prompting
 
 ## 2.1 Prompt definition
