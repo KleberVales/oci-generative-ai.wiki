@@ -56,6 +56,10 @@ An LLM is a large-scale language model, based on a Transformer architecture, tha
 
 # 3. Prompting
 
+## 2.1 Prompt definition
+## 2.2 Prompt Engineering
+## Understand security prompt
+
 # 4. Training
 
 # 5. Hallucination
