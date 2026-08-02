@@ -3,33 +3,28 @@
 
 ## 2.1 The question every beginner hits
 
-- Scenario: you follow a tutorial, install **LangChain**, write ~10 lines of code, and your agent correctly solves something like *15 × 8 ÷ 3*.
-- You share a screenshot. Someone asks: **"Cool, can I use it?"**
-- Reality check: it only runs **on your own laptop**. Only you can run it. If you close the lid, it's gone.
-- This is where the real questions begin — not about writing *better agent code*, but about something else entirely: **runtime architecture**.
-- Key questions that surface:
-  - Where does the agent run?
-  - How does it scale?
-  - Who lets users call it?
-  - Where does memory live?
-  - What happens if something fails?
-  - How do you debug it a day later?
-- This gap — going from a working demo to a **production-grade, shippable agent** — is the focus of this lesson.
+<img width="1506" height="625" alt="Captura de tela 2026-08-02 100102" src="https://github.com/user-attachments/assets/75994684-43b7-4635-bc0e-00948c54ce87" />
 
 ## 2.2 The car analogy
 
-- Building a brilliant **engine** is a massive engineering achievement — but an engine sitting on a workbench doesn't drive anyone anywhere.
-- To actually move, a car also needs: a fuel system, cooling system, brakes, steering, roads, traffic lights, fuel stations, and a mechanic for when things break.
-- **Mapping this onto agents:**
-  - **Engine = Agent logic** — the part you write with LangChain, the OpenAI Agents SDK, etc. Contains the reasoning, tool calls, and prompting. This is "the brain."
-  - **Everything else** (where it runs, how requests reach it, how it scales, how you observe what it did) = **the runtime architecture**.
-- **Key line:** *"Agent intelligence without runtime architecture is like a brilliant brain in a box or a jar."*
+<img width="1478" height="660" alt="Captura de tela 2026-08-02 100136" src="https://github.com/user-attachments/assets/dab3e5a7-9db2-408a-bf05-08595016b37c" />
+
 
 ## 2.3 Agent atack
+
+<img width="1252" height="682" alt="Captura de tela 2026-08-02 100213" src="https://github.com/user-attachments/assets/e56a799b-bb8f-4766-a710-577b2c566432" />
+
 ## 2.4 Inside the runtime — things you didn't write
+
+<img width="1447" height="687" alt="Captura de tela 2026-08-02 100253" src="https://github.com/user-attachments/assets/d0d5009c-4968-4a35-a59f-7b6107e19951" />
+
 ## 2.5 Two paths to production
+
+<img width="1473" height="672" alt="Captura de tela 2026-08-02 100337" src="https://github.com/user-attachments/assets/55a31a87-7d38-4772-8aa1-425d76391ae7" />
+
 ## 2.6 Key takeaway
 
+<img width="1442" height="503" alt="Captura de tela 2026-08-02 100409" src="https://github.com/user-attachments/assets/290d397b-939a-449d-adb8-c9549f272117" />
 
 
 # 3. Introduction to OCI Enterprise AI Platform
