@@ -15,9 +15,25 @@ Each feature contributes to flexibility, scalability, and security when deployin
 
 # 2. Pre-Trained Foundational Models
 
+## 2.1 Overview
+## 2.2 Chat Models
+## 2.3 Embedding Models
+
 # 3. Training OCI
 
+## 3.1 Train an LLM From Scratch
+## 3.2 Three Ways to Customize LLMs
+
+### 3.2.1 In-Context Learning (ICL) / Few-Shot Prompting
+### 3.2.2 Fine-Tuning
+### 3.2.3 Retrieval Augmented Generation (RAG)
+
 # 4. Dedicated AI Clusters
+
+## 4.1 Overview
+## 4.2 Cluster Unit Types
+## 4.3 Cluster Sizing Requirements
+## 4.4 Pricing Model
 
 # 5. Prompt Engineering
 
