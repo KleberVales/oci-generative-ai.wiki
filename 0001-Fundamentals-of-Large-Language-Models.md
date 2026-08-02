@@ -44,8 +44,34 @@ LLMs (Large Language Models) are not fundamentally different from regular langua
 
 An LLM is a large-scale language model, based on a Transformer architecture, that probabilistically predicts the next word in a text, generating token-by-token responses in an autoregressive manner, from a fixed vocabulary learned during training with large volumes of data.
 
-### Tool Use and Reasoning
-### Retrieval-Augmented Generation (RAG)
+### 1.4 Tool Use and Reasoning
+
+#### 1.4.1 Tool
+
+Tools are external resources (APIs, functions, databases, executable code, etc.) that an LLM can request to be executed in order to perform actions or obtain information that it cannot do on its own by simply generating text.
+
+
+**Why do LLMs need Tools?**
+
+A pure LLM (without tools) is static and limited—it can only generate text based on what it learned during training. It cannot:
+
+- Perform complex mathematical calculations with guaranteed accuracy.
+- Search for up-to-date information (outside of its vocabulary/training).
+- Interact with external systems (databases, APIs, files).
+- Execute code.
+
+#### 1.4.2 Reasoning
+
+In the context of LLMs, reasoning is the ability of a model to perform logical reasoning—that is, to break down a complex problem into intermediate steps, connect information, evaluate options, and arrive at a conclusion, rather than simply predicting the next word directly and immediately.
+
+**What Reasoning LLMs can do**
+
+- Act as planners — breaking down a large objective into a sequence of smaller, actionable steps.
+- Act as high-level controllers — within agent systems, deciding what to do and in what order, coordinating the other parts of the system.
+- Assist in complex long-horizon tasks — problems that cannot be solved in a single step, but require multiple steps chained together over time.
+- Adapt better to new environments and unfamiliar objectives — that is, dealing with situations that were not seen in exactly the same way during training, generalizing reasoning to new contexts.
+
+### 1.5 Retrieval-Augmented Generation (RAG)
 
 
 # 2. Architectures
