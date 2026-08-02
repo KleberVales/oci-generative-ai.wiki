@@ -1,6 +1,70 @@
 # 1. LLMs
 
 ## 1.1 Language model?
+## 1.2 Large
+## 1.3 LLM definition
+### 1.4 Tool Use and Reasoning
+#### 1.4.1 Tool
+#### 1.4.2 Reasoning
+### 1.5 Retrieval-Augmented Generation (RAG)
+
+# 2. Architectures
+
+## 2.1 Transformer Architecture
+### 2.1.1 Encoder
+### 2.1.2 Decoder
+### 2.1.3 Encoder-Decoder
+## 2.2 Temperature Parameter
+
+# 3. Prompting
+
+## 3.2.1 Prompt definition
+## 3.2.2 Prompt Engineering
+### 3.2.2.1 In-Context Learning
+#### k-Shot Prompting
+#### Zero-Shot Prompting
+### 3.2.2 Chain-of-Thought Prompting (CoT)
+### 3.2.3 Least-to-Most Prompting
+### 3.2.4 Concept-Based Prompting (DeepMind)
+## 3.3 Understand security prompt
+### 2.3.1 Prompt Injection
+### 2.3.2 Prompt Leakage
+### 2.3.3 Privacy Leakage
+
+# 4. Training
+
+## 4.1 Overview
+## 4.2 Major Training Approaches
+### 4.2.1 Fine-Tuning (Full Fine-Tuning)
+### 4.2.2 Parameter-Efficient Fine-Tuning (PEFT)
+### 4.2.3 Soft Prompting
+### 4.2.4 Continual Pretraining
+## 4.3 Cost Considerations
+
+# 5. Hallucination
+
+## 5.1 Overview
+## 5.2 Types of Hallucination
+## 5.3 Mitigation Techniques
+### 5.3.1 Retrieval-Augmented Generation (RAG)
+### 5.3.2 Groundedness Measurement
+### 5.3.3 Grounded Question Answering (QA)
+### 5.3.4 Citation and Attribution Systems
+
+# 6. LLM Applications
+
+## 6.1 Code models
+## 6.2 Multi-Modal Models
+## 6.3 Diffusion Models
+## 6.4 Language Agents
+
+
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\
+
+
+# 1. LLMs
+
+## 1.1 Language model?
 
 A language model is, fundamentally, a probabilistic model of text. This means that it calculates the probability distribution of the next possible words in a sentence, based on the words that have come before.
 
