@@ -180,7 +180,69 @@ Still retains original model knowledge
 # 4. Dedicated AI Clusters
 
 ## 4.1 Overview
+
+Dedicated AI Clusters are GPU-based computing environments used specifically for two types of workloads: fine-tuning and inference—the two concepts we just detailed in the previous explanation.
+
+- Key Features:
+    - Dedicated GPUs: Each customer gets isolated GPU resources for their workloads.  
+    - RDMA Cluster Networking:
+         - Enables ultra-low latency communication between GPUs.  
+         - Supports large-scale distributed training and inference.  
+    - Security Isolation: 
+         - GPU clusters are securely separated between customers.  
+         - Ensures data privacy and workload protection.
+
+- Benefits:
+    - High performance for intensive AI training and inference.  
+    - Scalable infrastructure without manual management.  
+    - Suitable for enterprises with strict security or performance requirements.
+
 ## 4.2 Cluster Unit Types
+
+OCI Generative AI provides four dedicated AI cluster unit types, each tied to specific model families.
+
+### 4.2.1 Large Cohere Dedicated
+
+- Supports fine-tuning and hosting
+- Used only for Cohere Command R family
+- Example supported models:
+  - Command R+
+  - Command R (various versions)
+
+### 4.2.2 Small Cohere Dedicated
+
+- Supports fine-tuning and hosting for Cohere Command R family
+- Used for smaller Cohere models compared to the Large Cohere unit
+
+### 4.2.3 Embed Cohere Dedicated
+
+- Used only for hosting Cohere embedding models
+- Fine-tuning is not supported (industry standard)
+- Supported models:
+  - Cohere English Embeddings (various sizes)
+  - Cohere Multilingual Embeddings
+  - Lite versions
+
+### 4.2.4 Large Meta Dedicated
+
+- Supports fine-tuning and hosting for Meta Llama models
+- Supported models:
+  - Llama 3.3
+  - Llama 3.1 (70B)
+  - Llama 3.2 Vision (11B and 90B)
+  - Llama 3.1 (405B)
+
+**Important Notes**
+
+- Each unit type corresponds to a specific family — you cannot mix models across unit types
+- Service limits for these units are zero by default
+- To use them, you must request a service limit increase
+- Example service limit names:
+  - `dedicated-unit-large-cohere-count`
+  - `dedicated-unit-small-cohere-count`
+  - `dedicated-unit-embed-cohere-count`
+  - `dedicated-unit-large-meta-count`
+
 ## 4.3 Cluster Sizing Requirements
 ## 4.4 Pricing Model
 
