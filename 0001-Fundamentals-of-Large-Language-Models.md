@@ -300,7 +300,7 @@ Models trained on multiple **data modalities** — for example, **text**, **imag
 - Generate **images** or **videos** from textual descriptions.  
 - Understand relationships between different types of data.
 
-### Diffusion Models
+## 6.3 Diffusion Models
 
 **Concept:**
 - Unlike LLMs (which generate one token at a time), diffusion models start from **pure noise** and iteratively refine it to produce an image.  
@@ -311,7 +311,7 @@ Models trained on multiple **data modalities** — for example, **text**, **imag
 - Research into **joint text decoding** inspired by diffusion processes, though still **not state-of-the-art** due to text’s discrete nature.
 
 
-## 6.3 Language Agents
+## 6.4 Language Agents
 
 **Definition:**  
 LLMs designed for **sequential decision-making**, interacting with an **environment** to achieve goals.
