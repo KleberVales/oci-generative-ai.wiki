@@ -29,10 +29,10 @@
 ### 4.2.4 Large Meta Dedicated
 
 ## 4.3 Cluster Sizing Requirements
-## 3.1 Cohere Command R+ (08-2024)
-## 3.2 Cohere Command R (08-2024)
-## 3.3 Meta Llama Models
-## 3.4 Cohere Embedding Models
+### 4.3.1 Cohere Command R+ (08-2024)
+### 4.3.2 Cohere Command R (08-2024)
+### 4.3.3 Meta Llama Models
+### 4.3.4 Cohere Embedding Models
 
 ## 4.4 Pricing Model
 ### 4.4.1 Fine-tuning Calculations
