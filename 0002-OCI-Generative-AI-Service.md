@@ -1,6 +1,60 @@
 # 1. OCI Generative AI
 
 ## 1.1 Overview
+## 1.2 Key Characteristics
+
+# 2. Pre-Trained Foundational Models
+
+## 2.1 Overview
+## 2.2 Chat Models
+## 2.3 Embedding Models
+### 2.3.1 Embedding Models Available in OCI Generative AI
+### 2.3.2 Numerical Similarity
+### 2.3.3 Clustering Example
+### 2.3.4 Input Size Limits
+
+# 3. Training OCI
+
+## 3.1 Train an LLM From Scratch
+## 3.2 Three Ways to Customize LLMs
+### 3.2.1 In-Context Learning (ICL) / Few-Shot Prompting
+### 3.2.2 Fine-Tuning
+
+# 4. Dedicated AI Clusters
+
+## 4.1 Overview
+## 4.2 Cluster Unit Types
+### 4.2.2 Small Cohere Dedicated
+### 4.2.3 Embed Cohere Dedicated
+### 4.2.4 Large Meta Dedicated
+
+## 4.3 Cluster Sizing Requirements
+## 3.1 Cohere Command R+ (08-2024)
+## 3.2 Cohere Command R (08-2024)
+## 3.3 Meta Llama Models
+## 3.4 Cohere Embedding Models
+
+## 4.4 Pricing Model
+### 4.4.1 Fine-tuning Calculations
+### 4.4.2 Hosting Calculations
+### 4.4.3 Total Monthly Unit Usage
+### 4.4.4 Cost Calculation
+
+# 5. Prompt Engineering
+
+# 6. OCI Generative AI Security
+
+## 6.1 Core Principle
+## 6.2 Dedicated AI Clusters
+## 6.3 Integration with OCI Security Services
+
+|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\/////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+
+
+
+# 1. OCI Generative AI
+
+## 1.1 Overview
 
 OCI Generative AI Service is a fully managed, serverless AI service that provides access to a set of customizable large language models (LLMs) through a single API.  
 It allows developers to easily build generative AI applications without managing infrastructure or complex model setups.
@@ -114,6 +168,10 @@ Training your own LLM completely from scratch — rather than using an existing 
    - Must understand model performance, hardware failures, monitoring, and limitations
    - Pre-training is extremely complex
 
+
+
+
+
 ## 3.2 Three Ways to Customize LLMs
 
 ### 3.2.1 In-Context Learning (ICL) / Few-Shot Prompting
@@ -209,6 +267,11 @@ OCI Generative AI provides four dedicated AI cluster unit types, each tied to sp
   - Command R+
   - Command R (various versions)
 
+
+
+
+
+
 ### 4.2.2 Small Cohere Dedicated
 
 - Supports fine-tuning and hosting for Cohere Command R family
@@ -284,6 +347,7 @@ Fine-tuning usage = 8 units × 5 hours × 4 weeks
 ```
 
 
+
 ### 4.4.2 Hosting Calculations
 - Requires: 1 Small Cohere unit
 - Duration: Entire month (744 hours)
@@ -315,6 +379,8 @@ Total monthly cost = 904 × $6.50
 ≈ $5,876
 
 ```
+
+
 
 # 5. Prompt Engineering
 
