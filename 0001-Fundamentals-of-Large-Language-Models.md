@@ -115,6 +115,11 @@ Introduces diversity and creativity in the generated text.
 
 ### 2.1.3 Encoder-Decoder
 
+These models combine the strengths of both encoders and decoders. They are primarily used for sequence-to-sequence tasks, such as machine translation.
+
+- Encoder: Processes the input sequence (English text) and produces embeddings.
+- Decoder: Generates the target sequence (translated text) one token at a time using the encoder’s embeddings.
+
 ## 2.2 Temperature Parameter
 
 The temperature controls the randomness of sampling-based decoding. Temperature changes the spread of probabilities, not the ranking.
@@ -124,7 +129,6 @@ The most likely word remains the most likely, but less likely words get higher w
 |--------------|---------|-----------|
 | ↓ Low | Peaks the distribution around high-probability words | Output becomes more deterministic (closer to greedy decoding) |
 | ↑ High | Flattens the distribution (more even probabilities) | Output becomes more diverse and creative |
-
 
 
 # 3. Prompting
