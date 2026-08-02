@@ -38,3 +38,8 @@ Each feature contributes to flexibility, scalability, and security when deployin
 # 5. Prompt Engineering
 
 # 6. OCI Generative AI Security
+
+## 6.1 Core Principle
+## 6.2 Dedicated AI Clusters
+## 6.3 Integration with OCI Security Services
+
