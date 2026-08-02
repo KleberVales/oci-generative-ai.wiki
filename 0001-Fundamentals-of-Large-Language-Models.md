@@ -46,6 +46,14 @@ An LLM is a large-scale language model, based on a Transformer architecture, tha
 
 # 2. Architectures
 
+## 2.1 Transformer Architecture
+
+### 2.1.1 Encoder
+### 2.1.2 Decoder
+### 2.1.3 Encoder-Decoder
+
+## 2.2 Temperature Parameter
+
 # 3. Prompting
 
 # 4. Training
