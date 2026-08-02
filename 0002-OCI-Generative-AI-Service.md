@@ -149,14 +149,14 @@ Workflow Steps
 
 OCI supports two techniques:
 
-- Vanilla Fine-Tuning
+- <u>Vanilla Fine-Tuning</u>
    - Updates all or most model weights
    - Requires:
        - Longer training time
        - Higher cost
        - More GPU resources
 
-- T-Few Fine-Tuning (Recommended)
+- <u>T-Few Fine-Tuning (Recommended)</u>
 
 T-Few = Few-Shot Parameter Efficient Fine-Tuning (PEFT)
 
