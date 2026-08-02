@@ -166,6 +166,18 @@ Prompt engineering is the iterative process of refining prompts to produce desir
 # 4. Training
 
 ## 4.1 Overview
+
+Involves modifying the parameters of the model. Enables more substantial and lasting changes to the model’s behavior. Used when prompting alone is insufficient — for example, in domain adaptation (using a model trained on one domain in a completely new one).
+
+At a high level, training is the process of:
+
+- Giving the model an input.
+- Having it predict an output (e.g., a sentence completion or an answer).
+- Comparing its output to the correct answer.
+- Adjusting model parameters to reduce the error.
+
+As parameters are altered, the distribution over words changes — ideally improving model performance for the target domain or task.
+
 ## 4.2 Major Training Approaches
 ## 4.3 Cost Considerations
 
