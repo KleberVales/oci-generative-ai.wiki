@@ -117,7 +117,64 @@ Training your own LLM completely from scratch — rather than using an existing 
 ## 3.2 Three Ways to Customize LLMs
 
 ### 3.2.1 In-Context Learning (ICL) / Few-Shot Prompting
+
 ### 3.2.2 Fine-Tuning
+
+Fine-tuning is the process of taking a pre-trained foundation model and providing additional training using your own customized dataset. By doing this, you adjust the model so that it learns:
+
+- Your specific domain (e.g., legal, medical, financial).
+- Your language/communication style.
+- Your specific tasks (what you want the model to do well).
+
+Fine-tuning is a much more viable alternative than training a model from scratch (remember the 3 reasons why training from scratch is not recommended?) — you take advantage of all the knowledge already embedded in the base model and simply refine/specialize that knowledge.
+
+#### Fine-Tuning Workflow in OCI Generative AI
+
+Preliminary Definition: Custom Model
+
+A custom model is a fine-tuned version of a pre-trained foundation model, created using your own dataset.
+
+Workflow Steps
+- Create a Dedicated AI Cluster
+   - Cluster type: Fine-tuning cluster (remember the unit types we saw before — Large Cohere, Small Cohere, Large Meta — all support fine-tuning, except Embed Cohere).
+- Gather the training data
+   - Typically annotated (input/output pairs).
+   - Note: this step and step 1 can be swapped in order (not strictly sequential).
+- Start the fine-tuning process
+   - Providing the dataset + desired settings.
+- Obtain the fine-tuned model
+   - The final result is your custom model — ready for use (inference).
+
+#### Fine-Tuning Techniques in OCI Generative AI
+
+OCI supports two techniques:
+
+- Vanilla Fine-Tuning
+   - Updates all or most model weights
+   - Requires:
+       - Longer training time
+       - Higher cost
+       - More GPU resources
+
+- T-Few Fine-Tuning (Recommended)
+
+T-Few = Few-Shot Parameter Efficient Fine-Tuning (PEFT)
+
+What T-Few Does:
+
+Updates only a tiny fraction of the model's weights\
+Inserts small additional layers\
+These layers contain **~0.01%** of the baseline model size\
+Only these new layers are updated during training
+
+Advantages:
+
+Much faster training\
+Much cheaper\
+Significantly less GPU usage\
+Good performance with a small training dataset\
+Still retains original model knowledge
+
 ### 3.2.3 Retrieval Augmented Generation (RAG)
 
 # 4. Dedicated AI Clusters
