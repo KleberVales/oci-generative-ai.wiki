@@ -179,7 +179,30 @@ At a high level, training is the process of:
 As parameters are altered, the distribution over words changes — ideally improving model performance for the target domain or task.
 
 ## 4.2 Major Training Approaches
+
+### 4.2.1 Fine-Tuning (Full Fine-Tuning)
+### 4.2.2 Parameter-Efficient Fine-Tuning (PEFT)
+### 4.2.3 Soft Prompting
+### 4.2.4 Continual Pretraining
+
 ## 4.3 Cost Considerations
+
+The cost of training depends on multiple factors:
+
+- Model size (number of parameters)
+- Duration of training
+- Volume and type of training data
+- Hardware (GPU type, quantity, precision)
+
+**General Cost Insights**
+
+| Task Type | Description | Relative Cost | Hardware Requirement |
+|------------|--------------|----------------|----------------------|
+| **Text Generation** | Running inference on trained LLMs | Low | 1 GPU (7B model) / 8–16 GPUs (150B+ model) |
+| **Parameter-Efficient Fine-Tuning** | Training small subsets or adapters | Moderate | Few GPUs, few hours |
+| **Full Fine-Tuning** | Updating all parameters on labeled data | High | Many GPUs, several days |
+| **Continual Pretraining** | Updating all parameters on unlabeled data | Very High | Hundreds to thousands of GPUs, many days |
+
 
 # 5. Hallucination
 
