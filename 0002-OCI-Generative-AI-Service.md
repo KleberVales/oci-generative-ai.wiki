@@ -99,6 +99,21 @@ When using the Embeddings API in OCI:
 # 3. Training OCI
 
 ## 3.1 Train an LLM From Scratch
+
+Training your own LLM completely from scratch — rather than using an existing pre-trained foundation model — is generally not recommended, even if you have your own domain-specific data. The material lays out three major reasons why this is impractical for most organizations.
+
+- Extremely High Cost
+   - Training a 10B parameter model costs around **$1M**
+   - Requires massive datasets (e.g., LLaMA-2 trained on 2 trillion tokens ≈ 1 billion legal briefs)
+
+-  Need for Huge Labeled/Annotated Datasets
+   - Annotation requires categorized, tagged, and high-quality data
+   - Very time-consuming and expensive
+
+- Requires Deep Expertise
+   - Must understand model performance, hardware failures, monitoring, and limitations
+   - Pre-training is extremely complex
+
 ## 3.2 Three Ways to Customize LLMs
 
 ### 3.2.1 In-Context Learning (ICL) / Few-Shot Prompting
