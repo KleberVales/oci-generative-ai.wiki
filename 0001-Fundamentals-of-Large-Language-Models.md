@@ -73,6 +73,8 @@ In the context of LLMs, reasoning is the ability of a model to perform logical r
 
 ### 1.5 Retrieval-Augmented Generation (RAG)
 
+RAG (Retrieval-Augmented Generation) is a technique or architectural pattern that integrates LLM with external knowledge sources.
+
 
 # 2. Architectures
 
