@@ -44,6 +44,9 @@ LLMs (Large Language Models) are not fundamentally different from regular langua
 
 An LLM is a large-scale language model, based on a Transformer architecture, that probabilistically predicts the next word in a text, generating token-by-token responses in an autoregressive manner, from a fixed vocabulary learned during training with large volumes of data.
 
+### Tool Use and Reasoning
+
+
 # 2. Architectures
 
 ## 2.1 Transformer Architecture
@@ -68,4 +71,15 @@ An LLM is a large-scale language model, based on a Transformer architecture, tha
 
 # 5. Hallucination
 
+## 5.1 Overview
+## 5.2 Types of Hallucination
+## 5.3 Mitigation Techniques
+
 # 6. LLM Applications
+
+## 6.1 Code models
+## 6.2 Multi-Modal Models
+## 6.3 Language Agents
+
+
+
