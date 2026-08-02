@@ -134,8 +134,34 @@ The most likely word remains the most likely, but less likely words get higher w
 # 3. Prompting
 
 ## 2.1 Prompt definition
+
+Prompting refers to altering the content or structure of the input text given to a model in order to influence its output distribution.
+
+
 ## 2.2 Prompt Engineering
+
+Prompt engineering is the iterative process of refining prompts to produce desired outputs.
+
+### 2.2.1 In-Context Learning
+
+#### k-Shot Prompting
+
+#### Zero-Shot Prompting
+
+### 2.2.2 Chain-of-Thought Prompting (CoT)
+
+### 2.2.3 Least-to-Most Prompting
+
+### 2.2.4 Concept-Based Prompting (DeepMind)
+
+
 ## 2.3 Understand security prompt
+
+### 2.3.1 Prompt Injection
+
+### 2.3.2 Prompt Leakage
+
+### 2.3.3 Privacy Leakage
 
 # 4. Training
 
