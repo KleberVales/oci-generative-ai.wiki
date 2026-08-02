@@ -244,7 +244,77 @@ OCI Generative AI provides four dedicated AI cluster unit types, each tied to sp
   - `dedicated-unit-large-meta-count`
 
 ## 4.3 Cluster Sizing Requirements
+
+Below is how many units each model type requires for fine-tuning and hosting.
+
+## 3.1 Cohere Command R+ (08-2024)
+- Fine-tuning: ❌ Not supported
+- Hosting: 2 × Large Cohere Dedicated units
+
+## 3.2 Cohere Command R (08-2024)
+- Fine-tuning: 8 × Small Cohere units
+- Hosting: 1 × Small Cohere unit
+
+## 3.3 Meta Llama Models
+- Llama 3.3, 3.1 (70B), 3.2 Vision, 3.1 (405B)
+- Fine-tuning: 4 × Large Meta units
+- Hosting: 1 × Large Meta unit
+
+## 3.4 Cohere Embedding Models
+- Fine-tuning: ❌ Not supported
+- Hosting: 1 × Embed Cohere unit
+
 ## 4.4 Pricing Model
+
+- Scenario:
+Bob wants to:\
+Fine-tune a Cohere Command R (08-2024) model\
+Host the fine-tuned model for the entire month
+
+### 4.4.1 Fine-tuning Calculations
+- Requires: 8 Small Cohere units
+- Duration: 5 hours
+- Frequency: Once per week (4 times per month)
+
+```yaml
+
+Fine-tuning usage = 8 units × 5 hours × 4 weeks
+= 160 unit-hours
+
+```
+
+
+### 4.4.2 Hosting Calculations
+- Requires: 1 Small Cohere unit
+- Duration: Entire month (744 hours)
+
+```yaml
+
+Hosting usage = 1 unit × 744 hours
+= 744 unit-hours
+
+```
+
+
+### 4.4.3 Total Monthly Unit Usage
+
+```yaml
+
+160 (fine-tuning) + 744 (hosting) = 904 unit-hours
+
+```
+
+
+### 4.4.4 Cost Calculation
+- Assuming:
+Small Cohere Dedicated unit price: $6.50 per unit-hour
+
+```yaml
+
+Total monthly cost = 904 × $6.50
+≈ $5,876
+
+```
 
 # 5. Prompt Engineering
 
