@@ -45,6 +45,57 @@ Supports multi-turn chat—that is, it "remembers" previous prompts and response
 
 ## 2.3 Embedding Models
 
+An Embedding Model is a model (usually of encoder-only architecture) that converts text into vector numerical representations (embeddings), capturing the semantic meaning of that text—without generating new text as output.
+
+- Entrada: texto (palavra, frase, parágrafo ou documento).
+- Saída: um vetor numérico (não é texto!) — com dezenas, centenas ou milhares de dimensões.
+- Não gera respostas — apenas representa o texto matematicamente.
+
+### 2.3.1 Embedding Models Available in OCI Generative AI
+
+Modelo | Dimensões | Limite de tokens
+-- | -- | --
+cohere.embed-english | 1.024 | 512
+cohere.embed-english-lite | 384 (menor/mais rápido) | 512
+cohere.embed-multilingual | 1.024 | 512
+Cohere Embed v3 | 1.024 (v3-lite: 384) | 512
+
+### 2.3.2 Numerical Similarity
+
+Numerical similarity refers to how similar two vectors are to each other.
+
+**Similarity metrics**
+
+- Cosine Similarity
+
+   - Measures how similar two vectors are through the angle between them.
+   - It ignores the size (magnitude) of the vectors—only the direction matters.
+   - The smaller the angle between two vectors, the more semantically similar they are.
+
+- Dot Product Similarity
+
+   - It measures a combination of direction AND magnitude between two vectors.
+   - Unlike the cosine, the size of the vector matters here — "larger" vectors can generate higher similarity values, even if the direction is similar.
+
+### 2.3.3 Clustering Example
+
+One of the most powerful behaviors of embeddings is that, by converting text into numerical vectors that capture meaning, words and sentences with similar meanings naturally cluster together in the vector space—forming semantic clusters—even without any explicit instruction to do so. This principle applies to both individual words and entire sentences, allowing any type of text to be compared based on meaning, not on exact word matching.
+
+- Sentence embeddings map entire sentences into vectors
+- Similar sentences → similar vectors
+- Different sentences → different vectors
+
+### 2.3.4 Input Size Limits
+
+When using the Embeddings API in OCI:
+
+- Max 96 inputs per request
+- Each input must be < 512 tokens
+- You can embed:
+   - Single sentences
+   - Multiple paragraphs
+   - Files with multiple lines
+
 # 3. Training OCI
 
 ## 3.1 Train an LLM From Scratch
