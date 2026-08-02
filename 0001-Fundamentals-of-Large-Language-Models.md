@@ -217,9 +217,56 @@ Hallucination = Generated text that is not based on factual or training data.
 
 
 ## 5.2 Types of Hallucination
+
+- **Factual Errors**
+   - Statements that are **factually incorrect**.  
+     Example:  
+     > “In the United States, people gradually adopted the practice of driving on the left side of the road.”  
+     This is **false**, since the U.S. drives on the right.
+
+- **Subtle or Hidden Errors**
+   - Small mistakes that appear plausible but are **slightly inaccurate**.  
+     Example:  
+     > “Barack Obama was the first president of the United States.”  
+     This is incorrect, yet it looks grammatically and stylistically fine.
+
+- **Fluent but Misleading Text**
+   - Generated text that **sounds natural and confident**, but is not true or verifiable.
+
 ## 5.3 Mitigation Techniques
 
+### 5.3.1 Retrieval-Augmented Generation (RAG)
+
+- Combines the LLM with **external document retrieval**.
+- The model uses retrieved, relevant data to generate grounded responses.
+- Evidence shows RAG systems **hallucinate less** than zero-shot LLMs.
+
+### 5.3.2 Groundedness Measurement
+
+- Evaluates whether a generated sentence is **supported by reference documents**.  
+- Uses **Natural Language Inference (NLI)** models to test entailment:
+  - **Premise:** The document or factual data.
+  - **Hypothesis:** The generated sentence.
+  - **Goal:** Predict whether the premise *entails* (supports) the hypothesis.
+
+> Example NLI Model: **TRUE**  
+> - Performs well for groundedness verification.  
+> - Conservative in detecting support.
+
+### 5.3.3 Grounded Question Answering (QA)
+
+- Ensures that generated answers **cite sources**.  
+- Helps with **attribution** and **transparency** of model output.
+
+### 5.3.4 Citation and Attribution Systems
+
+- Require LLMs to **output references** or **justifications** alongside generated text.  
+- Promotes **accountability** and **traceability** of information.
+
+
 # 6. LLM Applications
+
+
 
 ## 6.1 Code models
 ## 6.2 Multi-Modal Models
