@@ -80,8 +80,39 @@ RAG (Retrieval-Augmented Generation) is a technique or architectural pattern tha
 
 ## 2.1 Transformer Architecture
 
+All modern LLMs are based on the Transformer architecture. It revolutionized Natural Language Processing (NLP) by introducing the concept of attention, which allows models to focus on relevant parts of the input sequence.
+
+Transformers are the backbone of encoders, decoders, and encoder-decoder models. These architectures correspond to two core capabilities of language models: Embedding (Encoders) and Text Generation (Decoders)
+
 ### 2.1.1 Encoder
+
+Encoders are designed to embed text, to convert a sequence of words into vector representations that capture the semantics (meaning) of the text.
+
 ### 2.1.2 Decoder
+
+Decoders are designed for text generation. They take a sequence of tokens and predict the next token based on the probability distribution of the vocabulary.
+
+**How Decoding Works**
+
+Step-by-Step Generation
+
+- LLMs generate text one word (token) at a time.
+- Each step produces a probability distribution over all vocabulary words.
+- The chosen word is appended to the input, and the process repeats.
+- The model stops when it selects the EOS (End Of Sequence) token.
+
+**Decoding Strategies**
+
+- Greedy Decoding
+
+Selects the highest probability word at each step. Deterministic — always produces the same output for the same input.\
+Produces safe and factual outputs, but can be repetitive or lack creativity.
+
+- Sampling-Based Decoding (Non-Deterministic)
+
+Instead of always picking the most likely word, randomly samples from the probability distribution.
+Introduces diversity and creativity in the generated text.
+
 ### 2.1.3 Encoder-Decoder
 
 ## 2.2 Temperature Parameter
