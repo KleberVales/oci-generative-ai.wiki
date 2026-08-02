@@ -29,12 +29,12 @@ These models interpret tokens (not words or characters) and generate natural, co
 
 ## 2.2 Chat Models
 
-Um Chat Model é um LLM (Large Language Model), geralmente de arquitetura decoder-only, treinado e otimizado especificamente para conversação — ou seja, para seguir instruções, manter contexto ao longo de múltiplas trocas de mensagens (multi-turno), e gerar respostas coerentes em linguagem natural.
+A Chat Model is a Large Language Model (LLM), usually of decoder-only architecture, trained and optimized specifically for conversation—that is, to follow instructions, maintain context across multiple message exchanges (multi-turn), and generate coherent responses in natural language.
 
-Características principais
+Key Features
 
-Construído para: conversação, seguimento de instruções (instruction following) e retenção de contexto.
-Suporta chat multi-turno — ou seja, ele "lembra" dos prompts e respostas anteriores dentro de uma mesma conversa (via histórico de conversação passado no contexto).
+Built for: conversation, instruction following, and context retention.
+Supports multi-turn chat—that is, it "remembers" previous prompts and responses within the same conversation (via conversation history passed in context).
 
 **Available Models:**
 | Model | Provider | Max Tokens | Description |
