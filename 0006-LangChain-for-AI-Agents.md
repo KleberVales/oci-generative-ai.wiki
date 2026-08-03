@@ -64,6 +64,7 @@ Interconnected components that work together
 
 ## 1.3 Models – Reasoning Engine
 
+The Model is the reasoning engine—the "brain"—of a LangChain application.\
 LangChain provides a unified interface—but model capabilities may still differ across providers.
 
 <img width="796" height="442" alt="Captura de tela 2026-08-01 075014" src="https://github.com/user-attachments/assets/e575b70d-39ec-4ecf-a154-b79a39fb00a2" />
