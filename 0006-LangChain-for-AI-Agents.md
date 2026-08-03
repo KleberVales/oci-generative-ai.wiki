@@ -134,7 +134,7 @@ Call any external service or endpoint
 
 ### 3.2.1 Anatomy an agent tool
 
-<img width="796" height="211" alt="Captura de tela 2026-08-01 081739" src="https://github.com/user-attachments/assets/0f16f9c0-e5d0-4c5f-87b0-41b811bfb5c9" />
+A LangChain tool consists of four essential components.
 
 --> **@tool Decorator** — registers this function as a tool the agent can discover and call.
 
@@ -144,6 +144,8 @@ Call any external service or endpoint
 
 --> **'''''...''''' Docstring** — the LLM reads this to decide when to use this tool.\
 Clear description = accurate tool selection.
+
+<img width="796" height="211" alt="Captura de tela 2026-08-01 081739" src="https://github.com/user-attachments/assets/0f16f9c0-e5d0-4c5f-87b0-41b811bfb5c9" />
 
 |What the LLM sees: The framework converts your decorated function into a JSON schema — <br><br>{"name": "add", "description": "Add two numbers...", "parameters": {"a": {"type": "number"}, "b": {"type": "number"}}|
 |---|
