@@ -25,6 +25,7 @@
 
 ## 4.1 Overview
 ## 4.2 Cluster Unit Types
+### 4.2.1 Large Cohere Dedicated
 ### 4.2.2 Small Cohere Dedicated
 ### 4.2.3 Embed Cohere Dedicated
 ### 4.2.4 Large Meta Dedicated
