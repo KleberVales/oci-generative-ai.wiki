@@ -85,8 +85,6 @@ Llama, Mistral
 
 Prompts are reusable templates with placeholders. They let you build dynamic instructions for the LLM.
 
-<img width="747" height="390" alt="Captura de tela 2026-08-01 075329" src="https://github.com/user-attachments/assets/dd3270cb-05ad-44b9-8eac-ec4ef0c09ca6" />
-
 **PromptTemplate**\
 For simple text input/output tasks with variable placeholders
 
@@ -95,6 +93,8 @@ For chat models with System, Human, and AI message roles
 
 **Few-Shot Prompts**\
 Include examples in the prompt to improve output quality
+
+<img width="747" height="390" alt="Captura de tela 2026-08-01 075329" src="https://github.com/user-attachments/assets/dd3270cb-05ad-44b9-8eac-ec4ef0c09ca6" />
 
 ## 1.5 Chains — Connecting the Pieces
 
