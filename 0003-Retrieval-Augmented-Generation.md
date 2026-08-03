@@ -19,5 +19,16 @@
 ### 1.6.3 Storing Embeddings
 ### 1.6.4 Example Workflow: Embedding and Storing Chunks
 ### 1.6.5 Pseudocode
+## 1.7 Retrieval and Generation
+### 1.7.1 Retrieval Process
+### 1.7.2 Similarity Measures
+### 1.7.3 Indexing for Efficient Retrieval
+### 1.7.4 Common Index Types
+### 1.7.5 Example Workflow: Retrieval Code
+### 1.7.6 Pseudocode
 
 # 2. LangChain
+
+
+
+
