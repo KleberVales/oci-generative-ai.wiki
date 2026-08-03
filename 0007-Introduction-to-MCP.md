@@ -1,6 +1,49 @@
 # 1. What is Model Context Protocol
 
 ## 1.1 What is MCP?
+## 1.2 The Problem MCP Solves
+## 1.3 MCP Architecture
+
+# 2. MCP Core Components
+
+## 2.1 Core primitives 
+## 2.2 The MCP Connection Lifecycle
+## 2.3 MCP uses JSON-RPC 2.0
+## 2.4 MCP Method #1: tools/list
+## 2.5 MCP Method #2: tools/call
+## 2.6 MCP Transport Mechanisms
+
+# 3. Add MCP Server to your first Agent
+
+## 3.1 Before MCP: First Agent
+## 3.2 After MCP: Two separate files (Client, Server)
+## 3.3 MCP Server
+## 3.4 Agent (MCP Client) connects to the MCP Server
+## 3.5 Agent (MCP Client) discovers (and call) tools from MCP Server
+## 3.6 After MCP: Agent Architecture
+## 3.7 After MCP: What Changed (Tool Execution)
+## 3.8 What Your Agent App No Longer Needs To Do
+## 3.9 From the LLM's Point of View
+## 3.10 Why MCP makes your Agent better
+## 3.11 When Does MCP Actually Help?
+
+# 4. Demo: MCP server with LangChain Client and Codex
+
+# 5. Real-world MCP Walkthrough
+
+## 5.1 From Sandbox to Real World MCP
+## 5.2 Different Boundaries – Math vs Oracle Usage MCP server
+## 5.3 OCI Usage MCP Server Details
+
+# 6. Demo: Real World MCP Server
+
+
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+
+
+# 1. What is Model Context Protocol
+
+## 1.1 What is MCP?
 
 An open standard that provides a universal interface for AI applications to connect with external tools, data sources, and systems — securely and consistently.
 
