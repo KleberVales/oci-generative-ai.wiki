@@ -29,6 +29,24 @@
 
 # 2. LangChain
 
+## 2.1 Overview
+## 2.2 LangChain Integration
+### 2.2.1 Key LangChain Components
+### 2.2.2 LLMs vs Chat Models in LangChain
+## 2.3 Prompts in LangChain
+### 2.3.1 PromptTemplate
+### 2.3.2 ChatPromptTemplate
+## 2.4 Chains
+### 2.4.1 LCEL (LangChain Expression Language)
+### 2.4.2 Python Chain Classes (e.g., LLMChain)
+## 2.5 How Prompts, Models, and Chains Work Together
+## 2.6 Memory in LangChain
+## 2.7 Oracle 23ai as a Vector Store
+## 2.8 Using OCI Generative AI with Oracle 23ai
+### 2.8.1 Generating Embeddings Outside the Database
+### 2.8.2 SELECT AI in Oracle 23ai
+### 2.8.3 LangChain + OCI Generative AI + Oracle 23ai
+
 
 
 
