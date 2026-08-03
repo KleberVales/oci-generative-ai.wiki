@@ -54,6 +54,8 @@ Build, deploy and govern AI applications at scale.
 
 # 4. Agentic AI for Enterprises
 
+# 5. OCI Enterprise AI Agents Building Blocks
+
 OCI Responses API, Tools, Memory and Lower-level APIs
 
 ## 4.1 The OCI Responses API
@@ -73,9 +75,43 @@ OCI Responses API, Tools, Memory and Lower-level APIs
 <img width="1482" height="431" alt="Captura de tela 2026-08-03 080933" src="https://github.com/user-attachments/assets/50bcad2e-c9aa-4744-907f-3a3c8da80517" />
  Blocks
 
-# 5. OCI Enterprise AI Agents Building Blocks
+
+
 # 6. Getting Started with OCI Enterprise AI Agents
+
+First Agent with OCI Responses API
+
+## 5.1 Getting Started
+
+<img width="1455" height="601" alt="Captura de tela 2026-08-03 081321" src="https://github.com/user-attachments/assets/793f3408-97d6-43f2-9274-6604aee0a882" />
+
+## 5.2 Setting Up Authentication
+
+<img width="1365" height="670" alt="Captura de tela 2026-08-03 081411" src="https://github.com/user-attachments/assets/cc3cfbdd-0965-46fd-8dde-ccb8a881822e" />
+
+## 5.3 Your First Agent — Simple Chat
+
+<img width="1211" height="745" alt="Captura de tela 2026-08-03 081439" src="https://github.com/user-attachments/assets/12929bda-a891-4456-a138-edf032ae4344" />
+
+---
+
+<img width="1490" height="846" alt="Captura de tela 2026-08-03 081536" src="https://github.com/user-attachments/assets/fc6b7b56-325f-4123-8c7b-228911075bbb" />
+
 # 7. Demo: OCI Enterprise AI Agents
+
 # 8. OCI Enterprise AI Agents - Deploy and Scale
+
+From local development to production agents
+
+## 8.1 Two approaches to OCI Enterprise AI Agents
+
+<img width="1482" height="580" alt="Captura de tela 2026-08-03 082113" src="https://github.com/user-attachments/assets/d4556273-fae1-482e-a920-d063e7fff7f1" />
+
+## 8.2 Deploying Agents — From Local Dev to Production
+
+<img width="1468" height="632" alt="Captura de tela 2026-08-03 082143" src="https://github.com/user-attachments/assets/c225bc5b-0d80-4992-9da6-e7d9da93e11d" />
+
+
+
 
 
