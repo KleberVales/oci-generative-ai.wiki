@@ -53,7 +53,17 @@ Build, deploy and govern AI applications at scale.
 
 
 # 4. Agentic AI for Enterprises
+
+OCI Responses API, Tools, Memory and Lower-level APIs
+
+## 4.1 The OCI Responses API
+## 4.2 Agent Tools — Your Agent's Superpowers
+## 4.3 Agent Memory — Remembering Context
+## 4.4 Agent Lower-Level Building Blocks
+
 # 5. OCI Enterprise AI Agents Building Blocks
 # 6. Getting Started with OCI Enterprise AI Agents
 # 7. Demo: OCI Enterprise AI Agents
 # 8. OCI Enterprise AI Agents - Deploy and Scale
+
+
