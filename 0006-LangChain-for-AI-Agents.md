@@ -50,6 +50,8 @@ Definition and LangChain building blocks
 
 An open-source framework that connects Large Language Models with the outside world — tools, data, APIs, and each other.
 
+### 1.1.1 Core Capabilities
+
 <img width="1440" height="382" alt="Captura de tela 2026-08-01 074642" src="https://github.com/user-attachments/assets/08996a64-4ff1-423a-80bc-9959c1c6b3e3" />
 
 ## 1.2 LangChain Ecosystem
