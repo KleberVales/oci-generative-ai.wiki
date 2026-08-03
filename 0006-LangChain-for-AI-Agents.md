@@ -58,6 +58,8 @@ An open-source framework that connects Large Language Models with the outside wo
 
 Interconnected components that work together
 
+### 1.2.1 four main components
+
 <img width="1435" height="371" alt="Captura de tela 2026-08-01 074827" src="https://github.com/user-attachments/assets/60cc9d8e-b333-42ce-8e72-9c2e6232e0e8" />
 
 ## 1.3 Models – Reasoning Engine
