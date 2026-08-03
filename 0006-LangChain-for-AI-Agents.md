@@ -1,4 +1,43 @@
 # 1. Introduction to LangChain
+## 1.1 What is LangChain?
+## 1.2 LangChain Ecosystem
+## 1.3 Models – Reasoning Engine
+## 1.4 Prompt Template – Steering the Model
+## 1.5 Chains — Connecting the Pieces
+
+# 2. Demo: LangChain Building Blocks
+# 3. Building your first agent using LangChain
+## 3.1 What makes an AI Agent?
+## 3.2 Tools — Giving LLMs Superpowers
+### 3.2.1 Anatomy an agent tool
+### 3.2.2 Python Essentials You'll Need
+## 3.3 The ReAct pattern
+## 3.4 Build your first agent
+
+# 4. Demo: Building your first AI Agent
+# 5. LangChain Agent under the hood - Part 1
+## 5.1 User runs the Python code
+## 5.2 LangChain calls Model API
+## 5.3 Model Returns a Tool Call #1
+## 5.4 LangChain interprets the response
+### 5.4.1 LangChain maps Tool name to real Python function reference
+## 5.5 LangChain executes the Python Function (Multiply)
+## 5.6 LangChain sends the Tool#1 result back
+
+# 6. LangChain Agent under the hood - Part 2
+
+## 5.7 Model reasons and requests Tool #2
+## 5.8 LangChain (interprets) and executes Python Function #2
+## 5.9 LangChain returns Tool #2 result
+## 5.10 Model generates final answer
+## 5.11 Python prints the result
+
+
+
+
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\
+
+# 1. Introduction to LangChain
 
 Definition and LangChain building blocks
 
