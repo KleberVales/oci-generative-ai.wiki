@@ -1,6 +1,50 @@
 # 1. What is an AI Agent
 
 ## 1.1 Chatbot vs Workflow vs AI Agent
+## 1.2 What is an AI Agent?
+## 1.3 The Agent Execution Loop
+### 1.3.1 Workflow
+
+# 2. AI Agent Core Components
+## 2.1 The Three Core Components of every agent 
+## 2.2 LLM — Agent's Brain
+## 2.3 Tools - Agents Hands
+## 2.4 Loop (Orchestration) — Agent's Nervous System
+
+# 3. Reasoning Patterns
+## 3.1 Major Reasoning Framework
+## 3.2 Chain of Thought (CoT): Thinking Step by Step
+## 3.3 CoT Limitations for Agents
+## 3.4 ReAct: Reasoning + Acting in a Loop
+
+# 4. Your First AI Agent Walkthrough
+## 4.1 Agent Framework
+### 4.1.1 Step 1: Pick AI brain
+### 4.1.2 Step 2: Define 4 tools
+#### 4.1.2.1 Python Essentials You'll Need
+#### 4.1.2.2 Anatomy of an Agent Tool
+#### 4.1.2.3 build the agent's toolbox
+### 4.1.3 Step 3: create_agent
+#### 4.1.3.1 Agent's Secret: a reasoning loop
+### 4.1.4 Step 4: Ask questions
+## 4.2 Question 1: "What is 42 + 58?"
+## 4.3 Question 2: "15 × 8, then ÷ 3"
+## 4.4 Question 3: rectangle area + square root
+
+# 5. Safety and Guardrails
+## 5.1 Real-World Agent Attacks: These Already Happened
+## 5.2 AI Agent Threat Model: What Can Go Wrong
+## 5.3 Defense in Depth: Layered Guardrails Architecture
+
+
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+
+
+
+
+# 1. What is an AI Agent
+
+## 1.1 Chatbot vs Workflow vs AI Agent
 
 Classical AI definition: an agent is any system that perceives an environment and acts within it.
 
