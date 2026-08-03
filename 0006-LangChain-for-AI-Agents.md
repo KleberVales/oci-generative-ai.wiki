@@ -100,6 +100,8 @@ Include examples in the prompt to improve output quality
 
 The "Chain" in LangChain. Pipe data through a sequence of steps.
 
+**Simple chain:**
+
 <img width="1417" height="127" alt="Captura de tela 2026-08-01 075715" src="https://github.com/user-attachments/assets/2450c579-6f12-4176-9e47-821ea6aca721" />
 
 **LangChain Expression Language (LCEL)**
