@@ -67,8 +67,6 @@ Interconnected components that work together
 The Model is the reasoning engine—the "brain"—of a LangChain application.\
 LangChain provides a unified interface—but model capabilities may still differ across providers.
 
-<img width="796" height="442" alt="Captura de tela 2026-08-01 075014" src="https://github.com/user-attachments/assets/e575b70d-39ec-4ecf-a154-b79a39fb00a2" />
-
 **OpenAI**\
 GPT-5.5, GPT-40
 
@@ -80,6 +78,8 @@ Gemini 2.5
 
 **Open Source**\
 Llama, Mistral
+
+<img width="796" height="442" alt="Captura de tela 2026-08-01 075014" src="https://github.com/user-attachments/assets/e575b70d-39ec-4ecf-a154-b79a39fb00a2" />
 
 ## 1.4 Prompt Template – Steering the Model
 
