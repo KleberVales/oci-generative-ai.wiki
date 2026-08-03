@@ -1,4 +1,5 @@
 # 1. Introduction to LangChain
+
 ## 1.1 What is LangChain?
 ## 1.2 LangChain Ecosystem
 ## 1.3 Models – Reasoning Engine
@@ -6,7 +7,9 @@
 ## 1.5 Chains — Connecting the Pieces
 
 # 2. Demo: LangChain Building Blocks
+
 # 3. Building your first agent using LangChain
+
 ## 3.1 What makes an AI Agent?
 ## 3.2 Tools — Giving LLMs Superpowers
 ### 3.2.1 Anatomy an agent tool
@@ -15,7 +18,9 @@
 ## 3.4 Build your first agent
 
 # 4. Demo: Building your first AI Agent
+
 # 5. LangChain Agent under the hood - Part 1
+
 ## 5.1 User runs the Python code
 ## 5.2 LangChain calls Model API
 ## 5.3 Model Returns a Tool Call #1
