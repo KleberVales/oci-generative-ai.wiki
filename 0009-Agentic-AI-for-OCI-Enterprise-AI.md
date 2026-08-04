@@ -20,8 +20,6 @@
 
 # 5. OCI Enterprise AI Agents Building Blocks
 
-# 5.1 
-
 ## 5.1 The OCI Responses API
 ## 5.2 Agent Tools — Your Agent's Superpowers
 ## 5.3 Agent Memory — Remembering Context
