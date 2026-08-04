@@ -55,6 +55,14 @@ An open standard that provides a universal interface for AI applications to conn
 
 ## 1.3 MCP Architecture
 
+The MCP architecture consists of three main participants:
+
+- Host: The Host is the AI application that the user interacts with.
+- MCP Client: Each MCP Client maintains a dedicated one-to-one connection with an MCP Server.
+- MCP Server: An MCP Server exposes resources that the AI can use.
+
+These components work together to allow AI applications to access external capabilities in a standardized way.
+
 <img width="1242" height="535" alt="Captura de tela 2026-08-01 101522" src="https://github.com/user-attachments/assets/fcafc5a8-fc3c-426c-9d86-c0f2834ddd44" />
 
 
