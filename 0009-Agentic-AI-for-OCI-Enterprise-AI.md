@@ -20,16 +20,18 @@
 
 # 5. OCI Enterprise AI Agents Building Blocks
 
-## 4.1 The OCI Responses API
-## 4.2 Agent Tools — Your Agent's Superpowers
-## 4.3 Agent Memory — Remembering Context
-## 4.4 Agent Lower-Level Building
+# 5.1 
+
+## 5.1 The OCI Responses API
+## 5.2 Agent Tools — Your Agent's Superpowers
+## 5.3 Agent Memory — Remembering Context
+## 5.4 Agent Lower-Level Building
 
 # 6. Getting Started with OCI Enterprise AI Agents
 
-## 5.1 Getting Started
-## 5.2 Setting Up Authentication
-## 5.3 Your First Agent — Simple Chat
+## 6.1 Getting Started
+## 6.2 Setting Up Authentication
+## 6.3 Your First Agent — Simple Chat
 
 # 7. Demo: OCI Enterprise AI Agents
 
@@ -109,19 +111,19 @@ Build, deploy and govern AI applications at scale.
 
 OCI Responses API, Tools, Memory and Lower-level APIs
 
-## 4.1 The OCI Responses API
+## 5.1 The OCI Responses API
 
 <img width="1202" height="648" alt="Captura de tela 2026-08-03 080738" src="https://github.com/user-attachments/assets/f77c58c2-1d7c-4835-ac55-da8ff4b44be2" />
 
-## 4.2 Agent Tools — Your Agent's Superpowers
+## 5.2 Agent Tools — Your Agent's Superpowers
 
 <img width="1090" height="480" alt="Captura de tela 2026-08-03 080830" src="https://github.com/user-attachments/assets/d07594b7-6125-4121-b1ac-2fb0c0571ac6" />
 
-## 4.3 Agent Memory — Remembering Context
+## 5.3 Agent Memory — Remembering Context
 
 <img width="1353" height="605" alt="Captura de tela 2026-08-03 080905" src="https://github.com/user-attachments/assets/59a80252-c7af-43b0-adb1-b441df5a51b5" />
 
-## 4.4 Agent Lower-Level Building
+## 5.4 Agent Lower-Level Building
 
 <img width="1482" height="431" alt="Captura de tela 2026-08-03 080933" src="https://github.com/user-attachments/assets/50bcad2e-c9aa-4744-907f-3a3c8da80517" />
  Blocks
@@ -132,15 +134,15 @@ OCI Responses API, Tools, Memory and Lower-level APIs
 
 First Agent with OCI Responses API
 
-## 5.1 Getting Started
+## 6.1 Getting Started
 
 <img width="1455" height="601" alt="Captura de tela 2026-08-03 081321" src="https://github.com/user-attachments/assets/793f3408-97d6-43f2-9274-6604aee0a882" />
 
-## 5.2 Setting Up Authentication
+## 6.2 Setting Up Authentication
 
 <img width="1365" height="670" alt="Captura de tela 2026-08-03 081411" src="https://github.com/user-attachments/assets/cc3cfbdd-0965-46fd-8dde-ccb8a881822e" />
 
-## 5.3 Your First Agent — Simple Chat
+## 6.3 Your First Agent — Simple Chat
 
 <img width="1211" height="745" alt="Captura de tela 2026-08-03 081439" src="https://github.com/user-attachments/assets/12929bda-a891-4456-a138-edf032ae4344" />
 
