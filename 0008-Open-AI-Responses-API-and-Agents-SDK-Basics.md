@@ -31,9 +31,9 @@
 
 # 8. Guardrails and Safety
 
-## 7.3 Guardrails — Keeping Agents Safe
-## 7.4 Guardrail Code Example
-## 7.5 Tracing — See What Your Agent Did
+## 8.1 Guardrails — Keeping Agents Safe
+## 8.2 Guardrail Code Example
+## 8.3 Tracing — See What Your Agent Did
 
 # 9. Putting it All Together
 
