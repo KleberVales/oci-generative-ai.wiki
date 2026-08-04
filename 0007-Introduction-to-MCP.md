@@ -90,6 +90,10 @@ These components work together to allow AI applications to access external capab
 
 ## 2.6 MCP Transport Mechanisms
 
+While JSON-RPC 2.0 defines the message format, it does not specify how messages travel between the client and server.
+
+MCP supports two transport mechanisms.
+
 <img width="1267" height="542" alt="Captura de tela 2026-08-01 102315" src="https://github.com/user-attachments/assets/a83ba21f-b3ff-49ed-a1e8-409b19694615" />
 
 
