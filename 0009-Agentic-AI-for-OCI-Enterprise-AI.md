@@ -80,6 +80,14 @@
 
 # 3. Introduction to OCI Enterprise AI Platform
 
+It is Oracle's platform for building, deploying, and governing AI applications at scale.
+
+It is structured in three main layers:
+
+- Models → “brain layer”, access to cutting-edge models (OpenAI, Google, Meta, Cohere, etc.) via a unified API.
+- Agents Service → “action layer”, allows you to create and orchestrate agents with standard protocols such as MCP.
+- Governance → “trust layer”, ensures security, compliance, and access control.
+
 Build, deploy and govern AI applications at scale.
 
 ## 3.1 OCI Enterprise AI Platform
