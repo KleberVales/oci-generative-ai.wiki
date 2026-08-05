@@ -16,7 +16,11 @@
 ## 3.3 OCI Enterprise AI Models — Serving Mode
 ## 3.4 OCI Enterprise AI Governance
 
-# 4. Agentic AI for Enterprises
+# 4. Introduction to OCI Enterprise AI Agents
+
+## 4.1 OCI Enterprise AI Agents
+## 4.2 Two approaches to building with OCI Enterprise AI Agents
+## 4.3 OCI Enterprise AI Agents — Lifecycle + Runtime, delivered
 
 # 5. OCI Enterprise AI Agents Building Blocks
 
