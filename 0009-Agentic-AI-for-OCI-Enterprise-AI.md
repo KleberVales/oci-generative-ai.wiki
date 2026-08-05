@@ -108,9 +108,6 @@ It is structured in three main layers:
 
 <img width="1433" height="665" alt="Captura de tela 2026-08-02 100940" src="https://github.com/user-attachments/assets/b01e70a5-daa0-434b-ab3e-1767a9617b44" />
 
----
-
-<img width="1375" height="642" alt="Captura de tela 2026-08-02 101010" src="https://github.com/user-attachments/assets/47ef2f31-9424-4618-ae8d-d154d9eff05d" />
 
 ## 3.4 OCI Enterprise AI Governance
 
@@ -118,6 +115,18 @@ It is structured in three main layers:
 
 
 # 4. Agentic AI for Enterprises
+
+## 4.1 OCI Enterprise AI Agents
+
+<img width="1375" height="642" alt="Captura de tela 2026-08-02 101010" src="https://github.com/user-attachments/assets/47ef2f31-9424-4618-ae8d-d154d9eff05d" />
+
+## 4.2 Two approaches to building with OCI Enterprise AI Agents
+
+<img width="1513" height="592" alt="Captura de tela 2026-08-05 093803" src="https://github.com/user-attachments/assets/55c772b7-43e3-45ae-acfa-8b8ac51b76fb" />
+
+## 4.3 OCI Enterprise AI Agents — Lifecycle + Runtime, delivered
+
+<img width="1447" height="635" alt="Captura de tela 2026-08-05 093829" src="https://github.com/user-attachments/assets/65425604-305f-4191-b22d-b22bdd80547d" />
 
 # 5. OCI Enterprise AI Agents Building Blocks
 
