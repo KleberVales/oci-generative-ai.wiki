@@ -114,7 +114,7 @@ It is structured in three main layers:
 <img width="1331" height="636" alt="Captura de tela 2026-08-02 101047" src="https://github.com/user-attachments/assets/d9fce675-88c2-4a45-b7fa-1c3f64b968f0" />
 
 
-# 4. Agentic AI for Enterprises
+# 4. Introduction to OCI Enterprise AI Agents
 
 ## 4.1 OCI Enterprise AI Agents
 
