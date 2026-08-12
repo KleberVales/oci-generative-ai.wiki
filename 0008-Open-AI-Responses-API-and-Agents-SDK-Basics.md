@@ -92,6 +92,8 @@
 
 <p align="justify">The OpenAI Agents SDK is a framework (in Python) that simplifies the creation of AI agents that can use tools, coordinate multiple agents, and autonomously perform complex tasks. It is built on top of the OpenAI Responses API, meaning it manages the entire agent "lifecycle" behind the scenes.</p>
 
+<p align="justify">The SDK is structured around six fundamental concepts that you need to understand to build powerful agents:</p>
+
 <img width="1478" height="675" alt="Captura de tela 2026-08-01 184304" src="https://github.com/user-attachments/assets/ac6795ad-ee01-4f47-b968-c4366ee6742c" />
 
 ## 4.2 Your first agent
