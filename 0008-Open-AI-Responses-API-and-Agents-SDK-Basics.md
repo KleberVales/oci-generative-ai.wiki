@@ -121,11 +121,9 @@ No OpenAI Agents SDK, existem três tipos de ferramentas disponíveis:
 
 <p align="justify">These are ready-to-use tools provided directly by OpenAI. You don't need to write code for them; simply add them to the agent's tool list with a single line of code.</P>
 
-Web Search Tool: Allows the agent to search the internet in real time for up-to-date information.
-
-Code Interpreter Tool: Allows the agent to execute Python code to perform calculations, process data, or solve complex problems.
-
-File Search Tool: Allows the agent to search documents you have uploaded, extracting specific information from them.
+- Web Search Tool: Allows the agent to search the internet in real time for up-to-date information.
+- Code Interpreter Tool: Allows the agent to execute Python code to perform calculations, process data, or solve complex problems.
+- File Search Tool: Allows the agent to search documents you have uploaded, extracting specific information from them.
 
 ## 6.2 Building a Function Tool
 
