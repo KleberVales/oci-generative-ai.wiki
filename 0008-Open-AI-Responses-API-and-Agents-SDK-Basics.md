@@ -109,6 +109,8 @@
 
 # 6. Tools and Function Calling
 
+Tools are what transform an agent from a simple chatbot into a truly powerful and actionable assistant. Without tools, the agent only generates text based on what it learned during training. With tools, it can interact with the outside world, perform calculations, search for up-to-date information, process files, and much more.
+
 ## 6.1 Tools — Giving Agents Superpowers
 
 <img width="1517" height="642" alt="Captura de tela 2026-08-01 184749" src="https://github.com/user-attachments/assets/840109e6-aba2-400e-a565-4b8136174925" />
