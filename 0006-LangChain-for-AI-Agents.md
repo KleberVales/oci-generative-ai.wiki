@@ -62,7 +62,7 @@ Interconnected components that work together
 
 <img width="1435" height="371" alt="Captura de tela 2026-08-01 074827" src="https://github.com/user-attachments/assets/60cc9d8e-b333-42ce-8e72-9c2e6232e0e8" />
 
-## 1.3 steps use langchain
+## 1.3 Chains
 
 
 ### 1.3.1 Prompt Template – Steering the Model1
