@@ -4,7 +4,7 @@
 
 ## 2.1 The question every beginner hits
 ## 2.2 The car analogy
-## 2.3 Agent atack
+## 2.3 Agent Stack
 ## 2.4 Inside the runtime — things you didn't write
 ## 2.5 Two paths to production
 ## 2.6 Key takeaway
