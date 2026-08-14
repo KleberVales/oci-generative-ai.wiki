@@ -64,7 +64,23 @@ Interconnected components that work together
 
 ## 1.3 steps use langchain
 
-### 1.3.1 Models – Reasoning Engine
+
+### 1.3.1 Prompt Template – Steering the Model1
+
+Prompts are reusable templates with placeholders. They let you build dynamic instructions for the LLM.
+
+**PromptTemplate**\
+For simple text input/output tasks with variable placeholders
+
+**ChatPromptTemplate**\
+For chat models with System, Human, and AI message roles
+
+**Few-Shot Prompts**\
+Include examples in the prompt to improve output quality
+
+<img width="747" height="390" alt="Captura de tela 2026-08-01 075329" src="https://github.com/user-attachments/assets/dd3270cb-05ad-44b9-8eac-ec4ef0c09ca6" />
+
+### 1.3.2 Models – Reasoning Engine
 
 The Model is the reasoning engine—the "brain"—of a LangChain application.\
 LangChain provides a unified interface—but model capabilities may still differ across providers.
@@ -83,20 +99,6 @@ Llama, Mistral
 
 <img width="796" height="442" alt="Captura de tela 2026-08-01 075014" src="https://github.com/user-attachments/assets/e575b70d-39ec-4ecf-a154-b79a39fb00a2" />
 
-### 1.3.2 Prompt Template – Steering the Model
-
-Prompts are reusable templates with placeholders. They let you build dynamic instructions for the LLM.
-
-**PromptTemplate**\
-For simple text input/output tasks with variable placeholders
-
-**ChatPromptTemplate**\
-For chat models with System, Human, and AI message roles
-
-**Few-Shot Prompts**\
-Include examples in the prompt to improve output quality
-
-<img width="747" height="390" alt="Captura de tela 2026-08-01 075329" src="https://github.com/user-attachments/assets/dd3270cb-05ad-44b9-8eac-ec4ef0c09ca6" />
 
 ### 1.3.3 Chains — Connecting the Pieces
 
