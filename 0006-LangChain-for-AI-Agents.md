@@ -158,6 +158,22 @@ Before writing code, you decide how much autonomy the agent needs:
 
    - When: High-stakes decisions, code synthesis, or complex planning.
 
+### 3.1.1 The ReAct pattern
+
+<img width="1008" height="482" alt="Captura de tela 2026-08-01 082753" src="https://github.com/user-attachments/assets/dd882879-1b68-436c-babc-0d527e01647c" />
+
+```mermaid
+flowchart TB
+    U["User: What's the weather in Seattle?"]
+
+    R1["Agent Reasons: I need current weather data.\nI'll use the weather tool."]
+    A["Agent Acts: Call search_weather with city='Seattle'"]
+    O["Agent Observes: Got result: '55°F, cloudy'"]
+    R2["Reason (Again): I have the answer.\nReturn to user."]
+
+    U --> R1 --> A --> O --> R2
+```
+
 ## 3.2 Tools — Giving LLMs Superpowers
 
 Tools are functions that an LLM can call during its reasoning process. They extend the model beyond text generation into real-world actions.
@@ -217,22 +233,8 @@ The agent reads these hints to construct valid tool calls – wrong types = brok
 -> float after the parameters tells the agent what kind of data the tool sends back.\
 Helps the agent plan how to use one tool’s output as another tool’s input.
 
-## 3.3 The ReAct pattern
 
-<img width="1008" height="482" alt="Captura de tela 2026-08-01 082753" src="https://github.com/user-attachments/assets/dd882879-1b68-436c-babc-0d527e01647c" />
-
-```mermaid
-flowchart TB
-    U["User: What's the weather in Seattle?"]
-
-    R1["Agent Reasons: I need current weather data.\nI'll use the weather tool."]
-    A["Agent Acts: Call search_weather with city='Seattle'"]
-    O["Agent Observes: Got result: '55°F, cloudy'"]
-    R2["Reason (Again): I have the answer.\nReturn to user."]
-
-    U --> R1 --> A --> O --> R2
-```
-## 3.4 Build your first agent
+## 3.3 Build your first agent
 
 ```bash
 # 1. Create a virtual environment
