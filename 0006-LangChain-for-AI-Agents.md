@@ -130,9 +130,33 @@ The "Chain" in LangChain. Pipe data through a sequence of steps.
 
 How agents reason, plan, and decide what to do next including patterns like ReAct and multi-step reasoning.
 
-## 3.1 What makes an AI Agent?
+## 3.1 Reasoning pattern
 
-<img width="1368" height="480" alt="Captura de tela 2026-08-01 081452" src="https://github.com/user-attachments/assets/0fb31b4a-0917-4653-8fb3-7d00970028e5" />
+Before writing code, you decide how much autonomy the agent needs:
+
+- CoT - Chain of Thought:
+
+   - Pattern: Prompting the model to think step-by-step in a single pass.
+
+   - When: You don't need external systems, or you only need a single deterministic API call at the very end.
+
+- ReAct - Reason + Act:
+
+   - Pattern: Thought → Action → Observation → Thought
+
+   - When: The agent doesn't know in advance how many steps it will take or which tools it will need. It must inspect tool output and adapt.
+
+- Plan-and-Execute / Decomposition:
+
+   - Pattern: First generate a full execution plan ($Step\ 1, Step\ 2, Step\ 3$), then run tools sequentially or in parallel, then synthesize.
+
+   - When: Complex workflows where pure ReAct might lose context or loop infinitely.
+
+- Tree of Thoughts:
+
+   - Pattern: Generate multiple paths, score them, and backtrack if a path fails.
+
+   - When: High-stakes decisions, code synthesis, or complex planning.
 
 ## 3.2 Tools — Giving LLMs Superpowers
 
@@ -154,13 +178,13 @@ Call any external service or endpoint
 
 A LangChain tool consists of four essential components.
 
---> **@tool Decorator** — registers this function as a tool the agent can discover and call.
+- @tool Decorator: registers this function as a tool the agent can discover and call.
 
---> **a: float Type hints** — tells the LLM what data types to pass (auto-generates JSON schema).
+- a: float Type hints: tells the LLM what data types to pass (auto-generates JSON schema).
 
---> **-> float Return type** — tells the agent what kind of data the tool sends back.
+- float Return type: tells the agent what kind of data the tool sends back.
 
---> **'''''...''''' Docstring** — the LLM reads this to decide when to use this tool.\
+- '''''...''''' Docstring: the LLM reads this to decide when to use this tool.\
 Clear description = accurate tool selection.
 
 <img width="796" height="211" alt="Captura de tela 2026-08-01 081739" src="https://github.com/user-attachments/assets/0f16f9c0-e5d0-4c5f-87b0-41b811bfb5c9" />
