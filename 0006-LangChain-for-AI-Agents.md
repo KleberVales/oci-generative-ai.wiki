@@ -208,8 +208,6 @@ Clear description = accurate tool selection.
 |What the LLM sees: The framework converts your decorated function into a JSON schema — <br><br>{"name": "add", "description": "Add two numbers...", "parameters": {"a": {"type": "number"}, "b": {"type": "number"}}|
 |---|
 
-### 3.2.2 Python Essentials You'll Need
-
 A quick refresher on the Python features used in the agent code that follows.
 
 **Decorators (@tool)**
