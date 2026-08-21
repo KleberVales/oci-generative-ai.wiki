@@ -244,10 +244,45 @@ As parameters are altered, the distribution over words changes — ideally impro
 
 ## 4.2 Major Training Approaches
 
-### 4.2.1 Fine-Tuning (Full Fine-Tuning)
-### 4.2.2 Parameter-Efficient Fine-Tuning (PEFT)
-### 4.2.3 Soft Prompting
-### 4.2.4 Continual Pretraining
+There are several ways to modify or train a model’s parameters.  
+The four main methods discussed are:
+
+### 3.1 Fine-Tuning (Full Fine-Tuning)
+- Common method around **2019** for adapting models like **BERT**.
+- Uses a **pre-trained model** and a **labeled dataset** for a specific task.
+- **All parameters** of the model are updated during training.
+- Produces good task-specific performance but is **computationally expensive**, especially for large models.
+
+
+### 3.2 Parameter-Efficient Fine-Tuning (PEFT)
+Because full fine-tuning is costly, more efficient alternatives have been developed.
+
+- Only a **small subset of parameters** is trained, or **a few new parameters** are added to the model.
+- Reduces computation and memory cost.
+
+Example: LoRA (Low-Rank Adaptation)
+
+Keeps the base model’s parameters **frozen**.
+Adds **small trainable matrices (low-rank adapters)** that are optimized during training.
+Efficient and popular for domain adaptation.
+
+### 3.3 Soft Prompting
+
+A low-cost training method conceptually different from LoRA.
+Adds **trainable parameters to the prompt itself**, acting like **specialized learned tokens**.
+These “soft prompts” are **initialized randomly** and fine-tuned during training.
+Unlike standard prompts (fixed text), **soft prompts are learned** parameters that guide the model toward specific tasks.
+
+### 3.4 Continual Pretraining
+
+- Similar to fine-tuning in that it changes **all model parameters**, but:
+  - Does **not require labeled data**.
+  - Trains the model to **predict the next word** using any available text data.
+
+- Effective for **domain adaptation** — for example:
+  - Adapting a general-purpose model to a **scientific domain** by feeding it millions of sentences from scientific literature.
+
+- **Expensive** because it modifies the entire model.
 
 ## 4.3 Cost Considerations
 
