@@ -57,9 +57,13 @@
 
 ## 1.1 Overview
 
-- Traditional language models (LLMs) generate responses based solely on their training data.
-- This data can become outdated, leading to less relevant answers.
-- Retrieval Augmented Generation (RAG) enhances LLMs by retrieving up-to-date information from external sources and combining it with the user query.
+Retrieval-Augmented Generation (RAG) is an AI architecture that enhances large language models (LLMs) by integrating a real-time information retrieval system with generative response capabilities.
+
+Unlike standard LLMs, which rely exclusively on static, date-bound parameters learned during training, RAG operates in a two-step process:
+
+- Retrieval: Upon receiving a user query, the system searches an external, updatable knowledge base—such as a vector database, document repository, or enterprise system—for semantically relevant, current information.
+
+- Augmented Generation: The retrieved data is injected into the model's context window alongside the original query. The LLM then synthesizes this external context with its parametric knowledge to generate a grounded, factually enriched response.
 
 ---
 
