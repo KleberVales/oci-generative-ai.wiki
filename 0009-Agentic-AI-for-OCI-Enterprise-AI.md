@@ -124,7 +124,7 @@ OCI Enterprise AI Agents is the part of OCI Generative AI focused on building an
 
 An AI agent combines a language model (LLM) with tools, memory, data, and an orchestration mechanism, allowing it to not only generate a response but also plan and execute actions to achieve a goal. Oracle positions this layer for production applications, with security, observability, and management capabilities.
 
-### Agent Runtime
+### a. Agent Runtime
 
 The Agent Runtime is the environment and components used by the agent to perform its work.
 
@@ -148,6 +148,51 @@ Responses API
  ↓
 Agent
 ```
+
+The OCI Responses API is currently Oracle's primary API for agentic workflows and is compatible with the OpenAI Responses API standard.
+
+**Tools**
+
+These are the tools that allow the agent to act in the external world.
+
+For example:
+
+```text
+Agent
+  │
+  ├── consultar banco
+  ├── chamar API
+  ├── executar função
+  ├── pesquisar documentos
+  └── executar operação
+```
+
+Without tools, the LLM primarily produces information.\
+With tools, the agent can perform actions.
+
+**Vector Stores**
+
+These are used to store and retrieve vector information.
+
+This is important for RAG (Retrieval-Augmented Generation):
+
+```text
+Pergunta
+   ↓
+Vector Store
+   ↓
+Documentos relevantes
+   ↓
+  LLM
+   ↓
+Resposta
+```
+
+OCI Enterprise AI includes vector stores and retrieval capabilities to connect agents to corporate knowledge.
+
+**Memory**
+
+Allows you to maintain context/conversations so that the agent does not necessarily treat each interaction as a completely new conversation.
 
 ## 4.2 Two approaches to building with OCI Enterprise AI Agents
 
