@@ -370,6 +370,159 @@ Oracle also highlights observability, auditing, IAM, and guardrails as mechanism
 
 <img width="1513" height="592" alt="Captura de tela 2026-08-05 093803" src="https://github.com/user-attachments/assets/55c772b7-43e3-45ae-acfa-8b8ac51b76fb" />
 
+### Definition
+
+“Two approaches to building with OCI Enterprise AI Agents” describes the two ways you can create and run an AI agent using OCI:
+
+- Build the agent using the OCI Responses API — OCI provides the managed agent capabilities, including the orchestration loop.
+- Deploy your own agentic application in OCI — you build the agent yourself, using the framework you choose, package it as a container, and deploy it on OCI.
+
+The key difference is who is responsible for running the agent infrastructure and orchestration.
+
+### a. Build Agents with OCI Responses API
+
+Via Managed APIs
+
+In this approach, your application uses OCI's Responses API to interact with the agentic capabilities.
+
+The important statement in the image is:
+
+“Use OCI Responses API to build and run agentic workloads directly from your application — no infrastructure to deploy.”
+
+Conceptually:
+
+```text
+Your Application
+       │
+       │ API call
+       ▼
+OCI Responses API
+       │
+       ▼
+Agent orchestration
+       │
+   ┌───┼────┐
+   ▼   ▼    ▼
+ Tools Memory Knowledge
+```
+
+Your application doesn't need to deploy the agent runtime itself.
+
+You make a request to the OCI API, and OCI manages the underlying agent execution/orchestration.
+
+The second point in the image makes this explicit: “Your application calls the API; OCI handles the orchestration loop.”
+
+So if the agent needs to perform multiple steps:
+
+```text
+User request
+     ↓
+OCI Agent
+     ↓
+Decide what to do
+     ↓
+Call Tool
+     ↓
+Observe result
+     ↓
+Decide next step
+     ↓
+Call another Tool
+     ↓
+Final response
+```
+
+OCI handles this loop.
+
+Think of it as:
+
+You consume an agent capability as a managed API.
+
+You don't have to deploy:
+
+- the agent server;
+- the orchestration infrastructure;
+- the scaling infrastructure;
+- etc.
+
+Your application simply communicates with OCI.
+
+### b. Deploy Hosted Agentic Apps in OCI
+
+Via Hosted Applications
+
+This approach is different.
+
+Here, you build the agent application yourself.
+
+You can use whatever framework you want:
+
+```text
+Python
+   +
+LangChain / LangGraph / another framework
+   +
+  LLM
+   +
+ Tools
+   +
+ Memory
+   +
+Agent logic
+```
+
+Then you package your application as a container image.
+
+The image describes the process:
+
+```text
+   Your Agent Application
+        ↓
+   Container Image
+        ↓
+   OCI Registry
+        ↓
+   OCI Hosted Application
+```
+
+The image says:
+
+   "This is my complete agent application. Run it."
+
+OCI then provides the infrastructure around that application.
+
+The image mentions:
+
+- HTTP endpoint
+- auto-scaling
+- networking
+- storage
+- authentication
+
+So the architecture becomes:
+
+```text
+                 OCI
+┌──────────────────────────────────────┐
+│                                      │
+│   Hosted Agentic Application         │
+│            │                         │
+│       Your container                │
+│            │                         │
+│     Your agent framework            │
+│                                      │
+│   OCI manages:                       │
+│   • HTTP endpoint                    │
+│   • Auto-scaling                     │
+│   • Networking                       │
+│   • Storage                          │
+│   • Authentication                   │
+│                                      │
+└──────────────────────────────────────┘
+```
+
+The important distinction is that the agent itself is your application. OCI is hosting it as a managed application.
+
 ## 4.3 OCI Enterprise AI Agents — Lifecycle + Runtime, delivered
 
 <img width="1447" height="635" alt="Captura de tela 2026-08-05 093829" src="https://github.com/user-attachments/assets/65425604-305f-4191-b22d-b22bdd80547d" />
