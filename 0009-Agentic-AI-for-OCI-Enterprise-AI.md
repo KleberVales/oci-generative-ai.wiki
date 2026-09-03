@@ -194,6 +194,178 @@ OCI Enterprise AI includes vector stores and retrieval capabilities to connect a
 
 Allows you to maintain context/conversations so that the agent does not necessarily treat each interaction as a completely new conversation.
 
+### b. Agent Orchestration
+
+"Agents plan how to execute the given task."
+
+Here is one of the most important parts: Orchestration is the mechanism that coordinates the agent's execution.
+
+Imagine the user says:
+
+"Analyze my sales this month and find out why they fell."
+
+The agent might need to:
+
+```text
+1. Consultar banco
+       ↓
+2. Analisar dados
+       ↓
+3. Buscar informações adicionais
+       ↓
+4. Comparar períodos
+       ↓
+5. Produzir conclusão
+```
+
+The point is that the agent can determine which steps to execute and in what order, instead of you rigidly programming each sequence. Oracle itself describes agents as capable of adapting the steps and their order according to the objective and context.
+
+The image shows three important elements.
+
+**Human-in-the-loop**
+
+This means that a human can participate in the decision-making process.
+
+For example:
+
+```text
+     Agent
+      ↓
+"Preciso enviar R$ 50.000 para este fornecedor"
+      ↓
+ Human approval
+      ↓
+     Tool
+      ↓
+Pagamento executado
+```
+
+This is very important in corporate environments because certain actions should not be completely autonomous.
+
+**Protocols — MCP, A2A**
+
+Oracle also highlights protocols such as:
+
+- MCP — Model Context Protocol
+
+Allows connecting agents/models to tools and context sources in a standardized way.
+
+- A2A — Agent2Agent
+
+It is geared towards communication between agents.
+
+We can imagine:
+
+```text
+             Agent Supervisor
+                    │
+          ┌─────────┼─────────┐
+          ↓         ↓         ↓
+      Finance     Sales       HR
+       Agent      Agent      Agent
+```
+
+In other words, orchestration can involve more than one agent.
+
+Oracle currently also highlights support for frameworks such as LangChain, LangGraph, and AutoGen, in addition to MCP and A2A.
+
+**Open-source Frameworks**
+
+Você não necessariamente precisa construir tudo usando componentes proprietários da Oracle.
+
+Pode utilizar frameworks como:
+
+```text
+LangChain
+LangGraph
+AutoGen
+```
+
+and integrate them into the OCI ecosystem.
+
+This is particularly important for you because it connects directly to what you've been studying in LangChain/LangGraph.
+
+### c. Agent Management
+
+"Agents are built, deployed, and observed."
+
+This layer deals with the agent lifecycle.
+
+It's no longer just:
+
+"How does the agent think and execute?"
+
+It is:
+
+"How does the company create, test, deploy, and monitor this agent?"
+
+**Authoring**
+
+Agent construction/configuration.
+
+For example:
+
+```text
+Model
+ +
+Instructions
+ +
+Tools
+ +
+Memory
+ +
+Knowledge
+ =
+Agent
+```
+
+**Testing & Evaluation**
+
+Before putting the agent into production, you need to verify:
+
+- if it responds correctly;
+- if it chooses the correct tools;
+- if it executes the expected steps;
+- if it exhibits safe behavior.
+
+This is especially important because agents are probabilistic systems.
+
+**Hosted Deployment**
+
+After building and testing:
+
+```text
+Development
+     ↓
+Testing / Evaluation
+     ↓
+Deployment
+     ↓
+Production
+```
+
+OCI can host agentic applications and manage the infrastructure needed for their execution and scaling.
+
+**Observability**
+
+Once the agent is in production, you need to know:
+
+```text
+O agente está funcionando?
+        ↓
+Quanto está sendo usado?
+        ↓
+Quais ferramentas está chamando?
+        ↓
+Está cometendo erros?
+        ↓
+Está apresentando boa qualidade?
+```
+
+Therefore, observability is part of agent management.
+
+Oracle also highlights observability, auditing, IAM, and guardrails as mechanisms for operating agents securely in production.
+
 ## 4.2 Two approaches to building with OCI Enterprise AI Agents
 
 <img width="1513" height="592" alt="Captura de tela 2026-08-05 093803" src="https://github.com/user-attachments/assets/55c772b7-43e3-45ae-acfa-8b8ac51b76fb" />
