@@ -120,6 +120,35 @@ It is structured in three main layers:
 
 <img width="1375" height="642" alt="Captura de tela 2026-08-02 101010" src="https://github.com/user-attachments/assets/47ef2f31-9424-4618-ae8d-d154d9eff05d" />
 
+OCI Enterprise AI Agents is the part of OCI Generative AI focused on building and running AI agents for enterprise environments.
+
+An AI agent combines a language model (LLM) with tools, memory, data, and an orchestration mechanism, allowing it to not only generate a response but also plan and execute actions to achieve a goal. Oracle positions this layer for production applications, with security, observability, and management capabilities.
+
+### Agent Runtime
+
+The Agent Runtime is the environment and components used by the agent to perform its work.
+
+The image shows:
+
+- API Responses
+- Tools
+- Vector Stores
+- Memory
+
+**Responses API**
+
+It is the interface through which the application can interact with the agent/model.
+
+It allows the agent to work with things like:
+
+```text
+User
+ ↓
+Responses API
+ ↓
+Agent
+```
+
 ## 4.2 Two approaches to building with OCI Enterprise AI Agents
 
 <img width="1513" height="592" alt="Captura de tela 2026-08-05 093803" src="https://github.com/user-attachments/assets/55c772b7-43e3-45ae-acfa-8b8ac51b76fb" />
