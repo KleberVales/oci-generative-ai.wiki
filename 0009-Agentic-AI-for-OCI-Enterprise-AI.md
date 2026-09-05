@@ -65,7 +65,7 @@
 <img width="1478" height="660" alt="Captura de tela 2026-08-02 100136" src="https://github.com/user-attachments/assets/dab3e5a7-9db2-408a-bf05-08595016b37c" />
 
 
-## 2.3 Agent atack
+## 2.3 Agent Stack
 
 <img width="1252" height="682" alt="Captura de tela 2026-08-02 100213" src="https://github.com/user-attachments/assets/e56a799b-bb8f-4766-a710-577b2c566432" />
 
