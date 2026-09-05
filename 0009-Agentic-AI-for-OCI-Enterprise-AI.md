@@ -535,15 +535,15 @@ OCI Responses API, Tools, Memory and Lower-level APIs
 
 <img width="1202" height="648" alt="Captura de tela 2026-08-03 080738" src="https://github.com/user-attachments/assets/f77c58c2-1d7c-4835-ac55-da8ff4b44be2" />
 
-## 5.2 Agent Tools — Your Agent's Superpowers
+## 5.2 Agent Tools 
 
 <img width="1090" height="480" alt="Captura de tela 2026-08-03 080830" src="https://github.com/user-attachments/assets/d07594b7-6125-4121-b1ac-2fb0c0571ac6" />
 
-## 5.3 Agent Memory — Remembering Context
+## 5.3 Agent Memory 
 
 <img width="1353" height="605" alt="Captura de tela 2026-08-03 080905" src="https://github.com/user-attachments/assets/59a80252-c7af-43b0-adb1-b441df5a51b5" />
 
-## 5.4 Agent Lower-Level Building
+## 5.4 Vector Stores
 
 <img width="1482" height="431" alt="Captura de tela 2026-08-03 080933" src="https://github.com/user-attachments/assets/50bcad2e-c9aa-4744-907f-3a3c8da80517" />
  Blocks
