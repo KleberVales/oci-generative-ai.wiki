@@ -29,7 +29,7 @@
 ## 5.3 Agent Memory 
 ## 5.4 Vector Stores
 
-# 6. Getting Started with OCI Enterprise AI Agents
+# 6. Getting Started with OCI Enterprise AI Agents (Agent Manage)
 
 ## 6.1 Getting Started
 ## 6.2 Setting Up Authentication
@@ -37,7 +37,7 @@
 
 # 7. Demo: OCI Enterprise AI Agents
 
-# 8. OCI Enterprise AI Agents - Deploy and Scale
+# 8. OCI Enterprise AI Agents - Deploy and Scale (Agent Manage)
 
 ## 8.1 Two approaches to OCI Enterprise AI Agents
 ## 8.2 Deploying Agents — From Local Dev to Production
@@ -527,7 +527,7 @@ The important distinction is that the agent itself is your application. OCI is h
 
 <img width="1447" height="635" alt="Captura de tela 2026-08-05 093829" src="https://github.com/user-attachments/assets/65425604-305f-4191-b22d-b22bdd80547d" />
 
-# 5. OCI Enterprise AI Agents Building Blocks
+# 5. OCI Enterprise AI Agents Building Blocks (Agent Runtime)
 
 OCI Responses API, Tools, Memory and Lower-level APIs
 
