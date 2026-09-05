@@ -25,9 +25,9 @@
 # 5. OCI Enterprise AI Agents Building Blocks
 
 ## 5.1 The OCI Responses API
-## 5.2 Agent Tools — Your Agent's Superpowers
-## 5.3 Agent Memory — Remembering Context
-## 5.4 Agent Lower-Level Building
+## 5.2 Agent Tools 
+## 5.3 Agent Memory 
+## 5.4 Vector Stores
 
 # 6. Getting Started with OCI Enterprise AI Agents
 
