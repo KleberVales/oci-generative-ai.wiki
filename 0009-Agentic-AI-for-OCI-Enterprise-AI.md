@@ -550,7 +550,7 @@ OCI Responses API, Tools, Memory and Lower-level APIs
 
 
 
-# 6. Getting Started with OCI Enterprise AI Agents
+# 6. Getting Started with OCI Enterprise AI Agents (Agent Manage)
 
 First Agent with OCI Responses API
 
@@ -572,7 +572,7 @@ First Agent with OCI Responses API
 
 # 7. Demo: OCI Enterprise AI Agents
 
-# 8. OCI Enterprise AI Agents - Deploy and Scale
+# 8. OCI Enterprise AI Agents - Deploy and Scale (Agent Manage)
 
 From local development to production agents
 
