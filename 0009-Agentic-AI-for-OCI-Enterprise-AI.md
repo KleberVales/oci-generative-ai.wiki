@@ -22,7 +22,7 @@
 ## 4.2 Two approaches to building with OCI Enterprise AI Agents
 ## 4.3 OCI Enterprise AI Agents — Lifecycle + Runtime, delivered
 
-# 5. OCI Enterprise AI Agents Building Blocks
+# 5. OCI Enterprise AI Agents Building Blocks (Agent Runtime)
 
 ## 5.1 The OCI Responses API
 ## 5.2 Agent Tools 
