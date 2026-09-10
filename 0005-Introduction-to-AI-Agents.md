@@ -3,7 +3,6 @@
 ## 1.1 Chatbot vs Workflow vs AI Agent
 ## 1.2 What is an AI Agent?
 ## 1.3 The Agent Execution Loop
-### 1.3.1 Workflow
 
 # 2. AI Agent Core Components
 ## 2.1 The Three Core Components of every agent 
@@ -103,38 +102,6 @@ flowchart LR
    - Infinite loops (agent never decides it’s done)
    - Hallucinated tool calls (calling tools that don’t exist)
    - Cost explosion (too many LLM API calls)
-
-### 1.3.1 Workflow
-
-USER QUERY: "I want to book a flight from Austin to Zurich."
-
-```mermaid
-flowchart LR
-
-subgraph LEFT[" "]
-direction TB
-    U["**1. User Question:**<br/><br/>I want to book a flight from Austin to Zurich."]
-    R1["**2. Agent Reasons:**<br/><br/>I need to find available flights. The Flights tool can search for this."]
-    A["**3. Agent Action:**<br/><br/>Use Flights tool → search(Austin, Zurich, [date])"]
-
-    U --> R1
-    R1 --> A
-end
-
-subgraph RIGHT[" "]
-direction TB
-    O["**4. Agent Observation:**<br/><br/>Flights tool returns: 3 options — prices $620, $740, $890"]
-    R2["**5. Agent Reasons:**<br/><br/>I have results. I should present the options clearly to the user."]
-    F["**6. Agent Final Answer:**<br/><br/>Here are the available flights from Austin to Zurich:<br/>[list]"]
-
-    O --> R2
-    R2 --> F
-end
-
-A --> O
-```
-Notice how reasoning determines when to call a tool and when to stop.
-
 
 # 2. AI Agent Core Components
 
