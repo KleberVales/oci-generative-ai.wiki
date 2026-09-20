@@ -136,11 +136,44 @@ AI tasks and data are generally organized around three major domains: Language, 
 # 3. AI vs ML vs DL
 
 ## 3.1 Relationship Between AI, ML, and DL
+
+<img width="1087" height="847" alt="Screenshot from 2026-09-20 15-41-20" src="https://github.com/user-attachments/assets/fa8ec653-cfe7-454b-b635-a6ff7ba231ad" />
+
 ## 3.2 Machine Learning
+
+<img width="654" height="1084" alt="Screenshot from 2026-09-20 15-42-03" src="https://github.com/user-attachments/assets/748b1dcc-17c3-47c3-9904-83e4434194be" />
+
+<img width="611" height="592" alt="Screenshot from 2026-09-20 15-42-36" src="https://github.com/user-attachments/assets/0ead4738-e2cf-4d3d-8248-1bd46212ddf9" />
+
 ## 3.3 How businesses took decisions
+
+<img width="1124" height="791" alt="Screenshot from 2026-09-20 15-43-06" src="https://github.com/user-attachments/assets/b6d2d6fa-6908-46fb-88a3-db28ec7964e0" />
+
 ## 3.4 Train a model to predict outcomes
+
+<img width="1114" height="814" alt="Screenshot from 2026-09-20 15-43-40" src="https://github.com/user-attachments/assets/dd888922-dd98-458a-96b8-8b28f7ca6723" />
+
 ## 3.5 What story does the data tell?
+
+<img width="1111" height="746" alt="Screenshot from 2026-09-20 15-44-38" src="https://github.com/user-attachments/assets/a17fca28-9560-42c5-a45d-1aa21e131352" />
+
 ## 3.6 Gain insights by clustering data
+
+<img width="1104" height="808" alt="Screenshot from 2026-09-20 15-45-06" src="https://github.com/user-attachments/assets/928cacb6-12e1-4c13-80bf-442cac2c6c20" />
+
+<img width="1086" height="519" alt="Screenshot from 2026-09-20 15-45-56" src="https://github.com/user-attachments/assets/4d83454d-642c-42c2-9155-36339d5f2b8f" />
+
 ## 3.7 how do we learn to play a game like chess?
+
+<img width="1106" height="830" alt="Screenshot from 2026-09-20 15-46-47" src="https://github.com/user-attachments/assets/52a7463c-9c7c-4a26-8b2e-c20b780bb551" />
+
 ## 3.8 Deep learning
+
+<img width="682" height="950" alt="Screenshot from 2026-09-20 15-47-17" src="https://github.com/user-attachments/assets/58c3aabd-8d87-4240-ae47-71be5cc5e76a" />
+
 ## 3.9 Neural networks
+
+<img width="1104" height="837" alt="Screenshot from 2026-09-20 15-47-54" src="https://github.com/user-attachments/assets/6d23c4fd-50b6-4d80-b230-c799c7e5b861" />
+
+<img width="1108" height="986" alt="Screenshot from 2026-09-20 15-48-21" src="https://github.com/user-attachments/assets/651cf1c7-f323-473f-acef-f3febb488cfc" />
+
