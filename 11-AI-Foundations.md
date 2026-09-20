@@ -110,11 +110,28 @@ AI tasks and data are generally organized around three major domains: Language, 
 <img width="1098" height="783" alt="Screenshot from 2026-09-20 15-33-59" src="https://github.com/user-attachments/assets/5bebcd74-1cdf-47ed-bcd0-a8ee22d6d381" />
 
 ## 2.3 Speech-Related AI tasks
+
+<img width="1003" height="716" alt="Screenshot from 2026-09-20 15-35-59" src="https://github.com/user-attachments/assets/3185702d-404a-4563-82b4-467b83edc84b" />
+
 ### Audio and as Data
+
+<img width="1087" height="923" alt="Screenshot from 2026-09-20 15-36-46" src="https://github.com/user-attachments/assets/636b5f39-4c3b-43ce-8e95-bc29232244d9" />
+
 ### Audio and Speech AI models
+
+<img width="1094" height="1017" alt="Screenshot from 2026-09-20 15-37-30" src="https://github.com/user-attachments/assets/38416c3d-fee6-42f8-85c9-a266bb221d49" />
+
 ## 2.4 Vision-Related AI tasks
+
+<img width="1087" height="764" alt="Screenshot from 2026-09-20 15-38-03" src="https://github.com/user-attachments/assets/1016d894-8241-4477-b3f5-57563170e6b2" />
+
 ### Images as data
+
+<img width="1087" height="764" alt="Screenshot from 2026-09-20 15-38-24" src="https://github.com/user-attachments/assets/4e63480c-aeac-460a-ae45-349551afb286" />
+
 ### Vision AI models
+
+<img width="1112" height="749" alt="Screenshot from 2026-09-20 15-38-52" src="https://github.com/user-attachments/assets/195c7fd6-498f-4cd6-909d-cff9ba8e7285" />
 
 # 3. AI vs ML vs DL
 
