@@ -87,18 +87,46 @@
 # 2. ML Services Overview
 
 ## 2.1 The Oracle AI Stack
+
+<img width="1079" height="843" alt="Screenshot from 2026-09-21 08-07-16" src="https://github.com/user-attachments/assets/8a1a4429-3efe-4600-b290-f2d3c303a691" />
+
 ## 2.2 What is Oracle Cloud Infrastructure Data Science?
+
+<img width="1085" height="887" alt="Screenshot from 2026-09-21 08-07-45" src="https://github.com/user-attachments/assets/e6370fc1-084b-4e5b-afa8-2e560c1d27f0" />
+
 ## 2.3 Core Principles of OCI Data Science
+
+<img width="1076" height="839" alt="Screenshot from 2026-09-21 08-08-06" src="https://github.com/user-attachments/assets/92cea1c0-69e9-4505-895b-f994a5e4a5a3" />
+
 ## 2.4 What, Whom, Where, and How of Data Science
+
+<img width="1099" height="909" alt="Screenshot from 2026-09-21 08-08-34" src="https://github.com/user-attachments/assets/8e519020-350f-47b8-8b73-fd09afeaee92" />
+
 ## 2.5 Data Science Features and Terminology
+
+<img width="1114" height="770" alt="Screenshot from 2026-09-21 08-09-12" src="https://github.com/user-attachments/assets/05ea67e0-afd5-48f3-bff7-a2efaac1e4be" />
 
 # 3. AI Infrastructure
 
 ## 3.1 What is a GPU?
+
+<img width="1123" height="853" alt="Screenshot from 2026-09-21 08-09-41" src="https://github.com/user-attachments/assets/10e1e41d-7fb1-4324-bd64-b159c34b190f" />
+
 ## 3.2 NVIDIA GPU Comparison
+
+<img width="1115" height="712" alt="Screenshot from 2026-09-21 08-10-08" src="https://github.com/user-attachments/assets/3000f37d-fcfc-49f8-802f-463f9c1da81d" />
+
 ## 3.3 OCI AI Infrastructure
+
+<img width="1094" height="898" alt="Screenshot from 2026-09-21 08-10-30" src="https://github.com/user-attachments/assets/873d1911-e601-4ca8-8fcc-22b540455963" />
+
 ## 3.4 OCI Supercluster with Nvidia Blackwell and Hopper GPUs
+
+<img width="986" height="783" alt="Screenshot from 2026-09-21 08-10-59" src="https://github.com/user-attachments/assets/620f7daa-7423-4cff-93f4-28fcfe8d1c80" />
+
 ## 3.5 GPU Use Case
+
+<img width="1107" height="915" alt="Screenshot from 2026-09-21 08-11-22" src="https://github.com/user-attachments/assets/2c8ee437-9eb6-48b8-bff7-c9723318bc53" />
 
 # 4. GPUs and Superclusters in OCI
 
