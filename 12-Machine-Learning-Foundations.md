@@ -55,10 +55,21 @@
 
 # 2. Supervised Learning - Regression
 
-<img width="1116" height="706" alt="Screenshot from 2026-09-21 07-59-56" src="https://github.com/user-attachments/assets/4a37bb1d-2165-43ed-b0cd-d3927b73c093" />
-
 ## 2.1 Supervised learning
+
+Supervised learning is a type of machine learning where the model learns from labeled data—meaning every input comes with a known, correct output.
+
+- The model's goal is to learn the mapping between input and output.
+- It's compared to a teacher teaching a student: the model is shown past outcomes and learns the relationship between them.
+
 ## 2.2 Types of supervised learning
+
+Two Types of Supervised Learning Outputs\
+The nature of the output determines which technique to use:
+
+- Continuous output → Regression (e.g., predicting a price, temperature, or stock value)
+- Categorical output → Classification (e.g., spam/not spam, malignant/benign)
+
 ## 2.3 House price prediction
 
 # 3. Supervised Learning - Classification
