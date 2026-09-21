@@ -130,11 +130,34 @@
 
 # 4. GPUs and Superclusters in OCI
 
+<img width="1110" height="1009" alt="Screenshot from 2026-09-21 09-33-37" src="https://github.com/user-attachments/assets/dd1f4daf-4ebc-4db6-a1ed-0c99de1f7ad7" />
+
+
 # 5. Responsible AI
 
 ## 5.1 Trustworthy AI
+
+<img width="1114" height="936" alt="Screenshot from 2026-09-21 09-34-06" src="https://github.com/user-attachments/assets/cbc94c92-e5f9-467a-890b-4847de748ae0" />
+
 ## 5.2 What are guiding principles for AI to be trustworthy
+
+<img width="993" height="616" alt="Screenshot from 2026-09-21 09-34-54" src="https://github.com/user-attachments/assets/83684f6b-06b1-4f33-ad7c-e91e74e77fea" />
+
 ## 5.3 AI Needs to Be Lawful
+
+<img width="1074" height="597" alt="Screenshot from 2026-09-21 09-35-27" src="https://github.com/user-attachments/assets/e181bf26-8337-4c26-b6e4-4f7f0b768d5f" />
+
 ## 5.4 Human Ethics and Fundamental Rights
+
+<img width="1085" height="775" alt="Screenshot from 2026-09-21 09-35-54" src="https://github.com/user-attachments/assets/34b76e3e-ad22-4284-a8e8-3e397cb264d7" />
+
 ## 5.5 Ethical Principles and Requirements of Responsible AI
+
+<img width="1085" height="775" alt="Screenshot from 2026-09-21 09-36-17" src="https://github.com/user-attachments/assets/301c4210-7681-4fa1-965d-1b9803bbd935" />
+
 ## 5.6 Responsible AI Cycle and Roles
+
+<img width="1085" height="775" alt="Screenshot from 2026-09-21 09-36-39" src="https://github.com/user-attachments/assets/68f29847-70b2-4192-b370-efc17ec432d9" />
+
+<img width="1109" height="910" alt="Screenshot from 2026-09-21 09-37-13" src="https://github.com/user-attachments/assets/b7f8d4a7-c84b-42cd-ad1a-8e3277bcb05d" />
+
