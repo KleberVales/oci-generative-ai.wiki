@@ -113,6 +113,8 @@ Two classes of pre-trained foundational models:
 
 ## 2.2 Oracle AI Vector Search
 
+Vector Search is a data retrieval technique that represents data items (text, images, audio, etc.) as high-dimensional numerical vectors called embeddings, and finds items most similar to a query by computing the distance between the query's vector and the stored vectors—enabling semantic, meaning-based search rather than exact keyword matching.
+
 - **Built into Oracle Database 23ai**.
 - **Converged database approach**: Supports JSON, XML, graph, spatial, text, relational, and vectors for data-driven workloads (unlike single-purpose vector databases).
 - **Innovative technology**: Enhances information retrieval by enabling efficient searches based on semantics across structured and unstructured data.
