@@ -254,11 +254,100 @@ This returns the top 5 customers whose embeddings are most similar to the query 
 # 3. Select AI
 
 ## 3.1 Natural Language Queries Just Ask Your Database
+
+- **Core idea**: Ask questions about your business in plain language—no need to know table names, column names, or SQL syntax.
+- **Select AI** manages the entire query process: connecting to an LLM, engineering an optimized prompt for Oracle Database sources, and delivering results as a result set, a narrative, or raw SQL.
+- **Note**: Language models are trained on public data and know nothing about your organization's data—Select AI bridges that gap by providing database metadata to the model.
+- **Use cases**: Query your data, summarize content, generate innovative responses, and build new AI-powered solutions.
+
 ## 3.2 Agenda
+
+- Discover what Select AI is in an Oracle Autonomous Database.
+- Demonstrate how easy it is to query your data using natural language.
+- Tie it all together by looking at the SQL query generation process flow.
+
 ## 3.3 Autonomous Database Select AI
+
+- **Makes it easy** to get answers about your business using natural language.
+- **No need to know** the structure of the data or how to query it to gain insights—just ask your questions.
+- **Autonomous Database manages** the entire query process:
+  - Connecting to a large language model.
+  - Engineering a prompt optimized for Oracle Database sources.
+  - Delivering to the app: a result set, a narrative, or just the SQL.
+- **Build into apps**: Can be built into an app on Autonomous Database that uses your data.
+- **Demo example** (APEX app):
+  - Ask a natural language query → returns the top 10 streamed movies.
+  - Ask follow-up questions about actors in those movies.
+  - Ask for the total number of movies streamed.
+  - Explore details using an APEX interactive report with filters, charts, and different formats.
+  - Use `SELECT AI SHOWSQL` to see the generated SQL, including tables and joins.
+  - Works on the move (mobile) with the same capabilities.
+- **No table or column knowledge required** to get results.
+
 ## 3.4 Select AI
+
+- **Definition**: A feature of Oracle Autonomous Database that translates natural language questions into SQL queries using large language models.
+- **How it works**: Takes the question in natural language and translates it into SQL language. Using AI large language models, it breaks up the question, infers the details being asked, and formulates the SQL query.
+- **Model choice matters**: Large language models are different; some are better at writing SQL by inferring intent and being loaded with information about the objects in the database.
+- **Review**: You can review the generated query to verify the results.
+- **Development**: Developing apps with Select AI is simple; use generative AI capabilities with existing applications and build new ones.
+- **Future-enabled**: Choose from an array of large language models and pick the best suited for your business. New models are being trained, and you can even leverage models you have fine-tuned.
+- **Security**: Using Oracle Database, security protects your data. Using Autonomous Select AI with OCI Generative AI, your data stays in the tenancy and is not sent to another LLM provider or seen by other customers.
+- **Pluggability**: A major design principle encapsulated in an **AI profile**.
+  - Choose provider and model: OCI Generative AI, Cohere, OpenAI, or Llama.
+  - Specify schemas, tables, or views to participate in the process.
+  - Configure using the `DBMS_CLOUD_AI` PL/SQL package.
+  - Use one or more AI profiles with the LLM that best fits your business.
+
 ## 3.5 Select AI Translates your language into Oracle SQL Language
+
+- **Standard syntax**: A standard `SELECT` statement followed by `AI`, then your question.
+  - Example: `SELECT AI Find the top customer segments for George Clooney movies;`
+- **Processing**: Instead of the `FROM` and `WHERE` clause, it processes the Select AI statement just like other SQL statements.
+- **Show SQL**: Use `SELECT AI SHOWSQL` to see the query that is created to return the results.
+- **Refinement**: Keep refining your questions to get more details or other answers from the data.
+- **Translation process**:
+  - Natural language question → LLM interprets intent → generates SQL → returns result set or SQL.
+- **Output options**: Result set, narrative, or SQL, delivered to a SQL tool (e.g., SQL Developer) or an app.
+
 ## 3.6 Easy to Extend and build new natural language Apps
+
+- **Simple development**: Developing apps with Select AI is simple.
+- **Integration**: Use generative AI capabilities with existing applications and build new ones.
+- **Future-enabled**: Choose from an array of large language models and pick the best suited for your business.
+- **New models**: New models are being trained; you can also leverage models you have fine-tuned.
+- **Security**: Oracle Database security protects your data.
+- **Data residency**: Using Autonomous Select AI with OCI Generative AI, your data stays in the tenancy and is not sent to another LLM provider or seen by other customers.
+- **APEX integration**: Build demo apps with Autonomous Database using APEX; ask natural language queries and get results, then explore with interactive reports, filters, and charts.
+
 ## 3.7 Have a conversation to get your questions answered
+
+- **Conversational**: Select AI supports follow-up questions and refinement.
+- **Example flow**:
+  1. Ask: "Show me the top 10 streamed movies."
+  2. Ask: "Who are the actors in those movies?"
+  3. Ask: "What is the total number of movies streamed?"
+  4. Explore details using an APEX interactive report.
+- **Refinement**: Keep refining your questions to get more details or other answers you need from the data.
+- **Context**: The chat models keep the context of previous prompts, allowing you to continue the conversation with follow-up questions.
+- **Result formats**: Result set, narrative, or SQL—depending on what you need.
+
 ## 3.8 SQL Query Generation process flow
+
+- **Step 1: Ask** — User submits a natural language question via `SELECT AI`.
+- **Step 2: AI Profile** — The AI profile uses the large language models defined within the database metadata.
+- **Step 3: Prompt Engineering** — The question is combined with database metadata (schemas, tables, views) to produce an optimized prompt.
+- **Step 4: LLM Processing** — The LLM interprets the question, infers intent, and generates the SQL query.
+- **Step 5: SQL Generation** — The model returns the SQL query.
+- **Step 6: Execution** — The SQL is executed against the database.
+- **Step 7: Results** — Returns the result set or SQL to a SQL tool (e.g., SQL Developer) or to an app.
+- **Example**: "Find the top customer segments for George Clooney movies" → AI profile → prompt → LLM → SQL → result set.
+- **Key components**:
+  - `SELECT AI` statement.
+  - AI profile (provider, model, schemas, tables, views).
+  - `DBMS_CLOUD_AI` PL/SQL package for configuration.
+  - LLM (OCI Generative AI, Cohere, OpenAI, Llama, or fine-tuned models).
+- **Output options**: Result set, narrative, or SQL.
+- **Security**: Data stays in the tenancy when using OCI Generative AI; Oracle Database security protects data at every layer.
+- **Future-enabled**: Use new available models or fine-tune models to meet business needs.
 
