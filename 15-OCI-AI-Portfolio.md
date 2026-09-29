@@ -48,39 +48,131 @@
 
 # 1. AI Services Overview
 
-## 1.1 AI for the enterprise
+### 1.1 AI for the enterprise
+
+- **Oracle's focus**: Bringing AI to the enterprise at every layer of the stack.
+- **Foundation**: It all begins with **data and infrastructure layers**.
+- **Flow**: OCI AI services consume data → AI services are consumed by applications.
+- **Investment**: Extensive investment from infrastructure to SaaS applications.
+- **Generative AI**: Massive scale models are the more recent steps.
+- **Oracle AI**: The portfolio of cloud services for helping organizations use their data for business-specific uses.
+- **Consumption model**: Business applications consume AI and ML services; the foundation of AI and ML services is data.
+- **AI services**: Contain prebuilt models for specific uses; some are pretrained, some can be additionally trained by the customer with their own data.
+- **API model**: Consumed by calling the API for the service, passing in the data to be processed, and the service returns a result.
+- **No infrastructure**: No infrastructure to be managed for using AI services.
+
 
 <img width="1097" height="603" alt="Screenshot from 2026-09-21 08-02-42" src="https://github.com/user-attachments/assets/bb41feca-b9cb-43a6-8932-6a368d7bc0b5" />
 
-## 1.2 Oracle AI Stack
+### 1.2 Oracle AI Stack
+
+- **Layered approach**:
+  - **Data and Infrastructure**: The foundation.
+  - **AI Services**: Consume data; provide prebuilt models.
+  - **Applications**: Consume AI services.
+- **Scope**: From infrastructure to SaaS applications.
+- **Recent additions**: Generative AI and massive scale models.
+- **Purpose**: Help organizations use the data they have for business-specific uses.
+- **Key principle**: AI services are built on data; applications are built on AI services.
 
 <img width="1099" height="835" alt="Screenshot from 2026-09-21 08-03-14" src="https://github.com/user-attachments/assets/e06d00ee-7866-44b0-9426-60a9c7f81a1f" />
 
-## 1.3 Ways to access Oracle Cloud Infrastructure AI Services
+### 1.3 Ways to access Oracle Cloud Infrastructure AI Services
+
+OCI AI services provide multiple methods for access:
+
+| Method | Description |
+|---|---|
+| **OCI Console** | Easy-to-use, browser-based interface. Enables access to notebook sessions and all features of data science and AI services. Most common method. |
+| **REST API** | Provides access to service functionality but requires programming expertise. API reference is provided in product documentation. |
+| **Language SDK** | Programming language SDKs for Java, Python, TypeScript/JavaScript, .NET, Go, and Ruby. |
+| **Command Line Interface (CLI)** | Provides both quick access and full functionality without the need for scripting. |
 
 <img width="1099" height="835" alt="Screenshot from 2026-09-21 08-03-43" src="https://github.com/user-attachments/assets/96051ca3-442e-4c9e-adb4-806f72c74fda" />
 
-## 1.4 Overview of AI Services
+### 1.4 Overview of AI Services
+
+- **Definition**: A collection of services with prebuilt machine learning models that make it easier for developers to build a variety of business applications.
+- **Custom training**: Models can also be custom trained for more accurate business results.
+- **Services included**:
+  1. **Digital Assistant**
+  2. **Language**
+  3. **Vision**
+  4. **Speech**
+  5. **Document Understanding**
 
 <img width="1094" height="855" alt="Screenshot from 2026-09-21 08-04-07" src="https://github.com/user-attachments/assets/e451c04c-e027-498d-a852-ebe21e7660a3" />
 
-## 1.5 Language Overview
+### 1.5 Language Overview
+
+- **Purpose**: Perform sophisticated text analysis at scale.
+- **Approach**: Use pretrained and custom models to process unstructured text and extract insights without data science expertise.
+- **Service components**:
+  - **Pretrained models**:
+    - Language detection
+    - Sentiment analysis
+    - Key phrase extraction
+    - Text classification
+    - Named entity recognition (NER)
+    - Personal identifiable information (PII) detection
+  - **Custom models**:
+    - Named entity recognition
+    - Text classification
+    - Trained with domain-specific data sets
+  - **Text translation**:
+    - Neural machine translation
+    - Translates text across numerous languages
+- **OCR Language**: Allows sophisticated text analysis at scale.
 
 <img width="1096" height="635" alt="Screenshot from 2026-09-21 08-04-31" src="https://github.com/user-attachments/assets/8f8ed2bc-b0c7-4a0c-b93d-1c0b0dc377a5" />
 
-## 1.6 Vision
+### 1.6 Vision
+
+- **Purpose**: Upload images to detect and classify objects in them.
+- **Model types**: Pretrained models and custom models are supported.
+- **Image Analysis (pretrained models)**:
+  - Object detection
+  - Image classification
+  - Optical character recognition (OCR)
+- **Image Analysis (custom models)**:
+  - **Custom object detection**: Detects the location of custom objects in an image and provides a bounding box.
+  - **Custom image classification**: Builds a model to identify objects and scene-based features in an image.
 
 <img width="1091" height="599" alt="Screenshot from 2026-09-21 08-04-56" src="https://github.com/user-attachments/assets/b5afb300-8a38-4f22-b1eb-0b3eebecfa62" />
 
-## 1.7 Speech
+### 1.7 Speech
+
+- **Purpose**: Convert media files to readable text.
+- **Output formats**: JSON and SRT format.
+- **Capability**: Easily convert media files containing human speech into highly exact text transcriptions.
 
 <img width="904" height="751" alt="Screenshot from 2026-09-21 08-05-19" src="https://github.com/user-attachments/assets/90512a60-62d7-4a61-888a-02b62f4cf057" />
 
-## 1.8 Document Understanding
+### 1.8 Document Understanding
+
+- **Purpose**: Upload documents to detect and classify text and objects in them.
+- **Processing**: Process individual files or batches of documents.
+- **Capabilities**:
+  - **OCR**: Detect and recognize text in a document.
+  - **Text Extraction**: Provides word-level and line-level text and the bounding box coordinates of where the text is found.
+  - **Key Value Extraction**: Extracts a predefined list of key-value pairs of information from receipts, invoices, passports, and driver IDs.
+  - **Table Extraction**: Extracts content in tabular format, maintaining the row and column relationship of cells.
+  - **Document Classification**: Classifies documents into different types.
 
 <img width="1047" height="693" alt="Screenshot from 2026-09-21 08-05-54" src="https://github.com/user-attachments/assets/a73e98a2-1b48-466b-8b31-2ccc997e500e" />
 
-## 1.9 Digital Assistant
+### 1.9 Digital Assistant
+
+- **Definition**: A platform that allows you to create and deploy digital assistants—AI-driven interfaces that help users accomplish a variety of tasks with natural language conversations.
+- **How it works**:
+  - When a user engages with the Digital Assistant, it evaluates the user input and routes the conversation to and from the appropriate skills.
+- **Capabilities**:
+  - Greets the user upon access.
+  - Upon user request, lists what it can do and provides entry points into the given skills.
+  - Routes explicit user requests to the appropriate skills.
+  - Handles interruptions to flows and disambiguation.
+  - Handles requests to exit the bot.
+- **Purpose**: Help users accomplish tasks through natural language conversations.
 
 <img width="1058" height="700" alt="Screenshot from 2026-09-21 08-06-24" src="https://github.com/user-attachments/assets/6bfbc948-57fe-44b7-94e4-ca692a10e52e" />
 
