@@ -142,7 +142,62 @@ Vector Search is a data retrieval technique that represents data items (text, im
 - **Dimension format**: Can be included or use a simpler VECTOR specification without the dimension format.
 - **Why useful**: As models evolve and newer machine learning embedding models become available, your schema can stay the same.
 
-## 2.5 VEctor Distance Function
+## 2.5 Vector Distance Function
+
+Definition
+
+Vector Distance Function is a mathematical function that quantifies the dissimilarity between two vectors by computing a distance score based on a chosen metric (such as cosine, Euclidean, or dot product), where a smaller score indicates greater similarity—used in AI Vector Search to rank and retrieve the most semantically similar items to a query.
+
+### Why It Matters
+When you perform a similarity search, the database needs a way to rank stored vectors against your query vector. The distance function provides that ranking mechanism. It is the computational heart of vector search—without it, the database cannot determine which results are "closest" to your query.
+
+### How It Works (Step by Step)
+
+1. **Two Vectors Are Compared**
+   - A **query vector** (generated from your search input, e.g., a text prompt or image).
+   - A **stored vector** (an embedding already saved in the database).
+
+2. **A Distance Metric Is Applied**
+   The function calculates a numerical score representing how far apart the two vectors are.
+
+3. **Results Are Ranked**
+   Vectors with the smallest distance are considered the most similar and are returned first.
+
+4. **Top-K Retrieval**
+   The database returns the K nearest neighbors (e.g., top 5, top 10) based on the distance scores.
+
+### Common Distance Metrics
+
+| Metric | Description | When to Use |
+|---|---|---|
+| **Cosine** (default) | Measures the angle between two vectors; ignores magnitude. Ranges from -1 to 1 (or 0 to 1 for normalized vectors). | Most common for text embeddings; works well when direction matters more than length. |
+| **Euclidean (L2)** | Measures the straight-line distance between two points. | Good for image embeddings and when magnitude matters. |
+| **Dot Product** | Measures the projection of one vector onto another. | Often used when vectors are normalized; fast to compute. |
+| **Manhattan (L1)** | Sum of absolute differences along each dimension. | Less common; useful for certain sparse data. |
+
+### Choosing the Right Metric
+
+The distance metric should be chosen based on **the model that generated the embeddings**. Different embedding models are trained with different objectives, and using the wrong distance metric can produce poor search results. For example:
+- Cohere embedding models typically work best with **cosine** distance.
+- Some image models (like resnet) may work better with **Euclidean** distance.
+
+### Syntax in Oracle Database 23ai
+
+```sql
+VECTOR_DISTANCE(vector1, vector2, [distance_metric])
+```
+- `vector1`, `vector2`: The two vectors to compare.
+- `distance_metric`: Optional; defaults to `COSINE`. Can be `EUCLIDEAN`, `DOT`, `MANHATTAN`, etc.
+
+### Example
+
+```sql
+SELECT customer_id, VECTOR_DISTANCE(customer_embedding, :query_vec, COSINE) AS distance
+FROM customers
+ORDER BY distance
+FETCH APPROXIMATE FIRST 5 ROWS ONLY;
+```
+This returns the top 5 customers whose embeddings are most similar to the query vector, ranked by cosine distance.
 
 - **VECTOR_DISTANCE function**: Used to determine the distance between vectors.
 - **Similarity**: The smaller the distance between vectors, the more similar the entities.
