@@ -40,7 +40,7 @@
 
 # 1. OCI Generative AI
 
-## 1.1 OCI Generative AI Service
+### 1.1 OCI Generative AI Service
 
 - **Fully managed service** that provides a set of customizable large language models (LLMs).
 - **Single API access**: Flexibility to use different foundational models with minimal code changes.
@@ -50,7 +50,7 @@
   2. Flexible fine-tuning to create custom models with your own data.
   3. Dedicated AI clusters (GPU-based compute resources for fine-tuning and inference).
 
-## 1.2 How does OCI Generative AI Service work?
+### 1.2 How does OCI Generative AI Service work?
 
 - **Input/Output**: You provide text input as a prompt and get a response.
 - **Natural language**: Ask questions in natural language and optionally submit text (documents, emails, product reviews, etc.).
@@ -62,7 +62,7 @@
   - Information retrieval
   - Semantic search
 
-## 1.3 Pretrained Foundational Models
+### 1.3 Pretrained Foundational Models
 
 Two classes of pre-trained foundational models:
 
@@ -80,7 +80,7 @@ Two classes of pre-trained foundational models:
 - **Primary use**: Semantic search (search based on meaning rather than keywords/lexical search).
 - **Multilingual**: Supports 100+ languages; can search within a language (e.g., French query on French documents) or across languages (e.g., Chinese query on French documents).
 
-## 1.4 Fine-tuning
+### 1.4 Fine-tuning
 
 - **Definition**: Optimizing a pre-trained foundational model on a smaller, domain-specific data set.
 - **Process**: Pre-trained model + custom data → custom model.
@@ -93,7 +93,7 @@ Two classes of pre-trained foundational models:
   - Inserts new layers in the base model and selectively updates only a fraction of the model's weights.
   - Reduces overall training time and cost compared to vanilla fine-tuning (which updates all or most layers).
 
-## 1.5 Dedicated AI Clusters
+### 1.5 Dedicated AI Clusters
 
 - **Definition**: GPU-based compute resources that host customers' fine-tuning and inference workloads.
 - **Components**:
