@@ -180,6 +180,26 @@ OCI AI services provide multiple methods for access:
 
 ## 2.1 The Oracle AI Stack
 
+- **Oracle's focus**: Bringing AI to the enterprise at every layer of the stack.
+- **Foundation**: It all begins with **data and infrastructure layers**.
+- **Flow**: OCI AI services consume data → AI services are consumed by applications.
+- **Investment**: Extensive investment from infrastructure to SaaS applications.
+- **Recent additions**: Generative AI and massive scale models.
+- **Oracle AI**: The portfolio of cloud services for helping organizations use their data for business-specific uses.
+- **Consumption model**:
+  - Business applications consume AI and ML services.
+  - The foundation of AI and ML services is data.
+- **AI services**:
+  - Contain prebuilt models for specific uses.
+  - Some are pretrained; some can be additionally trained by the customer with their own data.
+  - Consumed by calling the API, passing in data to be processed; the service returns a result.
+  - No infrastructure to be managed.
+- **Layers** (from bottom to top):
+  1. **Data and Infrastructure** — The foundation.
+  2. **AI and ML Services** — Consume data; provide prebuilt models.
+  3. **Applications** — Consume AI and ML services.
+- **Scope**: From infrastructure to SaaS applications.
+
 <img width="1079" height="843" alt="Screenshot from 2026-09-21 08-07-16" src="https://github.com/user-attachments/assets/8a1a4429-3efe-4600-b290-f2d3c303a691" />
 
 ## 2.2 What is Oracle Cloud Infrastructure Data Science?
