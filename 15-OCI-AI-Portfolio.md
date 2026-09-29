@@ -48,7 +48,7 @@
 
 # 1. AI Services Overview
 
-### 1.1 AI for the enterprise
+## 1.1 AI for the enterprise
 
 - **Oracle's focus**: Bringing AI to the enterprise at every layer of the stack.
 - **Foundation**: It all begins with **data and infrastructure layers**.
@@ -64,7 +64,7 @@
 
 <img width="1097" height="603" alt="Screenshot from 2026-09-21 08-02-42" src="https://github.com/user-attachments/assets/bb41feca-b9cb-43a6-8932-6a368d7bc0b5" />
 
-### 1.2 Oracle AI Stack
+## 1.2 Oracle AI Stack
 
 - **Layered approach**:
   - **Data and Infrastructure**: The foundation.
@@ -77,7 +77,7 @@
 
 <img width="1099" height="835" alt="Screenshot from 2026-09-21 08-03-14" src="https://github.com/user-attachments/assets/e06d00ee-7866-44b0-9426-60a9c7f81a1f" />
 
-### 1.3 Ways to access Oracle Cloud Infrastructure AI Services
+## 1.3 Ways to access Oracle Cloud Infrastructure AI Services
 
 OCI AI services provide multiple methods for access:
 
@@ -90,7 +90,7 @@ OCI AI services provide multiple methods for access:
 
 <img width="1099" height="835" alt="Screenshot from 2026-09-21 08-03-43" src="https://github.com/user-attachments/assets/96051ca3-442e-4c9e-adb4-806f72c74fda" />
 
-### 1.4 Overview of AI Services
+## 1.4 Overview of AI Services
 
 - **Definition**: A collection of services with prebuilt machine learning models that make it easier for developers to build a variety of business applications.
 - **Custom training**: Models can also be custom trained for more accurate business results.
@@ -103,7 +103,7 @@ OCI AI services provide multiple methods for access:
 
 <img width="1094" height="855" alt="Screenshot from 2026-09-21 08-04-07" src="https://github.com/user-attachments/assets/e451c04c-e027-498d-a852-ebe21e7660a3" />
 
-### 1.5 Language Overview
+## 1.5 Language Overview
 
 - **Purpose**: Perform sophisticated text analysis at scale.
 - **Approach**: Use pretrained and custom models to process unstructured text and extract insights without data science expertise.
@@ -126,7 +126,7 @@ OCI AI services provide multiple methods for access:
 
 <img width="1096" height="635" alt="Screenshot from 2026-09-21 08-04-31" src="https://github.com/user-attachments/assets/8f8ed2bc-b0c7-4a0c-b93d-1c0b0dc377a5" />
 
-### 1.6 Vision
+## 1.6 Vision
 
 - **Purpose**: Upload images to detect and classify objects in them.
 - **Model types**: Pretrained models and custom models are supported.
@@ -140,7 +140,7 @@ OCI AI services provide multiple methods for access:
 
 <img width="1091" height="599" alt="Screenshot from 2026-09-21 08-04-56" src="https://github.com/user-attachments/assets/b5afb300-8a38-4f22-b1eb-0b3eebecfa62" />
 
-### 1.7 Speech
+## 1.7 Speech
 
 - **Purpose**: Convert media files to readable text.
 - **Output formats**: JSON and SRT format.
@@ -148,7 +148,7 @@ OCI AI services provide multiple methods for access:
 
 <img width="904" height="751" alt="Screenshot from 2026-09-21 08-05-19" src="https://github.com/user-attachments/assets/90512a60-62d7-4a61-888a-02b62f4cf057" />
 
-### 1.8 Document Understanding
+## 1.8 Document Understanding
 
 - **Purpose**: Upload documents to detect and classify text and objects in them.
 - **Processing**: Process individual files or batches of documents.
@@ -161,7 +161,7 @@ OCI AI services provide multiple methods for access:
 
 <img width="1047" height="693" alt="Screenshot from 2026-09-21 08-05-54" src="https://github.com/user-attachments/assets/a73e98a2-1b48-466b-8b31-2ccc997e500e" />
 
-### 1.9 Digital Assistant
+## 1.9 Digital Assistant
 
 - **Definition**: A platform that allows you to create and deploy digital assistants—AI-driven interfaces that help users accomplish a variety of tasks with natural language conversations.
 - **How it works**:
@@ -204,17 +204,61 @@ OCI AI services provide multiple methods for access:
 
 ## 2.2 What is Oracle Cloud Infrastructure Data Science?
 
+- **Definition**: A fully managed, serverless platform for data science teams to build, train, and manage machine learning models in Oracle Cloud Infrastructure.
+- **Purpose**: Enables data scientists and developers to build, train, deploy, and manage ML models at scale.
+- **Role in the AI Stack**: Part of the AI and ML services layer that consumes data and is consumed by applications.
+- **Integration**: Works with OCI AI services (Language, Vision, Speech, Document Understanding, Digital Assistant) and other OCI services.
+- **Key characteristic**: Serverless — no infrastructure to manage.
+
 <img width="1085" height="887" alt="Screenshot from 2026-09-21 08-07-45" src="https://github.com/user-attachments/assets/e6370fc1-084b-4e5b-afa8-2e560c1d27f0" />
 
 ## 2.3 Core Principles of OCI Data Science
+
+- **Fully managed**: No infrastructure to manage; serverless.
+- **End-to-end**: Covers the complete ML lifecycle — data exploration, model building, training, deployment, and management.
+- **Collaborative**: Designed for data science teams to work together.
+- **Open source friendly**: Supports popular open-source frameworks and tools (e.g., Python, Jupyter, scikit-learn, TensorFlow, PyTorch).
+- **Scalable**: Built on OCI's enterprise-grade infrastructure.
+- **Integrated**: Seamlessly works with other OCI services, including AI services, data lake, and autonomous database.
+- **Secure**: Enterprise-grade security and governance.
+- **Reproducible**: Supports versioning and reproducibility of experiments.
 
 <img width="1076" height="839" alt="Screenshot from 2026-09-21 08-08-06" src="https://github.com/user-attachments/assets/92cea1c0-69e9-4505-895b-f994a5e4a5a3" />
 
 ## 2.4 What, Whom, Where, and How of Data Science
 
+| Question | Answer |
+|---|---|
+| **What** | A fully managed, serverless platform for building, training, deploying, and managing machine learning models. |
+| **Whom** | Data scientists, ML engineers, developers, and data analysts. |
+| **Where** | In Oracle Cloud Infrastructure (OCI), accessible via the OCI Console, REST API, Language SDKs (Java, Python, TypeScript/JavaScript, .NET, Go, Ruby), and CLI. |
+| **How** | Use notebook sessions, prebuilt models, custom training with your own data, and integration with other OCI services. No infrastructure to manage. |
+
 <img width="1099" height="909" alt="Screenshot from 2026-09-21 08-08-34" src="https://github.com/user-attachments/assets/8e519020-350f-47b8-8b73-fd09afeaee92" />
 
 ## 2.5 Data Science Features and Terminology
+
+- **Notebook Sessions**: Browser-based, interactive environments for data exploration, model building, and experimentation.
+- **Prebuilt Models**: Ready-to-use models for common tasks (e.g., language detection, sentiment analysis, object detection).
+- **Custom Models**: Models trained by the customer with their own domain-specific data sets for more accurate business results.
+- **Model Training**: The process of teaching a model using data.
+- **Model Deployment**: Making a trained model available for inference (predictions).
+- **Inference**: The process of passing data to a model and getting a result.
+- **API Access**: Consume AI/ML services by calling the API, passing in data, and receiving a result.
+- **Access Methods**:
+  - **OCI Console**: Browser-based interface; most common method.
+  - **REST API**: Requires programming expertise; API reference in documentation.
+  - **Language SDKs**: Java, Python, TypeScript/JavaScript, .NET, Go, Ruby.
+  - **CLI**: Quick access and full functionality without scripting.
+- **Serverless**: No infrastructure to manage.
+- **AI Services** (consumable from Data Science):
+  - **Language**: Text analysis at scale (pretrained and custom models, text translation).
+  - **Vision**: Image analysis (object detection, image classification, OCR; custom models for custom object detection and classification).
+  - **Speech**: Convert media files to readable text (JSON and SRT formats).
+  - **Document Understanding**: Detect and classify text and objects in documents (OCR, text extraction, key-value extraction, table extraction, document classification).
+  - **Digital Assistant**: Create and deploy AI-driven digital assistants for natural language conversations.
+- **Generative AI**: Massive scale models; more recent addition to the stack.
+- **Data Foundation**: The foundation of AI and ML services is data.
 
 <img width="1114" height="770" alt="Screenshot from 2026-09-21 08-09-12" src="https://github.com/user-attachments/assets/05ea67e0-afd5-48f3-bff7-a2efaac1e4be" />
 
