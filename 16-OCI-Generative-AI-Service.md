@@ -104,14 +104,14 @@ Two classes of pre-trained foundational models:
 
 # 2. Vector Search
 
-## 2.1 Agenda
+### 2.1 Agenda
 
 - Introduction to AI Vector Search in Oracle Database 23ai.
 - Components available in the database.
 - How AI Vector Search powers Gen AI pipelines with your data and apps.
 - Topics covered: Database-native vector generation, VECTOR datatype, VECTOR_DISTANCE function, Vector Search SQL, Vector Index syntax, similarity search over joins, and Gen AI pipelines.
 
-## 2.2 Oracle AI Vector Search
+### 2.2 Oracle AI Vector Search
 
 Vector Search is a data retrieval technique that represents data items (text, images, audio, etc.) as high-dimensional numerical vectors called embeddings, and finds items most similar to a query by computing the distance between the query's vector and the stored vectors—enabling semantic, meaning-based search rather than exact keyword matching.
 
@@ -127,7 +127,7 @@ Vector Search is a data retrieval technique that represents data items (text, im
 - **Model integration**: Use models with API calls or load an ONNX model into the database (e.g., resnet_50).
 - **Example**: Pass a model and query image into `VECTOR_EMBEDDING` function → returns a vector → similarity search returns top matches of images that look like the query image.
 
-## 2.3 Database-Native Vector Embedding Generation
+### 2.3 Database-Native Vector Embedding Generation
 
 - **API calls**: Use models with API calls.
 - **ONNX model**: Load an ONNX model directly into the database.
@@ -136,22 +136,22 @@ Vector Search is a data retrieval technique that represents data items (text, im
 - **Storage**: Database stores embeddings of other images.
 - **Search**: Using the same `VECTOR_EMBEDDING` function and model, AI Vector Search performs similarity searches to return top matches.
 
-## 2.4 Vector Datatype
+### 2.4 Vector Datatype
 
 - **VECTOR datatype** added to create tables with vector columns, even with relational data.
 - **Dimension format**: Can be included or use a simpler VECTOR specification without the dimension format.
 - **Why useful**: As models evolve and newer machine learning embedding models become available, your schema can stay the same.
 
-## 2.5 Vector Distance Function
+### 2.5 Vector Distance Function
 
 Definition
 
 Vector Distance Function is a mathematical function that quantifies the dissimilarity between two vectors by computing a distance score based on a chosen metric (such as cosine, Euclidean, or dot product), where a smaller score indicates greater similarity—used in AI Vector Search to rank and retrieve the most semantically similar items to a query.
 
-### Why It Matters
+#### Why It Matters
 When you perform a similarity search, the database needs a way to rank stored vectors against your query vector. The distance function provides that ranking mechanism. It is the computational heart of vector search—without it, the database cannot determine which results are "closest" to your query.
 
-### How It Works (Step by Step)
+#### How It Works (Step by Step)
 
 1. **Two Vectors Are Compared**
    - A **query vector** (generated from your search input, e.g., a text prompt or image).
@@ -166,7 +166,7 @@ When you perform a similarity search, the database needs a way to rank stored ve
 4. **Top-K Retrieval**
    The database returns the K nearest neighbors (e.g., top 5, top 10) based on the distance scores.
 
-### Common Distance Metrics
+#### Common Distance Metrics
 
 | Metric | Description | When to Use |
 |---|---|---|
@@ -175,13 +175,13 @@ When you perform a similarity search, the database needs a way to rank stored ve
 | **Dot Product** | Measures the projection of one vector onto another. | Often used when vectors are normalized; fast to compute. |
 | **Manhattan (L1)** | Sum of absolute differences along each dimension. | Less common; useful for certain sparse data. |
 
-### Choosing the Right Metric
+#### Choosing the Right Metric
 
 The distance metric should be chosen based on **the model that generated the embeddings**. Different embedding models are trained with different objectives, and using the wrong distance metric can produce poor search results. For example:
 - Cohere embedding models typically work best with **cosine** distance.
 - Some image models (like resnet) may work better with **Euclidean** distance.
 
-### Syntax in Oracle Database 23ai
+#### Syntax in Oracle Database 23ai
 
 ```sql
 VECTOR_DISTANCE(vector1, vector2, [distance_metric])
@@ -189,7 +189,7 @@ VECTOR_DISTANCE(vector1, vector2, [distance_metric])
 - `vector1`, `vector2`: The two vectors to compare.
 - `distance_metric`: Optional; defaults to `COSINE`. Can be `EUCLIDEAN`, `DOT`, `MANHATTAN`, etc.
 
-### Example
+#### Example
 
 ```sql
 SELECT customer_id, VECTOR_DISTANCE(customer_embedding, :query_vec, COSINE) AS distance
@@ -204,14 +204,14 @@ This returns the top 5 customers whose embeddings are most similar to the query 
 - **Distance metric**: Can be stated to change from the default cosine.
 - **Choice**: Should be chosen based on the model used to generate the vector embeddings.
 
-## 2.6 Vector Search SQL
+### 2.6 Vector Search SQL
 
 - **Usage**: Vector Search is used in SQL statements to find the closest matches to a given query.
 - **Example**: Find the top 10 positions matching a candidate's resume in their preferred cities.
 - **Integration**: Combines applicant data, job data, and AI Vector Search in five lines of SQL.
 - **Benefits**: Single integrated solution, all data fully consistent, simple to implement.
 
-## 2.7 Vector Index Syntax
+### 2.7 Vector Index Syntax
 
 - **Purpose**: Vector Indexes are not just for performance but can also control accuracy.
 - **Creation**: Same as creating an index on other tables.
@@ -227,7 +227,7 @@ This returns the top 5 customers whose embeddings are most similar to the query 
   - Target accuracy of 80 → top five has four out of five correct matches (80% accuracy).
 - **Exact search**: If no Vector Index with the query, an exact search might be used, or the SQL Optimizer might decide an index access plan is too expensive and uses exact.
 
-## 2.8 Similarity Search Over Joins
+### 2.8 Similarity Search Over Joins
 
 - **Differentiator**: Similarity search over joins is a differentiator with Oracle Database 23ai.
 - **Why essential**: Enterprise data is usually normalized and available to provide more data attributes.
@@ -237,7 +237,7 @@ This returns the top 5 customers whose embeddings are most similar to the query 
   - `qVec` is a text embedding being searched on the pages.
   - Query returns the top five books containing text similar to the query text, where the genre is fiction and the author comes from India.
 
-## 2.9 AI Vector Search powers Gen AI pipelines
+### 2.9 AI Vector Search powers Gen AI pipelines
 
 - **Gen AI pipeline**: AI Vector Search can power a Gen AI pipeline.
 - **Data sources**: Can be anything—a database, a CSV file, even a social media handle.
@@ -253,20 +253,20 @@ This returns the top 5 customers whose embeddings are most similar to the query 
 
 # 3. Select AI
 
-## 3.1 Natural Language Queries Just Ask Your Database
+### 3.1 Natural Language Queries Just Ask Your Database
 
 - **Core idea**: Ask questions about your business in plain language—no need to know table names, column names, or SQL syntax.
 - **Select AI** manages the entire query process: connecting to an LLM, engineering an optimized prompt for Oracle Database sources, and delivering results as a result set, a narrative, or raw SQL.
 - **Note**: Language models are trained on public data and know nothing about your organization's data—Select AI bridges that gap by providing database metadata to the model.
 - **Use cases**: Query your data, summarize content, generate innovative responses, and build new AI-powered solutions.
 
-## 3.2 Agenda
+### 3.2 Agenda
 
 - Discover what Select AI is in an Oracle Autonomous Database.
 - Demonstrate how easy it is to query your data using natural language.
 - Tie it all together by looking at the SQL query generation process flow.
 
-## 3.3 Autonomous Database Select AI
+### 3.3 Autonomous Database Select AI
 
 - **Makes it easy** to get answers about your business using natural language.
 - **No need to know** the structure of the data or how to query it to gain insights—just ask your questions.
@@ -284,7 +284,7 @@ This returns the top 5 customers whose embeddings are most similar to the query 
   - Works on the move (mobile) with the same capabilities.
 - **No table or column knowledge required** to get results.
 
-## 3.4 Select AI
+### 3.4 Select AI
 
 - **Definition**: A feature of Oracle Autonomous Database that translates natural language questions into SQL queries using large language models.
 - **How it works**: Takes the question in natural language and translates it into SQL language. Using AI large language models, it breaks up the question, infers the details being asked, and formulates the SQL query.
@@ -299,7 +299,7 @@ This returns the top 5 customers whose embeddings are most similar to the query 
   - Configure using the `DBMS_CLOUD_AI` PL/SQL package.
   - Use one or more AI profiles with the LLM that best fits your business.
 
-## 3.5 Select AI Translates your language into Oracle SQL Language
+### 3.5 Select AI Translates your language into Oracle SQL Language
 
 - **Standard syntax**: A standard `SELECT` statement followed by `AI`, then your question.
   - Example: `SELECT AI Find the top customer segments for George Clooney movies;`
@@ -310,7 +310,7 @@ This returns the top 5 customers whose embeddings are most similar to the query 
   - Natural language question → LLM interprets intent → generates SQL → returns result set or SQL.
 - **Output options**: Result set, narrative, or SQL, delivered to a SQL tool (e.g., SQL Developer) or an app.
 
-## 3.6 Easy to Extend and build new natural language Apps
+### 3.6 Easy to Extend and build new natural language Apps
 
 - **Simple development**: Developing apps with Select AI is simple.
 - **Integration**: Use generative AI capabilities with existing applications and build new ones.
@@ -320,7 +320,7 @@ This returns the top 5 customers whose embeddings are most similar to the query 
 - **Data residency**: Using Autonomous Select AI with OCI Generative AI, your data stays in the tenancy and is not sent to another LLM provider or seen by other customers.
 - **APEX integration**: Build demo apps with Autonomous Database using APEX; ask natural language queries and get results, then explore with interactive reports, filters, and charts.
 
-## 3.7 Have a conversation to get your questions answered
+### 3.7 Have a conversation to get your questions answered
 
 - **Conversational**: Select AI supports follow-up questions and refinement.
 - **Example flow**:
@@ -332,7 +332,7 @@ This returns the top 5 customers whose embeddings are most similar to the query 
 - **Context**: The chat models keep the context of previous prompts, allowing you to continue the conversation with follow-up questions.
 - **Result formats**: Result set, narrative, or SQL—depending on what you need.
 
-## 3.8 SQL Query Generation process flow
+### 3.8 SQL Query Generation process flow
 
 - **Step 1: Ask** — User submits a natural language question via `SELECT AI`.
 - **Step 2: AI Profile** — The AI profile uses the large language models defined within the database metadata.
