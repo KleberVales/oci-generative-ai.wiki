@@ -105,14 +105,94 @@ Two classes of pre-trained foundational models:
 # 2. Vector Search
 
 ## 2.1 Agenda
+
+- Introduction to AI Vector Search in Oracle Database 23ai.
+- Components available in the database.
+- How AI Vector Search powers Gen AI pipelines with your data and apps.
+- Topics covered: Database-native vector generation, VECTOR datatype, VECTOR_DISTANCE function, Vector Search SQL, Vector Index syntax, similarity search over joins, and Gen AI pipelines.
+
 ## 2.2 Oracle AI Vector Search
+
+- **Built into Oracle Database 23ai**.
+- **Converged database approach**: Supports JSON, XML, graph, spatial, text, relational, and vectors for data-driven workloads (unlike single-purpose vector databases).
+- **Innovative technology**: Enhances information retrieval by enabling efficient searches based on semantics across structured and unstructured data.
+- **Critical component** of modern Gen AI systems.
+- **SQL support**:
+  - Database-native vector generation.
+  - VECTOR datatype for storing vector embeddings.
+  - SQL syntax and functions to perform similarity search with ease.
+  - Approximate search index packaged and tuned for high performance and quality.
+- **Model integration**: Use models with API calls or load an ONNX model into the database (e.g., resnet_50).
+- **Example**: Pass a model and query image into `VECTOR_EMBEDDING` function → returns a vector → similarity search returns top matches of images that look like the query image.
+
 ## 2.3 Database-Native Vector Embedding Generation
+
+- **API calls**: Use models with API calls.
+- **ONNX model**: Load an ONNX model directly into the database.
+- **Example**: `resnet_50` loaded into the database.
+- **Process**: Pass the model and query image into `VECTOR_EMBEDDING` function → function returns a vector.
+- **Storage**: Database stores embeddings of other images.
+- **Search**: Using the same `VECTOR_EMBEDDING` function and model, AI Vector Search performs similarity searches to return top matches.
+
 ## 2.4 Vector Datatype
+
+- **VECTOR datatype** added to create tables with vector columns, even with relational data.
+- **Dimension format**: Can be included or use a simpler VECTOR specification without the dimension format.
+- **Why useful**: As models evolve and newer machine learning embedding models become available, your schema can stay the same.
+
 ## 2.5 VEctor Distance Function
+
+- **VECTOR_DISTANCE function**: Used to determine the distance between vectors.
+- **Similarity**: The smaller the distance between vectors, the more similar the entities.
+- **Distance metric**: Can be stated to change from the default cosine.
+- **Choice**: Should be chosen based on the model used to generate the vector embeddings.
+
 ## 2.6 Vector Search SQL
+
+- **Usage**: Vector Search is used in SQL statements to find the closest matches to a given query.
+- **Example**: Find the top 10 positions matching a candidate's resume in their preferred cities.
+- **Integration**: Combines applicant data, job data, and AI Vector Search in five lines of SQL.
+- **Benefits**: Single integrated solution, all data fully consistent, simple to implement.
+
 ## 2.7 Vector Index Syntax
+
+- **Purpose**: Vector Indexes are not just for performance but can also control accuracy.
+- **Creation**: Same as creating an index on other tables.
+- **Additional options**: Organization and distance.
+- **Organization**:
+  - `INMEMORY NEIGHBOR GRAPH`: For in-memory indexes.
+  - `NEIGHBOR PARTITIONS`: Otherwise.
+- **DISTANCE clause**: Optional with default of COSINE; should be based on the model used to generate embeddings.
+- **TARGET ACCURACY clause**: Indicates the default accuracy the index should use for similarity search queries.
+- **Query-level accuracy**: Can also specify target accuracy in a query and the indexes used with approximate searches.
+- **APPROXIMATE keyword**: Specify in the FETCH clause to indicate a similarity search using a Vector Index.
+- **Example**: Returning top five customers; accuracy (defined in index or query) provides quality of approximate results.
+  - Target accuracy of 80 → top five has four out of five correct matches (80% accuracy).
+- **Exact search**: If no Vector Index with the query, an exact search might be used, or the SQL Optimizer might decide an index access plan is too expensive and uses exact.
+
 ## 2.8 Similarity Search Over Joins
+
+- **Differentiator**: Similarity search over joins is a differentiator with Oracle Database 23ai.
+- **Why essential**: Enterprise data is usually normalized and available to provide more data attributes.
+- **Optimizer**: Cost-based optimizer decides on the join choice and the vector index used for query performance.
+- **Example**: Query joins three tables—Author, Books, and Pages.
+  - Each page in the Pages table has an individual embedding stored in the vector column.
+  - `qVec` is a text embedding being searched on the pages.
+  - Query returns the top five books containing text similar to the query text, where the genre is fiction and the author comes from India.
+
 ## 2.9 AI Vector Search powers Gen AI pipelines
+
+- **Gen AI pipeline**: AI Vector Search can power a Gen AI pipeline.
+- **Data sources**: Can be anything—a database, a CSV file, even a social media handle.
+- **Document loader**: Used to bring documents in.
+- **Transformation**: Summarize, split, generate vectors using an embedding model stored in the vector database.
+- **Usage**: Users can do similarity searches or use a RAG design pattern to interact with LLMs.
+- **Full processing**: Oracle Database 23ai and AI Vector Search allow you to fully process the Gen AI pipeline.
+- **Third-party frameworks**: Tight integration with LangChain and LlamaIndex to enable developers to build more sophisticated applications.
+- **Integration**: Seamlessly integrated with Oracle Database 23ai for enterprise-grade performance and reliability.
+- **Converged SQL processing**: Perform AI vector power similarity searches directly on business data.
+- **Single query**: Combine relational, document, spatial, graph, machine learning, and AI Vector Search.
+- **Orchestration**: Efficient orchestration of Gen AI pipelines natively in the database or through integrated third-party frameworks.
 
 # 3. Select AI
 
